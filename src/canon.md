@@ -1,13 +1,13 @@
 # Canon check
 
-The distinction matters: **documented** refers to a checked source, not a claim that our interpretation is canon. The three verse glosses below were checked against the Petersons' primary chant image (S1), which gives them in script, Latin transliteration and English. All proposed word alignments, segmentation and grammar on this site are **hypotheses**.
+The distinction matters: **documented** refers to a checked source, not a claim that our interpretation is canon. The three verse glosses below were checked against the Petersons' own carousel (S1), which gives them in script, Latin transliteration and English and credits the translation to David J. Peterson and Jessie Peterson. All proposed word alignments, segmentation and grammar on this site are **hypotheses**.
 
 ## Sources and limits
 
 | ID | Source | What it supplies | Access and caveat |
 | --- | --- | --- | --- |
-| S1 | [David J. Peterson, "Fremen Chant (Dune: Part 3)"](https://dedalvs.tumblr.com/post/836727415726374912/fremen-chant-dune-part-3) | Primary post of the chant image: three lines in Chakobsa script, Latin transliteration and English gloss; "What Jessie and I put together for Dune: Part 3." | **Viewed** on 25 December 2026. Line-level glosses only; no word-by-word translation or script key. |
-| S1b | [The Petersons on Instagram](https://instagram.com/p/DhQsz6-I0ts/) | Related primary post about the lyrics. | Not inspected; superseded for the three lines by S1. |
+| S1 | [The Petersons on Instagram](https://instagram.com/p/DhQsz6-I0ts/) | Primary carousel: credit slide ("War Chant"; written by Hans Zimmer, Omer Benyamin and Denis Villeneuve; translated by David J. Peterson and Jessie Peterson) plus script, transliteration, gloss and combined panels. | **Viewed** directly on 25 December 2026 (five images). Line-level glosses only; no word-by-word translation or script key. |
+| S1b | [David J. Peterson, "Fremen Chant (Dune: Part 3)"](https://dedalvs.tumblr.com/post/836727415726374912/fremen-chant-dune-part-3) | Tumblr post of the same three-line combined plate; "What Jessie and I put together for Dune: Part 3." | **Viewed**; corroborates S1. |
 | S2 | [r/dune relay of the translation](https://www.reddit.com/r/dune/comments/1yra0o8/) | Earlier secondary relay attributing three verse translations to the Petersons. | Now superseded by S1; matches it. |
 | S3 | [Fan transcription and translation](https://www.reddit.com/r/dune/comments/1ypeszt/) | Alternative readings including “great knife/path”. | Search snippet only; fan interpretation, not canon. |
 | S4 | [Classic FM: Desert Chant](https://www.classicfm.com/composers/zimmer/dune-3-chant-lyrics-explained-lsd/) | Reports the film transcription and background. | Read by researcher. Its claim that no official English translation exists does not match S1 and appears outdated. |

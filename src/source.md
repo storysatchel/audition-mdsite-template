@@ -2,9 +2,15 @@
 
 The six-line transcription and English glosses below come from the supplied poster, preserved with its mixed hyphenation and capitalization. The supplied transcription repeats line 1 and then line 6 after these six lines; those repetitions add no new forms. Lines 1, 3 and 5 match the Petersons' primary chant image, which has been viewed; the other line glosses are **fan hypotheses**, not verified official translations. See [Canon check](canon.html).
 
-## The Petersons' chant image
+## The Petersons' "War Chant" image
 
-[David J. Peterson](https://dedalvs.tumblr.com/post/836727415726374912/fremen-chant-dune-part-3) posted this image on 22 December 2026 as "Fremen Chant (Dune: Part 3)", crediting Jessie Peterson and himself. It gives each line in the Chakobsa script, then in Latin transliteration, then in English:
+The Petersons' carousel (posted on [Instagram](https://instagram.com/p/DhQsz6-I0ts/) and on [David J. Peterson's Tumblr](https://dedalvs.tumblr.com/post/836727415726374912/fremen-chant-dune-part-3), 22 December 2026) titles the piece **"War Chant"**. Its credit slide reads:
+
+> "WAR CHANT" — WRITTEN BY HANS ZIMMER, OMER BENYAMIN AND DENIS VILLENEUVE — TRANSLATED BY DAVID J. PETERSON AND JESSIE PETERSON
+
+![War Chant credit slide: written by Hans Zimmer, Omer Benyamin and Denis Villeneuve; translated by David J. Peterson and Jessie Peterson](assets/petersons-war-chant-credit.jpg)
+
+The plate gives each line in the Chakobsa script, then in Latin transliteration, then in English:
 
 ![Fremen chant: Chakobsa script, Latin transliteration and English gloss for three lines](assets/petersons-chant.png)
 
@@ -14,7 +20,7 @@ The six-line transcription and English glosses below come from the supplied post
 | 3 | Belaaha rudhii al-dimbish | My hand holds your sacred knife |
 | 5 | Yuchaash al-gifthii, e lisnidh | You point my exalted way, O prophet |
 
-The image is line-level: it supplies no word-by-word gloss and no script-to-letter table. The transliteration differs from the poster only in capitalization.
+The plate is line-level: it supplies no word-by-word gloss and no script-to-letter table. The transliteration differs from the poster only in capitalization. Press coverage calls the piece the "Desert Chant"; "War Chant" is the title on the Petersons' credit slide.
 
 ## Poster transcription
 
