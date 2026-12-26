@@ -59,3 +59,19 @@ Verbs conjugate for two aspects (imperfect, perfect), three voices (standard, ca
 | Rel. PL | __hold#REL_PL_IMPF__ | __hold#REL_PL_PERF__ | — | — | — | — |
 | Infinitive | __hold__ | __hold#PERF_INF__ | __hold#CAUS_INF__ | — | __hold#PASS_INF__ | — |
 | Imperative | __hold#IMP__ | — | __hold#CAUS_IMP__ | — | __hold#PASS_IMP__ | — |
+
+### *heshiga* ("to recognize")
+
+From root *heshy + -g* (modeled on the `-g` verb class of *ledaga*; *heshiigii* and the polypersonal 2SG-object form __recognize#1SG#2SG#OBJ__ are directly attested in *Dune: Part One*).
+
+| Person / Mood | Std. Imperfect | Std. Perfect | Caus. Imperfect | Caus. Perfect | Pass. Imperfect | Pass. Perfect |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1SG | __recognize#1SG_IMPF__ | __recognize#1SG_PERF__ | __recognize#CAUS_1SG_IMPF__ | __recognize#CAUS_1SG_PERF__ | __recognize#PASS_1SG_IMPF__ | __recognize#PASS_1SG_PERF__ |
+| 2SG | __recognize#2SG_IMPF__ | __recognize#2SG_PERF__ | __recognize#CAUS_2SG_IMPF__ | __recognize#CAUS_2SG_PERF__ | __recognize#PASS_2SG_IMPF__ | __recognize#PASS_2SG_PERF__ |
+| 3SG | __recognize#3SG_IMPF__ | __recognize#3SG_PERF__ | __recognize#CAUS_3SG_IMPF__ | __recognize#CAUS_3SG_PERF__ | __recognize#PASS_3SG_IMPF__ | __recognize#PASS_3SG_PERF__ |
+| Rel. SG | __recognize#REL_SG_IMPF__ | __recognize#REL_SG_PERF__ | — | — | — | — |
+| 1PL | __recognize#1PL_IMPF__ | __recognize#1PL_PERF__ | __recognize#CAUS_1PL_IMPF__ | __recognize#CAUS_1PL_PERF__ | __recognize#PASS_1PL_IMPF__ | __recognize#PASS_1PL_PERF__ |
+| 2/3PL | __recognize#2PL_IMPF__ | __recognize#2PL_PERF__ | __recognize#CAUS_2PL_IMPF__ | __recognize#CAUS_2PL_PERF__ | __recognize#PASS_2PL_IMPF__ | __recognize#PASS_2PL_PERF__ |
+| Rel. PL | __recognize#REL_PL_IMPF__ | __recognize#REL_PL_PERF__ | — | — | — | — |
+| Infinitive | __recognize__ | __recognize#PERF_INF__ | __recognize#CAUS_INF__ | — | __recognize#PASS_INF__ | — |
+| Imperative | __recognize#IMP__ | — | __recognize#CAUS_IMP__ | — | __recognize#PASS_IMP__ | — |
