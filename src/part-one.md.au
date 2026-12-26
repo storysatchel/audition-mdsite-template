@@ -18,13 +18,13 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part One* (2021), compil
 > "Go with them in peace."
 
 > **STILGAR**  
-> __gloss_3#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__gloss_3#CAP.__</span>  
+> __recognize_1SG_2SG_OBJ#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__recognize_1SG_2SG_OBJ#CAP.__</span>  
 > "I recognize you."
 
 > **KYNES**  
-> __FUT#CAP know_2 gloss_2 as_REL_SG born_3SG_PERF 3PL_OBJ.__  
-> <span class="dinlih" lang="x-chakobsa">__FUT#CAP know_2 gloss_2 as_REL_SG born_3SG_PERF 3PL_OBJ.__</span>  
+> __FUT#CAP know_2 way_PL_2PL_POSS as_REL_SG born_3SG_PERF 3PL_OBJ.__  
+> <span class="dinlih" lang="x-chakobsa">__FUT#CAP know_2 way_PL_2PL_POSS as_REL_SG born_3SG_PERF 3PL_OBJ.__</span>  
 > "He shall know your ways as though born to them."
 
 > **MALE FREMEN (O.S.)**  
@@ -38,8 +38,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part One* (2021), compil
 > "The night is fading. We must reach Sietch Tabr. The fates of these strangers will be decided there. Until then they have my countenance! My word is on them."
 
 > **JESSICA**  
-> __gloss_5#CAP stop hunt son_1SG_POSS.__  
-> <span class="dinlih" lang="x-chakobsa">__gloss_5#CAP stop hunt son_1SG_POSS.__</span>  
+> __tell_IMP_3PL_OBJ#CAP stop hunt son_1SG_POSS.__  
+> <span class="dinlih" lang="x-chakobsa">__tell_IMP_3PL_OBJ#CAP stop hunt son_1SG_POSS.__</span>  
 > "Tell them to stop hunting my son."
 
 > **GROUP**  
@@ -48,8 +48,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part One* (2021), compil
 > "Let’s go."
 
 > **FREMEN**  
-> __by_power#CAP! by_might#CAP! gloss_8#CAP! strike#CAP quick! VOC#CAP jamis_5#CAP! jump#CAP! gloss_4#CAP! hit#CAP dim_2SG_POSS! gloss_9#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__by_power#CAP! by_might#CAP! gloss_8#CAP! strike#CAP quick! VOC#CAP jamis_5#CAP! jump#CAP! gloss_4#CAP! hit#CAP dim_2SG_POSS! gloss_9#CAP!__</span>  
+> __by_power#CAP! by_might#CAP! strike_IMP_3SG_OBJ#CAP! strike#CAP quick! VOC#CAP jamis_5#CAP! jump#CAP! see_CAUS_IMP_3SG_OBJ#CAP! hit#CAP dim_2SG_POSS! die_CAUS_IMP_3SG_OBJ#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__by_power#CAP! by_might#CAP! strike_IMP_3SG_OBJ#CAP! strike#CAP quick! VOC#CAP jamis_5#CAP! jump#CAP! see_CAUS_IMP_3SG_OBJ#CAP! hit#CAP dim_2SG_POSS! die_CAUS_IMP_3SG_OBJ#CAP!__</span>  
 > "By power! By might! Strike him! Strike fast! Hey Jamis! Jump! Make him see! Use your blade! Kill him!"
 
 > **STILGAR**  
@@ -78,13 +78,13 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part One* (2021), compil
 > "Do you really think he is the One?"
 
 > **GROUP**  
-> __gloss_10#CAP liet#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__gloss_10#CAP liet#CAP.__</span>  
+> __favor_3SG_3SG_OBJ#CAP liet#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__favor_3SG_3SG_OBJ#CAP liet#CAP.__</span>  
 > "Liet favors him."
 
 > **GROUP**  
-> __gloss#CAP INTERR young.__  
-> <span class="dinlih" lang="x-chakobsa">__gloss#CAP INTERR young.__</span>  
+> __seem_3SG_1SG_OBJ#CAP INTERR young.__  
+> <span class="dinlih" lang="x-chakobsa">__seem_3SG_1SG_OBJ#CAP INTERR young.__</span>  
 > "He looks young to me."
 
 > **GROUP**  
@@ -108,8 +108,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part One* (2021), compil
 > "Hmm... I don’t know. He could be..."
 
 > **FREMEN 3**  
-> __gloss_6#CAP whisper_ACC_SG heard_3#CAP soul heard#CAP, DEM_DIST#ABL...INTERR true, is believe_2_SG_IMPF?__  
-> <span class="dinlih" lang="x-chakobsa">__gloss_6#CAP whisper_ACC_SG heard_3#CAP soul heard#CAP, DEM_DIST#ABL...INTERR true, is believe_2_SG_IMPF?__</span>  
+> __hear_1SG_3SG_OBJ#CAP whisper_ACC_SG heard_3#CAP soul heard#CAP, DEM_DIST#ABL...INTERR true, is believe_2_SG_IMPF?__  
+> <span class="dinlih" lang="x-chakobsa">__hear_1SG_3SG_OBJ#CAP whisper_ACC_SG heard_3#CAP soul heard#CAP, DEM_DIST#ABL...INTERR true, is believe_2_SG_IMPF?__</span>  
 > "I’ve heard tell of the Lisan al Ghaib but...could it really be?"
 
 > **FREMEN 1**  
