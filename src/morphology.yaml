@@ -20,6 +20,11 @@ inflections:
   NOM:
     - ["^(.*)$", "$1"]
   ACC:
+    - ["^gifi$", "gif"]
+    - ["^gefth$", "geftha"]
+    - ["^lisih$", "lis’hi"]
+    - ["^uzzuli$", "uzzul"]
+    - ["^nishi$", "ish"]
     - ["^rudhi$", "rudh"]
     - ["^raudhi$", "rodh"]
     - ["^dimib$", "dimbi"]
@@ -27,6 +32,7 @@ inflections:
     - ["([aeiou])$", "$1"]
     - ["$", "i"]
   GEN:
+    - ["^sihai$", "sihaya"]
     - ["^rudhi$", "rudha"]
     - ["^raudhi$", "raudha"]
     - ["^dimib$", "dimab"]
@@ -36,6 +42,7 @@ inflections:
   LOC:
     - ["^(.*)$", "un-$1"]
   ALL:
+    - ["^ekkeri$", "a-ker"]
     - ["^rudhi$", "a-rudh"]
     - ["^raudhi$", "a-rodh"]
     - ["^dimib$", "a-dimbi"]
@@ -55,11 +62,13 @@ inflections:
     - ["i$", "ii"]
     - ["$", "ii"]
   2SG_POSS:
+    - ["^dima$", "dimash"]
     - ["^dimib$", "dimbish"]
     - ["^kaira$", "kairash"]
     - ["a$", "ash"]
     - ["$", "ish"]
   1PL_POSS:
+    - ["^ekkeri$", "ekkerim"]
     - ["a$", "im"]
     - ["$", "im"]
   SACR:
@@ -75,6 +84,7 @@ inflections:
 
   # --- Verbal Conjugation: Standard Imperfect ---
   1SG_IMPF:
+    - ["^leda$", "ledii"]
     - ["^dimala$", "dimaalii"]
     - ["^bela$", "belii"]
     - ["^fadil$", "fadilii"]
@@ -87,6 +97,11 @@ inflections:
     - ["a$", "aash"]
     - ["$", "ash"]
   3SG_IMPF:
+    - ["^zeyasha$", "zeyaashaha"]
+    - ["^hura$", "huraaha"]
+    - ["^una$", "unaaha"]
+    - ["^unaar$", "unaaraha"]
+    - ["^leda$", "ledaaha"]
     - ["^dimala$", "dimaalaha"]
     - ["^bela$", "belaaha"]
     - ["^lisaan$", "lisaanaha"]
@@ -108,6 +123,7 @@ inflections:
     - ["a$", "aak"]
     - ["$", "ak"]
   3PL_IMPF:
+    - ["^hadha$", "hadhaak"]
     - ["^dimala$", "dimaalak"]
     - ["^bela$", "belaak"]
     - ["a$", "aak"]
@@ -125,6 +141,7 @@ inflections:
     - ["^dimala$", "dinlasha"]
     - ["^bela$", "bellasha"]
   3SG_PERF:
+    - ["^qula$", "qullaha"]
     - ["^dimala$", "dinlaha"]
     - ["^bela$", "bellaha"]
   REL_SG_PERF:
@@ -146,6 +163,7 @@ inflections:
     - ["^dimala$", "dinlaha"]
     - ["^bela$", "bellaha"]
   IMP:
+    - ["^chahma$", "chahma"]
     - ["^dimala$", "dinl"]
     - ["^bela$", "bela"]
 
@@ -181,6 +199,7 @@ inflections:
     - ["^dimala$", "dimmulak"]
     - ["^bela$", "belluku"]
   CAUS_INF:
+    - ["^gasa$", "gassu"]
     - ["^dimala$", "dimmuul"]
     - ["^bela$", "bellu"]
   CAUS_IMP:
@@ -195,6 +214,10 @@ inflections:
     - ["^dimala$", "dimaalasash"]
     - ["^bela$", "belaasash"]
   PASS_3SG_IMPF:
+    - ["^anzaga$", "anzagaas’ha"]
+    - ["^haraadh$", "haraadhas’ha"]
+    - ["^lefth$", "lefthas’ha"]
+    - ["^qithl$", "qithlas’ha"]
     - ["^dimala$", "dimaalas'ha"]
     - ["^bela$", "belaas'ha"]
   PASS_1PL_IMPF:
@@ -238,3 +261,38 @@ inflections:
   ADJ:
     - ["i$", "ii"]
     - ["$", "ii"]
+  LOC_PLAIN:
+    - ["^(.*)$", "$1"]
+  3SG_POSS:
+    - ["^(.*)$", "$1ha"]
+  2PL_POSS:
+    - ["a$", "ak"]
+    - ["$", "ak"]
+  PL_2PL_POSS:
+    - ["a$", "ak"]
+    - ["$", "ak"]
+  POSS:
+    - ["^(.*)$", "$1’s"]
+  1PL_OBJ:
+    - ["^ru$", "rum"]
+  1SG_OBJ:
+    - ["^(.*)$", "$1yi"]
+  3SG_OBJ:
+    - ["a$", "ao"]
+    - ["$", "ho"]
+  3PL_OBJ:
+    - ["^(.*)$", "$1kaa"]
+  1SG_2SG_OBJ:
+    - ["^(.*)$", "$1iishii"]
+  1SG_3SG_OBJ:
+    - ["^(.*)$", "$1iho"]
+  3SG_NEG:
+    - ["a$", "araha"]
+    - ["$", "hama"]
+  NEG_OBJ:
+    - ["^(.*)$", "$1-ho"]
+  GEN_PL:
+    - ["^vanir$", "vaanar"]
+    - ["$", "sat"]
+  REL_SG:
+    - ["^(.*)$", "$1bit"]
