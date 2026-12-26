@@ -1,6 +1,6 @@
 # Source and interlinear
 
-The six-line transcription and English glosses below come from the supplied poster, preserved with its mixed hyphenation and capitalization. The supplied transcription repeats line 1 and then line 6 after these six lines; those repetitions add no new forms. Lines 1, 3 and 5 match the Petersons' primary chant image, which has been viewed; the other line glosses are fan-inferred. See [Canon check](canon.html).
+The six-line transcription and English glosses below come from the supplied poster, preserved with its mixed hyphenation and capitalization. The supplied transcription repeats line 1 and then line 6 after these six lines; those repetitions add no new forms. Lines 1, 3 and 5 match the Petersons' primary chant image, which has been viewed; the other line glosses are fan-inferred.¹ See [Canon check](canon.html).
 
 ## The Petersons' "War Chant" image
 
@@ -14,26 +14,48 @@ The plate gives each line in the Chakobsa script, then in Latin transliteration,
 
 ![Fremen chant: Chakobsa script, Latin transliteration and English gloss for three lines](assets/petersons-chant.png)
 
-| Line | Audition-rendered Neo-Chakobsa | Dinlih script | English gloss (Petersons) |
-| --- | --- | --- | --- |
-| 1 | __guide#2SG_IMPF#CAP hand#1SG_POSS, VOC prophet__ | <span class="dinlih" lang="x-chakobsa">__guide#2SG_IMPF#CAP hand#1SG_POSS, VOC prophet__</span> | You guide my hand, O Prophet |
-| 3 | __hold#3SG_IMPF#CAP hand#1SG_POSS knife#2SG_POSS#SACR__ | <span class="dinlih" lang="x-chakobsa">__hold#3SG_IMPF#CAP hand#1SG_POSS knife#2SG_POSS#SACR__</span> | My hand holds your sacred knife |
-| 5 | __point#2SG_IMPF#CAP way#1SG_POSS#SACR, VOC prophet__ | <span class="dinlih" lang="x-chakobsa">__point#2SG_IMPF#CAP way#1SG_POSS#SACR, VOC prophet__</span> | You point my exalted way, O prophet |
+> **Line 1**  
+> __guide#2SG_IMPF#CAP hand#1SG_POSS, VOC prophet__  
+> <span class="dinlih" lang="x-chakobsa">__guide#2SG_IMPF#CAP hand#1SG_POSS, VOC prophet__</span>  
+> "You guide my hand, O Prophet"
+
+> **Line 3**  
+> __hold#3SG_IMPF#CAP hand#1SG_POSS knife#2SG_POSS#SACR__  
+> <span class="dinlih" lang="x-chakobsa">__hold#3SG_IMPF#CAP hand#1SG_POSS knife#2SG_POSS#SACR__</span>  
+> "My hand holds your sacred knife"
+
+> **Line 5**  
+> __point#2SG_IMPF#CAP way#1SG_POSS#SACR, VOC prophet__  
+> <span class="dinlih" lang="x-chakobsa">__point#2SG_IMPF#CAP way#1SG_POSS#SACR, VOC prophet__</span>  
+> "You point my exalted way, O prophet"
 
 The plate is line-level: it supplies no word-by-word gloss and no script-to-letter table. The transliteration differs from the poster only in capitalization. Press coverage calls the piece the "Desert Chant"; "War Chant" is the title on the Petersons' credit slide.
 
 ## Poster transcription
 
-| Line | Transcription | Poster gloss | Status |
-| --- | --- | --- | --- |
-| 1 | DIMAALASH RUDHII, E LISNIDH | You guide my hand, O Prophet | Confirmed in Petersons' image, line-level only |
-| 2 | RU E LISNIDH E LISNIDH, RUDHII E LISNIDH | O Prophet, O Prophet - my hand, O Prophet | Fan gloss¹ |
-| 3 | BELAAHA RUDHII AL-DIMBISH | My hand holds your sacred knife | Confirmed in Petersons' image, line-level only |
-| 4 | DU ALDIMBISH ALDIMBISH, RUDHII ALDIMBISH | Your sacred knife, your sacred knife - my hand, your sacred knife | Fan gloss¹ |
-| 5 | YUCHAASH AL-GIFTHII, E LISNIDH | You point my exalted way, O prophet | Confirmed in Petersons' image, line-level only |
-| 6 | DU E LISNIDH E LISNIDH, AL-GIFTHII E LISNIDH | O Prophet, O Prophet - my exalted way, O Prophet | Fan gloss¹ |
-| 7 (repeat of 1) | DIMAALASH RUDHII, E LISNIDH | You guide my hand, O Prophet | Confirmed in Petersons' image, line-level only |
-| 8 (repeat of 6) | DU E LISNIDH E LISNIDH, AL-GIFTHII E LISNIDH | O Prophet, O Prophet - my exalted way, O Prophet | Fan gloss¹ |
+**1.** `DIMAALASH RUDHII, E LISNIDH`  
+"You guide my hand, O Prophet" *(confirmed in Petersons' image, line-level only)*
+
+**2.** `RU E LISNIDH E LISNIDH, RUDHII E LISNIDH`  
+"O Prophet, O Prophet - my hand, O Prophet"¹
+
+**3.** `BELAAHA RUDHII AL-DIMBISH`  
+"My hand holds your sacred knife" *(confirmed in Petersons' image, line-level only)*
+
+**4.** `DU ALDIMBISH ALDIMBISH, RUDHII ALDIMBISH`  
+"Your sacred knife, your sacred knife - my hand, your sacred knife"¹
+
+**5.** `YUCHAASH AL-GIFTHII, E LISNIDH`  
+"You point my exalted way, O prophet" *(confirmed in Petersons' image, line-level only)*
+
+**6.** `DU E LISNIDH E LISNIDH, AL-GIFTHII E LISNIDH`  
+"O Prophet, O Prophet - my exalted way, O Prophet"¹
+
+**7** *(repeat of 1)*. `DIMAALASH RUDHII, E LISNIDH`  
+"You guide my hand, O Prophet"
+
+**8** *(repeat of 6)*. `DU E LISNIDH E LISNIDH, AL-GIFTHII E LISNIDH`  
+"O Prophet, O Prophet - my exalted way, O Prophet"¹
 
 ¹ *Fan glosses for lines 2, 4, 6, and 8 are inferred from the poster; lines 1, 3, and 5 match the Petersons' plate.*
 
@@ -41,13 +63,16 @@ The plate is line-level: it supplies no word-by-word gloss and no script-to-lett
 
 Aligned meanings below are tentative approximations from the whole-line English and need not map one-to-one. A question mark means unassigned. The wiki independently documents *e* as a vocative; see [Lexicon](lexicon.html).
 
-| Line | Word-by-word alignment |
-| --- | --- |
-| 1 | dimaalash ≈ you guide / rudhii ≈ my hand / e ≈ O / lisnidh ≈ Prophet |
-| 2 | ru = ? / e ≈ O / lisnidh ≈ Prophet / e ≈ O / lisnidh ≈ Prophet / rudhii ≈ my hand / e ≈ O / lisnidh ≈ Prophet |
-| 3 | belaaha ≈ holds / rudhii ≈ my hand / al-dimbish ≈ your sacred knife |
-| 4 | du = ? / aldimbish ≈ your sacred knife / aldimbish ≈ your sacred knife / rudhii ≈ my hand / aldimbish ≈ your sacred knife |
-| 5 | yuchaash ≈ you point / al-gifthii ≈ my exalted way / e ≈ O / lisnidh ≈ Prophet |
-| 6 | du = ? / e ≈ O / lisnidh ≈ Prophet / e ≈ O / lisnidh ≈ Prophet / al-gifthii ≈ my exalted way / e ≈ O / lisnidh ≈ Prophet |
+**Line 1:** `dimaalash` ≈ you guide / `rudhii` ≈ my hand / `e` ≈ O / `lisnidh` ≈ Prophet
+
+**Line 2:** `ru` = ? / `e` ≈ O / `lisnidh` ≈ Prophet / `e` ≈ O / `lisnidh` ≈ Prophet / `rudhii` ≈ my hand / `e` ≈ O / `lisnidh` ≈ Prophet
+
+**Line 3:** `belaaha` ≈ holds / `rudhii` ≈ my hand / `al-dimbish` ≈ your sacred knife
+
+**Line 4:** `du` = ? / `aldimbish` ≈ your sacred knife / `aldimbish` ≈ your sacred knife / `rudhii` ≈ my hand / `aldimbish` ≈ your sacred knife
+
+**Line 5:** `yuchaash` ≈ you point / `al-gifthii` ≈ my exalted way / `e` ≈ O / `lisnidh` ≈ Prophet
+
+**Line 6:** `du` = ? / `e` ≈ O / `lisnidh` ≈ Prophet / `e` ≈ O / `lisnidh` ≈ Prophet / `al-gifthii` ≈ my exalted way / `e` ≈ O / `lisnidh` ≈ Prophet
 
 The English glosses do not assign `ru` or `du` a distinct meaning. No morpheme boundary or translation of a suffix is asserted by these alignments.
