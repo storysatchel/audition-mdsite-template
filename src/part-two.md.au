@@ -28,8 +28,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Quickly! Quick-quick!"
 
 > **GROUP**  
-> __fall#IMP#CAP position#PL#2PL_POSS.__  
-> <span class="dinlih" lang="x-chakobsa">__fall#IMP#CAP position#PL#2PL_POSS.__</span>  
+> __fall#IMP#CAP position#PL#2PL#POSS.__  
+> <span class="dinlih" lang="x-chakobsa">__fall#IMP#CAP position#PL#2PL#POSS.__</span>  
 > "Take your positions."
 
 > **STILGAR**  
@@ -303,8 +303,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Arrakis must be freed by its own people!"
 
 > **PAUL**  
-> __1SG#CAP necessary learn way_g#PL#2PL_POSS.__  
-> <span class="dinlih" lang="x-chakobsa">__1SG#CAP necessary learn way_g#PL#2PL_POSS.__</span>  
+> __1SG#CAP necessary learn way_g#PL#2PL#POSS.__  
+> <span class="dinlih" lang="x-chakobsa">__1SG#CAP necessary learn way_g#PL#2PL#POSS.__</span>  
 > "I’m here to learn your ways."
 
 > **JESSICA**  
@@ -758,9 +758,9 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "LISAN AL-GAIB!!!!"
 
 > **CHANI**  
-> __NEG#CAP know_l#3SG_NEG cross! funny#CAP stilgar_5#CAP die_u#NEG_OBJ. see_h#3SG_NEG#CAP path#ACC which_2?__  
-> <span class="dinlih" lang="x-chakobsa">__NEG#CAP know_l#3SG_NEG cross! funny#CAP stilgar_5#CAP die_u#NEG_OBJ. see_h#3SG_NEG#CAP path#ACC which_2?__</span>  
-> "He see_h#3SG_NEG’t know how to cross! Stilgar is going to get him killed. What is he trying to prove?"
+> __NEG#CAP know_l#NEG cross! funny#CAP stilgar_5#CAP die_u#NEG_OBJ. see_h#NEG#CAP path#ACC which_2?__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP know_l#NEG cross! funny#CAP stilgar_5#CAP die_u#NEG_OBJ. see_h#NEG#CAP path#ACC which_2?__</span>  
+> "He see_h#NEG’t know how to cross! Stilgar is going to get him killed. What is he trying to prove?"
 
 > **SHISHAKLI**  
 > __believe#2SG#IMPF#CAP that?__  

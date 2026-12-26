@@ -12,30 +12,30 @@ Documented Neo-Chakobsa greetings and expressions from David J. Peterson's Chako
 > <span class="dinlih" lang="x-chakobsa">__day#CAP good__</span>  
 > "Good day, good afternoon" (`fizib` day + `gaha` good)
 
-> __water#1PL_POSS#CAP water#2SG_POSS#ALL__  
-> <span class="dinlih" lang="x-chakobsa">__water#1PL_POSS#CAP water#2SG_POSS#ALL__</span>  
+> __water#1PL#POSS#CAP water#2SG#POSS#ALL__  
+> <span class="dinlih" lang="x-chakobsa">__water#1PL#POSS#CAP water#2SG#POSS#ALL__</span>  
 > "Welcome" (lit. *our water to your water*; compare *ekkerim a-kairash*)
 
 ## Gratitude (inflected verbs & prepositions)
 
 In Neo-Chakobsa, the benefactive preposition `ru` ("to, for") inflects for the person and number of its object (`rush` 2SG, `ruk` 2PL), while `fadil` ("to thank") inflects for subject person and number (`-ii` 1SG, `-im` 1PL).
 
-> __thank#1SG_IMPF#CAP to#2SG_OBJ__  
-> <span class="dinlih" lang="x-chakobsa">__thank#1SG_IMPF#CAP to#2SG_OBJ__</span>  
+> __thank#IMPF#1SG#CAP to#2SG#OBJ__  
+> <span class="dinlih" lang="x-chakobsa">__thank#IMPF#1SG#CAP to#2SG#OBJ__</span>  
 > "Thank you" (I thank you, sg.)
 
-> __thank#1SG_IMPF#CAP to#2PL_OBJ__  
-> <span class="dinlih" lang="x-chakobsa">__thank#1SG_IMPF#CAP to#2PL_OBJ__</span>  
+> __thank#IMPF#1SG#CAP to#2PL#OBJ__  
+> <span class="dinlih" lang="x-chakobsa">__thank#IMPF#1SG#CAP to#2PL#OBJ__</span>  
 > "Thank you" (I thank you, pl.)
 
-> __thank#1PL_IMPF#CAP to#2PL_OBJ__  
-> <span class="dinlih" lang="x-chakobsa">__thank#1PL_IMPF#CAP to#2PL_OBJ__</span>  
+> __thank#IMPF#1PL#CAP to#2PL#OBJ__  
+> <span class="dinlih" lang="x-chakobsa">__thank#IMPF#1PL#CAP to#2PL#OBJ__</span>  
 > "Thank you" (we thank you, pl.)
 
 ## Idioms
 
-> __whisper#3SG_IMPF#CAP unseen#SACR__  
-> <span class="dinlih" lang="x-chakobsa">__whisper#3SG_IMPF#CAP unseen#SACR__</span>  
+> __whisper#IMPF#3SG#CAP unseen#SACR__  
+> <span class="dinlih" lang="x-chakobsa">__whisper#IMPF#3SG#CAP unseen#SACR__</span>  
 > "The universe is whispering"
 
 > __whisper#CAP unseen#SACR__  

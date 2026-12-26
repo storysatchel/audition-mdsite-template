@@ -18,6 +18,6 @@ A collection of Neo-Chakobsa texts, phrasebooks, and inflectional paradigms rend
 
 ## Quick sample
 
-> __hello#CAP greeting. thank#1SG_IMPF#CAP to#2PL_OBJ.__  
-> <span class="dinlih" lang="x-chakobsa">__hello#CAP greeting. thank#1SG_IMPF#CAP to#2PL_OBJ.__</span>  
+> __hello#CAP greeting. thank#IMPF#1SG#CAP to#2PL#OBJ.__  
+> <span class="dinlih" lang="x-chakobsa">__hello#CAP greeting. thank#IMPF#1SG#CAP to#2PL#OBJ.__</span>  
 > "Hello / greetings. I thank you (all)."

@@ -8,8 +8,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part One* (2021), compil
 > "You’re Fremen."
 
 > **SHADOUT MAPES**  
-> __FUT#CAP secure opinion CONJ death#ACC hand#PL#LOC#3SG_POSS.__  
-> <span class="dinlih" lang="x-chakobsa">__FUT#CAP secure opinion CONJ death#ACC hand#PL#LOC#3SG_POSS.__</span>  
+> __FUT#CAP secure opinion CONJ death#ACC hand#PL#LOC#3SG#POSS.__  
+> <span class="dinlih" lang="x-chakobsa">__FUT#CAP secure opinion CONJ death#ACC hand#PL#LOC#3SG#POSS.__</span>  
 > "He shall hold life and death in his hands."
 
 > **DUNCAN IDAHO**  
@@ -23,8 +23,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part One* (2021), compil
 > "I recognize you."
 
 > **KYNES**  
-> __FUT#CAP know_2 way_g#PL#2PL_POSS as_like#REL#SG born#3SG#PERF 3PL_OBJ.__  
-> <span class="dinlih" lang="x-chakobsa">__FUT#CAP know_2 way_g#PL#2PL_POSS as_like#REL#SG born#3SG#PERF 3PL_OBJ.__</span>  
+> __FUT#CAP know_2 way_g#PL#2PL#POSS as_like#REL#SG born#3SG#PERF 3PL_OBJ.__  
+> <span class="dinlih" lang="x-chakobsa">__FUT#CAP know_2 way_g#PL#2PL#POSS as_like#REL#SG born#3SG#PERF 3PL_OBJ.__</span>  
 > "He shall know your ways as though born to them."
 
 > **MALE FREMEN (O.S.)**  
@@ -33,13 +33,13 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part One* (2021), compil
 > "They are not of the desert!"
 
 > **STILGAR**  
-> __fade#3SG#IMPF#CAP night. MOD_must#CAP go_as_far_as Sietch#ALL night_2#CAP. PROX#CAP fate#GEN#PL stranger#GEN#PL here_3 decide#PASS#INF DEM_FAR. until_then#CAP countenance#1SG_POSS 3PL_OBJ! word#1SG_POSS#CAP 3PL_LOC.__  
-> <span class="dinlih" lang="x-chakobsa">__fade#3SG#IMPF#CAP night. MOD_must#CAP go_as_far_as Sietch#ALL night_2#CAP. PROX#CAP fate#GEN#PL stranger#GEN#PL here_3 decide#PASS#INF DEM_FAR. until_then#CAP countenance#1SG_POSS 3PL_OBJ! word#1SG_POSS#CAP 3PL_LOC.__</span>  
+> __fade#3SG#IMPF#CAP night. MOD_must#CAP go_as_far_as Sietch#ALL night_2#CAP. PROX#CAP fate#GEN#PL stranger#GEN#PL here_3 decide#PASS#INF DEM_FAR. until_then#CAP countenance#1SG#POSS 3PL_OBJ! word#1SG#POSS#CAP 3PL_LOC.__  
+> <span class="dinlih" lang="x-chakobsa">__fade#3SG#IMPF#CAP night. MOD_must#CAP go_as_far_as Sietch#ALL night_2#CAP. PROX#CAP fate#GEN#PL stranger#GEN#PL here_3 decide#PASS#INF DEM_FAR. until_then#CAP countenance#1SG#POSS 3PL_OBJ! word#1SG#POSS#CAP 3PL_LOC.__</span>  
 > "The night is fading. We must reach Sietch Tabr. The fates of these strangers will be decided there. Until then they have my countenance! My word is on them."
 
 > **JESSICA**  
-> __tell#3PL#OBJ#CAP stop hunt son#1SG_POSS.__  
-> <span class="dinlih" lang="x-chakobsa">__tell#3PL#OBJ#CAP stop hunt son#1SG_POSS.__</span>  
+> __tell#3PL#OBJ#CAP stop hunt son#1SG#POSS.__  
+> <span class="dinlih" lang="x-chakobsa">__tell#3PL#OBJ#CAP stop hunt son#1SG#POSS.__</span>  
 > "Tell them to stop hunting my son."
 
 > **GROUP**  
@@ -48,8 +48,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part One* (2021), compil
 > "Let’s go."
 
 > **FREMEN**  
-> __by_power#CAP! by_might#CAP! strike_t#3SG#OBJ#CAP! strike#CAP quick! VOC#CAP jamis_5#CAP! jump#CAP! see_c#3SG#OBJ#CAP! hit#CAP blade#2SG_POSS! kill#3SG#OBJ#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__by_power#CAP! by_might#CAP! strike_t#3SG#OBJ#CAP! strike#CAP quick! VOC#CAP jamis_5#CAP! jump#CAP! see_c#3SG#OBJ#CAP! hit#CAP blade#2SG_POSS! kill#3SG#OBJ#CAP!__</span>  
+> __by_power#CAP! by_might#CAP! strike_t#3SG#OBJ#CAP! strike#CAP quick! VOC#CAP jamis_5#CAP! jump#CAP! see_c#3SG#OBJ#CAP! hit#CAP blade#2SG#POSS! kill#3SG#OBJ#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__by_power#CAP! by_might#CAP! strike_t#3SG#OBJ#CAP! strike#CAP quick! VOC#CAP jamis_5#CAP! jump#CAP! see_c#3SG#OBJ#CAP! hit#CAP blade#2SG#POSS! kill#3SG#OBJ#CAP!__</span>  
 > "By power! By might! Strike him! Strike fast! Hey Jamis! Jump! Make him see! Use your blade! Kill him!"
 
 > **STILGAR**  
@@ -58,8 +58,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part One* (2021), compil
 > "Silence!"
 
 > **MALE FREMEN**  
-> __MOD_must#CAP gather we from_th#3SG_POSS#ABL.__  
-> <span class="dinlih" lang="x-chakobsa">__MOD_must#CAP gather we from_th#3SG_POSS#ABL.__</span>  
+> __MOD_must#CAP gather we from_th#3SG#POSS#ABL.__  
+> <span class="dinlih" lang="x-chakobsa">__MOD_must#CAP gather we from_th#3SG#POSS#ABL.__</span>  
 > "We must get his body’s water."
 
 > **FEMALE FREMEN**  
@@ -68,8 +68,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part One* (2021), compil
 > "Quick! Quick!"
 
 > **STILGAR**  
-> __water_ek#1PL_POSS#CAP water#2SG_POSS#ALL!__  
-> <span class="dinlih" lang="x-chakobsa">__water_ek#1PL_POSS#CAP water#2SG_POSS#ALL!__</span>  
+> __water_ek#1PL#POSS#CAP water#2SG#POSS#ALL!__  
+> <span class="dinlih" lang="x-chakobsa">__water_ek#1PL#POSS#CAP water#2SG#POSS#ALL!__</span>  
 > "Welcome!"
 
 > **GROUP**  
@@ -88,8 +88,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part One* (2021), compil
 > "He looks young to me."
 
 > **GROUP**  
-> __coffee#CAP good_2, VOC friend#1SG_POSS.__  
-> <span class="dinlih" lang="x-chakobsa">__coffee#CAP good_2, VOC friend#1SG_POSS.__</span>  
+> __coffee#CAP good_2, VOC friend#1SG#POSS.__  
+> <span class="dinlih" lang="x-chakobsa">__coffee#CAP good_2, VOC friend#1SG#POSS.__</span>  
 > "Good coffee, friend."
 
 > **GROUP**  

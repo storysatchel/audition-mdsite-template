@@ -1,15 +1,20 @@
 ---
-# Idiomatic Neo-Chakobsa morphology for Audition (au)
-# General phonological & morphological rules, with true irregulars listed first.
+# Compositional Neo-Chakobsa morphology for Audition (au)
+# Every feature is its own #TAG, applied sequentially left-to-right.
 
 inflections:
   # --- Nominal Number ---
   PL:
+    - ["bit$", "bet"]
     - ["^rudhi$", "raudhi"]
     - ["^dimib$", "daimib"]
     - ["^kaira$", "kairaa"]
+    - ["^gefth$", "gefth"]
+    - ["^ofma$", "ofma"]
     - ["([aeiou])$", "$1n"]
     - ["$", "i"]
+  SG:
+    - ["^(.*)$", "$1"]
 
   # --- Nominal Case ---
   NOM:
@@ -32,11 +37,9 @@ inflections:
     - ["^dimib$", "dimab"]
     - ["^daimib$", "daimab"]
     - ["^sihai$", "sihaya"]
+    - ["^vanir$", "vaanar"]
     - ["([aeiou])$", "$1n"]
     - ["$", "a"]
-  GEN_PL:
-    - ["^vanir$", "vaanar"]
-    - ["$", "sat"]
   LOC:
     - ["^([mbpf])", "um-$1"]
     - ["^(.*)$", "un-$1"]
@@ -56,42 +59,46 @@ inflections:
     - ["^daimib$", "is-taimab"]
     - ["^(.*)$", "is-$1"]
 
-  # --- Nominal Possessives & Prefix ---
-  1SG_POSS:
-    - ["[ai]$", "ii"]
-    - ["$", "ii"]
-  2SG_POSS:
-    - ["^dimib$", "dimbish"]
-    - ["^kaira$", "kairash"]
-    - ["a$", "ash"]
-    - ["$", "ish"]
-  3SG_POSS:
-    - ["^(.*)$", "$1ha"]
-  1PL_POSS:
-    - ["^ekkeri$", "ekkerim"]
-    - ["a$", "im"]
-    - ["$", "im"]
-  2PL_POSS:
-    - ["a$", "ak"]
-    - ["$", "ak"]
-  POSS:
-    - ["^(.*)$", "$1’s"]
-  SACR:
-    - ["^(.*)$", "al-$1"]
-  SACR_JOIN:
-    - ["^(.*)$", "al$1"]
+  # --- Voice (applied first on verb citation form) ---
+  CAUS:
+    - ["^dimala$", "dimmuul"]
+    - ["^bela$", "belluu"]
+    - ["^heshiga$", "heshshuug"]
+    - ["^gasa$", "gassu"]
+    - ["^(.*)$", "$1"]
+  PASS:
+    - ["^dimala$", "dimaalas"]
+    - ["^bela$", "belaas"]
+    - ["^heshiga$", "heshiigas"]
+    - ["a$", "aas"]
+    - ["$", "as"]
 
-  # --- Inflected Prepositions ---
-  2SG_OBJ:
-    - ["^ru$", "rush"]
-  2PL_OBJ:
-    - ["^ru$", "ruk"]
+  # --- Aspect (applied after Voice) ---
+  IMPF:
+    - ["^dimala$", "dimaal"]
+    - ["^heshiga$", "heshiig"]
+    - ["^(.*)$", "$1"]
+  PERF:
+    - ["^dimala$", "dinl"]
+    - ["^bela$", "bell"]
+    - ["^heshiga$", "heshg"]
+    - ["^dimmuul$", "dimmul"]
+    - ["^belluu$", "bellu"]
+    - ["^heshshuug$", "heshshug"]
+    - ["^dimaalas$", "dinlas"]
+    - ["^belaas$", "bellas"]
+    - ["^heshiigas$", "heshgas"]
+    - ["^(.*)$", "$1"]
 
-  # --- Compositional Person / Number / Voice / Mood / Object ---
+  # --- Person / Number / Relative / Mood ---
   1SG:
     - ["^dimala$", "dimaalii"]
     - ["^bela$", "belii"]
+    - ["^belluu$", "belluuyi"]
+    - ["^bellu$", "belluyi"]
     - ["^heshiga$", "heshiigii"]
+    - ["^rudhi$", "rudhii"]
+    - ["^gifth$", "gifthii"]
     - ["^marri$", "marrii"]
     - ["^azaagaha$", "azaagahayi"]
     - ["[ai]$", "ii"]
@@ -100,260 +107,123 @@ inflections:
     - ["^ru$", "rush"]
     - ["^dimala$", "dimaalash"]
     - ["^yuchaa$", "yuchaash"]
+    - ["^dimib$", "dimbish"]
+    - ["^kaira$", "kairash"]
+    - ["^dinl$", "dinlasha"]
+    - ["^bell$", "bellasha"]
+    - ["^heshg$", "heshgasha"]
+    - ["^bellu$", "bellushu"]
+    - ["^belluu$", "belluush"]
+    - ["^dimmul$", "dimmulash"]
+    - ["^heshshug$", "heshshugash"]
     - ["ii$", "iish"]
+    - ["(as|ul|ug)$", "$1ash"]
     - ["a$", "aash"]
     - ["$", "ash"]
   3SG:
-    - ["as$", "as’ha"]
+    - ["^ru$", "ruha"]
     - ["^dimala$", "dimaalaha"]
     - ["^zeyasha$", "zeyaashaha"]
     - ["^qula$", "qullaha"]
+    - ["^dinl$", "dinlaha"]
+    - ["^bell$", "bellaha"]
+    - ["^heshg$", "heshgaha"]
+    - ["^dimmul$", "dimmulha"]
+    - ["^belluu$", "belluuha"]
+    - ["^bellu$", "belluha"]
+    - ["^heshshug$", "heshshukha"]
     - ["^marrii$", "marrii"]
     - ["^azaagaha$", "azaagaha"]
     - ["^yazaalaha$", "yazaalaha"]
     - ["^hesshyu$", "hesshyu"]
     - ["^tasa$", "tasa"]
     - ["^uzzullu$", "uzzullu"]
+    - ["as$", "as’ha"]
+    - ["(ul|ug)$", "$1aha"]
+    - ["i$", "iha"]
     - ["a$", "aaha"]
     - ["$", "aha"]
   1PL:
     - ["^ru$", "rum"]
+    - ["^ekkeri$", "ekkerim"]
+    - ["^kaira$", "ekkerim"]
     - ["^dimala$", "dimaalim"]
+    - ["^bela$", "beliim"]
+    - ["^dinl$", "dinlimi"]
+    - ["^bell$", "bellimi"]
+    - ["^heshg$", "heshgimi"]
+    - ["^bellu$", "bellumu"]
+    - ["^belluu$", "belluum"]
     - ["a$", "iim"]
     - ["$", "im"]
   2PL:
     - ["^ru$", "ruk"]
     - ["^dimala$", "dimaalak"]
+    - ["^dinl$", "dinlaka"]
+    - ["^bell$", "bellaka"]
+    - ["^heshg$", "heshgaka"]
+    - ["^bellu$", "belluku"]
+    - ["^belluu$", "belluuk"]
     - ["a$", "aak"]
     - ["$", "ak"]
   3PL:
     - ["^ru$", "ruk"]
     - ["^dimala$", "dimaalak"]
+    - ["^dinl$", "dinlaka"]
+    - ["^bell$", "bellaka"]
+    - ["^heshg$", "heshgaka"]
     - ["^jara$", "jara"]
+    - ["as$", "asak"]
     - ["a$", "aak"]
     - ["$", "ak"]
-  IMPF:
-    - ["^(.*)$", "$1"]
-  PERF:
-    - ["^(.*)$", "$1"]
-  PASS:
-    - ["a$", "aas"]
-    - ["$", "as"]
-  CAUS:
-    - ["^gasa$", "gassu"]
+  REL:
+    - ["^bela$", "belaabit"]
+    - ["^(dimaal|bell|heshg|dinl|heshiig)$", "$1abit"]
+    - ["a$", "aabit"]
+    - ["^(.*)$", "$1bit"]
+  INF:
+    - ["^belluu$", "bellu"]
+    - ["^bellu$", "belluvu"]
+    - ["^heshshug$", "heshshugu"]
+    - ["^dimmul$", "dimmulu"]
+    - ["^(dimaal|bell|heshg)$", "$1aha"]
+    - ["^dinl$", "dinlaha"]
+    - ["^(dinlas|bellas|heshgas)$", "$1a"]
+    - ["^dimaalas$", "dimalas"]
+    - ["^heshiigas$", "heshigas"]
+    - ["^belaas$", "belas"]
     - ["^(.*)$", "$1"]
   IMP:
     - ["^dimala$", "dinl"]
     - ["^heshiga$", "heshga"]
+    - ["^dimaalas$", "dimalas"]
+    - ["^belaas$", "belas"]
+    - ["^heshiigas$", "heshigas"]
+    - ["^belluu$", "bellu"]
     - ["^(.*)$", "$1"]
-  INF:
+
+  # --- Post-inflection modifiers ---
+  POSS:
+    - ["^Chani$", "Chani’s"]
     - ["^(.*)$", "$1"]
-  SG:
-    - ["^(.*)$", "$1"]
-  REL:
-    - ["^(.*)$", "$1bit"]
   OBJ:
     - ["^ru$", "ruk"]
-    - ["^rum$", "rum"]
+    - ["^(rush|ruk|rum)$", "$1"]
     - ["sh$", "shii"]
     - ["aaha$", "aahao"]
     - ["ii$", "iiho"]
     - ["u$", "uho"]
     - ["a$", "akaa"]
     - ["$", "ho"]
-  1SG_OBJ:
-    - ["^(.*)$", "$1yi"]
-  3SG_NEG:
+  SACR:
+    - ["^(.*)$", "al-$1"]
+  SACR_JOIN:
+    - ["^(.*)$", "al$1"]
+  ADJ:
+    - ["i$", "ii"]
+    - ["$", "ii"]
+  NEG:
     - ["a$", "araha"]
     - ["$", "hama"]
   NEG_OBJ:
     - ["^(.*)$", "$1-ho"]
-
-  # --- Paradigm-grid combined tags (used by paradigms.md.au & source.md.au) ---
-  1SG_IMPF:
-    - ["^dimala$", "dimaalii"]
-    - ["^bela$", "belii"]
-    - ["^heshiga$", "heshiigii"]
-    - ["a$", "ii"]
-    - ["$", "ii"]
-  2SG_IMPF:
-    - ["^dimala$", "dimaalash"]
-    - ["^yuchaa$", "yuchaash"]
-    - ["^heshiga$", "heshiigash"]
-    - ["a$", "aash"]
-    - ["$", "ash"]
-  3SG_IMPF:
-    - ["^dimala$", "dimaalaha"]
-    - ["^heshiga$", "heshiigaha"]
-    - ["a$", "aaha"]
-    - ["$", "aha"]
-  REL_SG_IMPF:
-    - ["^dimala$", "dimaalabit"]
-    - ["^heshiga$", "heshiigabit"]
-    - ["a$", "aabit"]
-    - ["$", "abit"]
-  1PL_IMPF:
-    - ["^dimala$", "dimaalim"]
-    - ["^heshiga$", "heshiigim"]
-    - ["a$", "iim"]
-    - ["$", "im"]
-  2PL_IMPF:
-    - ["^dimala$", "dimaalak"]
-    - ["^heshiga$", "heshiigak"]
-    - ["a$", "aak"]
-    - ["$", "ak"]
-  3PL_IMPF:
-    - ["^dimala$", "dimaalak"]
-    - ["^heshiga$", "heshiigak"]
-    - ["a$", "aak"]
-    - ["$", "ak"]
-  REL_PL_IMPF:
-    - ["^dimala$", "dimaalabet"]
-    - ["^heshiga$", "heshiigabet"]
-    - ["a$", "aabet"]
-    - ["$", "abet"]
-  1SG_PERF:
-    - ["^dimala$", "dinlii"]
-    - ["^bela$", "bellii"]
-    - ["^heshiga$", "heshgii"]
-  2SG_PERF:
-    - ["^dimala$", "dinlasha"]
-    - ["^bela$", "bellasha"]
-    - ["^heshiga$", "heshgasha"]
-  3SG_PERF:
-    - ["^dimala$", "dinlaha"]
-    - ["^bela$", "bellaha"]
-    - ["^heshiga$", "heshgaha"]
-  REL_SG_PERF:
-    - ["^dimala$", "dinlabit"]
-    - ["^bela$", "bellabit"]
-    - ["^heshiga$", "heshgabit"]
-  1PL_PERF:
-    - ["^dimala$", "dinlimi"]
-    - ["^bela$", "bellimi"]
-    - ["^heshiga$", "heshgimi"]
-  2PL_PERF:
-    - ["^dimala$", "dinlaka"]
-    - ["^bela$", "bellaka"]
-    - ["^heshiga$", "heshgaka"]
-  3PL_PERF:
-    - ["^dimala$", "dinlaka"]
-    - ["^bela$", "bellaka"]
-    - ["^heshiga$", "heshgaka"]
-  REL_PL_PERF:
-    - ["^dimala$", "dinlabet"]
-    - ["^bela$", "bellabet"]
-    - ["^heshiga$", "heshgabet"]
-  PERF_INF:
-    - ["^dimala$", "dinlaha"]
-    - ["^bela$", "bellaha"]
-    - ["^heshiga$", "heshgaha"]
-  CAUS_1SG_IMPF:
-    - ["^dimala$", "dimmuulii"]
-    - ["^bela$", "belluuyi"]
-    - ["^heshiga$", "heshshuugii"]
-  CAUS_2SG_IMPF:
-    - ["^dimala$", "dimmuulash"]
-    - ["^bela$", "belluush"]
-    - ["^heshiga$", "heshshuugash"]
-  CAUS_3SG_IMPF:
-    - ["^dimala$", "dimmuulaha"]
-    - ["^bela$", "belluuha"]
-    - ["^heshiga$", "heshshuugaha"]
-  CAUS_1PL_IMPF:
-    - ["^dimala$", "dimmuulim"]
-    - ["^bela$", "belluum"]
-    - ["^heshiga$", "heshshuugim"]
-  CAUS_2PL_IMPF:
-    - ["^dimala$", "dimmuulak"]
-    - ["^bela$", "belluuk"]
-    - ["^heshiga$", "heshshuugak"]
-  CAUS_1SG_PERF:
-    - ["^dimala$", "dimmulii"]
-    - ["^bela$", "belluyi"]
-    - ["^heshiga$", "heshshugii"]
-  CAUS_2SG_PERF:
-    - ["^dimala$", "dimmulash"]
-    - ["^bela$", "bellushu"]
-    - ["^heshiga$", "heshshugash"]
-  CAUS_3SG_PERF:
-    - ["^dimala$", "dimmulha"]
-    - ["^bela$", "belluha"]
-    - ["^heshiga$", "heshshukha"]
-  CAUS_1PL_PERF:
-    - ["^dimala$", "dimmulim"]
-    - ["^bela$", "bellumu"]
-    - ["^heshiga$", "heshshugim"]
-  CAUS_2PL_PERF:
-    - ["^dimala$", "dimmulak"]
-    - ["^bela$", "belluku"]
-    - ["^heshiga$", "heshshugak"]
-  CAUS_INF:
-    - ["^dimala$", "dimmuul"]
-    - ["^bela$", "bellu"]
-    - ["^heshiga$", "heshshuug"]
-  CAUS_IMP:
-    - ["^dimala$", "dimmuul"]
-    - ["^bela$", "bellu"]
-    - ["^heshiga$", "heshshuug"]
-  PASS_1SG_IMPF:
-    - ["^dimala$", "dimaalasii"]
-    - ["^bela$", "belaasii"]
-    - ["^heshiga$", "heshiigasii"]
-  PASS_2SG_IMPF:
-    - ["^dimala$", "dimaalasash"]
-    - ["^bela$", "belaasash"]
-    - ["^heshiga$", "heshiigasash"]
-  PASS_3SG_IMPF:
-    - ["^dimala$", "dimaalas'ha"]
-    - ["^bela$", "belaas'ha"]
-    - ["^heshiga$", "heshiigas'ha"]
-  PASS_1PL_IMPF:
-    - ["^dimala$", "dimaalasim"]
-    - ["^bela$", "belaasim"]
-    - ["^heshiga$", "heshiigasim"]
-  PASS_2PL_IMPF:
-    - ["^dimala$", "dimaalasak"]
-    - ["^bela$", "belaasak"]
-    - ["^heshiga$", "heshiigasak"]
-    - ["a$", "aasak"]
-    - ["$", "asak"]
-  PASS_3PL_IMPF:
-    - ["^dimala$", "dimaalasak"]
-    - ["^bela$", "belaasak"]
-    - ["^heshiga$", "heshiigasak"]
-    - ["a$", "aasak"]
-    - ["$", "asak"]
-  PASS_1SG_PERF:
-    - ["^dimala$", "dinlasii"]
-    - ["^bela$", "bellasii"]
-    - ["^heshiga$", "heshgasii"]
-  PASS_2SG_PERF:
-    - ["^dimala$", "dinlasash"]
-    - ["^bela$", "bellasash"]
-    - ["^heshiga$", "heshgasash"]
-  PASS_3SG_PERF:
-    - ["^dimala$", "dinlas'ha"]
-    - ["^bela$", "bellas'ha"]
-    - ["^heshiga$", "heshgas'ha"]
-  PASS_1PL_PERF:
-    - ["^dimala$", "dinlasim"]
-    - ["^bela$", "bellasim"]
-    - ["^heshiga$", "heshgasim"]
-  PASS_2PL_PERF:
-    - ["^dimala$", "dinlasak"]
-    - ["^bela$", "bellasak"]
-    - ["^heshiga$", "heshgasak"]
-  PASS_INF:
-    - ["^dimala$", "dimalas"]
-    - ["^bela$", "belas"]
-    - ["^heshiga$", "heshigas"]
-    - ["a$", "as"]
-    - ["$", "as"]
-  PASS_IMP:
-    - ["^dimala$", "dimalas"]
-    - ["^bela$", "belas"]
-    - ["^heshiga$", "heshigas"]
-  ADJ:
-    - ["i$", "ii"]
-    - ["$", "ii"]

@@ -3,33 +3,33 @@
 Rendered from `src/lexicon.csv` and `src/morphology.yaml` via Audition (`au -s`) in both Latin transliteration (hover any word for its morphological gloss) and *Dinlih* script. Lines 1, 3, and 5 match David J. Peterson and Jessie Peterson's primary plate (22 December 2026); lines 2, 4, and 6 use poster-inferred glosses.¹
 
 > **Line 1**  
-> __guide#2SG_IMPF#CAP hand#1SG_POSS, VOC prophet__  
-> <span class="dinlih" lang="x-chakobsa">__guide#2SG_IMPF#CAP hand#1SG_POSS, VOC prophet__</span>  
+> __guide#IMPF#2SG#CAP hand#1SG#POSS, VOC prophet__  
+> <span class="dinlih" lang="x-chakobsa">__guide#IMPF#2SG#CAP hand#1SG#POSS, VOC prophet__</span>  
 > "You guide my hand, O Prophet"
 
 > **Line 2**  
-> __PROX#CAP VOC prophet VOC prophet, hand#1SG_POSS VOC prophet__  
-> <span class="dinlih" lang="x-chakobsa">__PROX#CAP VOC prophet VOC prophet, hand#1SG_POSS VOC prophet__</span>  
+> __PROX#CAP VOC prophet VOC prophet, hand#1SG#POSS VOC prophet__  
+> <span class="dinlih" lang="x-chakobsa">__PROX#CAP VOC prophet VOC prophet, hand#1SG#POSS VOC prophet__</span>  
 > "O Prophet, O Prophet — my hand, O Prophet"¹
 
 > **Line 3**  
-> __hold#3SG_IMPF#CAP hand#1SG_POSS knife#2SG_POSS#SACR__  
-> <span class="dinlih" lang="x-chakobsa">__hold#3SG_IMPF#CAP hand#1SG_POSS knife#2SG_POSS#SACR__</span>  
+> __hold#IMPF#3SG#CAP hand#1SG#POSS knife#2SG#POSS#SACR__  
+> <span class="dinlih" lang="x-chakobsa">__hold#IMPF#3SG#CAP hand#1SG#POSS knife#2SG#POSS#SACR__</span>  
 > "My hand holds your sacred knife"
 
 > **Line 4**  
-> __DIST#CAP knife#2SG_POSS#SACR_JOIN knife#2SG_POSS#SACR_JOIN, hand#1SG_POSS knife#2SG_POSS#SACR_JOIN__  
-> <span class="dinlih" lang="x-chakobsa">__DIST#CAP knife#2SG_POSS#SACR_JOIN knife#2SG_POSS#SACR_JOIN, hand#1SG_POSS knife#2SG_POSS#SACR_JOIN__</span>  
+> __DIST#CAP knife#2SG#POSS#SACR_JOIN knife#2SG#POSS#SACR_JOIN, hand#1SG#POSS knife#2SG#POSS#SACR_JOIN__  
+> <span class="dinlih" lang="x-chakobsa">__DIST#CAP knife#2SG#POSS#SACR_JOIN knife#2SG#POSS#SACR_JOIN, hand#1SG#POSS knife#2SG#POSS#SACR_JOIN__</span>  
 > "Your sacred knife, your sacred knife — my hand, your sacred knife"¹
 
 > **Line 5**  
-> __point#2SG_IMPF#CAP way#1SG_POSS#SACR, VOC prophet__  
-> <span class="dinlih" lang="x-chakobsa">__point#2SG_IMPF#CAP way#1SG_POSS#SACR, VOC prophet__</span>  
+> __point#IMPF#2SG#CAP way#1SG#POSS#SACR, VOC prophet__  
+> <span class="dinlih" lang="x-chakobsa">__point#IMPF#2SG#CAP way#1SG#POSS#SACR, VOC prophet__</span>  
 > "You point my exalted way, O prophet"
 
 > **Line 6**  
-> __DIST#CAP VOC prophet VOC prophet, way#1SG_POSS#SACR VOC prophet__  
-> <span class="dinlih" lang="x-chakobsa">__DIST#CAP VOC prophet VOC prophet, way#1SG_POSS#SACR VOC prophet__</span>  
+> __DIST#CAP VOC prophet VOC prophet, way#1SG#POSS#SACR VOC prophet__  
+> <span class="dinlih" lang="x-chakobsa">__DIST#CAP VOC prophet VOC prophet, way#1SG#POSS#SACR VOC prophet__</span>  
 > "O Prophet, O Prophet — my exalted way, O Prophet"¹
 
 Lines 7 and 8 in the full track repeat lines 1 and 6.
