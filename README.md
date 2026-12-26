@@ -1,6 +1,9 @@
-# Audition + mdsite template
+# Fremen language workshop
 
-This repo is a starting point for creating a conlang with [Audition](https://github.com/benchristel/audition), and presenting it
-as a webpage made with [mdsite](https://github.com/benchristel/mdsite).
+A non-canon fan workshop on the Desert Chant. Content and its source limitations are documented in the site.
 
-To use it, you will first need to install both of those tools.
+## Build
+
+Install [Audition](https://github.com/benchristel/audition) (`au`) and [mdsite](https://github.com/benchristel/mdsite) (`npm install -g @benchristel/mdsite`). From the repository root, run `./build`. Audition compiles `src/*.md.au` into `src/*.md`, then mdsite generates the checked-in `docs/` site. Do not edit generated files directly. The template's `lexicon.csv` and `morphology.yaml` are retained because Audition requires them; their sample entry is not site content.
+
+Serve `docs/` with any static HTTP server, for example `npx http-server docs -p 3000`. Links are relative so the site also works under a project subpath. GitHub Pages is not configured by this repository alone.
