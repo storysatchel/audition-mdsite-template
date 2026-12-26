@@ -1,4 +1,6 @@
 source.html
+part-one.html
+part-two.html
 declaration.html
 greetings.html
 paradigms.html
