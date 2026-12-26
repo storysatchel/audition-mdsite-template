@@ -13,8 +13,8 @@
   letter-spacing: 0.01em;
 }
 
-.au-target + .au-target {
-  margin-left: 0.35em;
+.au-target {
+  display: block;
 }
 
 .au-ipa {

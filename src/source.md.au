@@ -4,32 +4,26 @@ Rendered from `src/lexicon.csv` and `src/morphology.yaml` via Audition (`au -s`)
 
 > **Line 1**  
 > __guide#IMPF#2SG#CAP hand#1SG#POSS, VOC prophet__  
-> <span class="dinlih" lang="x-chakobsa">__guide#IMPF#2SG#CAP hand#1SG#POSS, VOC prophet__</span>  
 > "You guide my hand, O Prophet"
 
 > **Line 2**  
 > __PROX#CAP VOC prophet VOC prophet, hand#1SG#POSS VOC prophet__  
-> <span class="dinlih" lang="x-chakobsa">__PROX#CAP VOC prophet VOC prophet, hand#1SG#POSS VOC prophet__</span>  
 > "O Prophet, O Prophet — my hand, O Prophet"¹
 
 > **Line 3**  
 > __hold#IMPF#3SG#CAP hand#1SG#POSS knife#2SG#POSS#SACR__  
-> <span class="dinlih" lang="x-chakobsa">__hold#IMPF#3SG#CAP hand#1SG#POSS knife#2SG#POSS#SACR__</span>  
 > "My hand holds your sacred knife"
 
 > **Line 4**  
 > __DIST#CAP knife#2SG#POSS#SACR_JOIN knife#2SG#POSS#SACR_JOIN, hand#1SG#POSS knife#2SG#POSS#SACR_JOIN__  
-> <span class="dinlih" lang="x-chakobsa">__DIST#CAP knife#2SG#POSS#SACR_JOIN knife#2SG#POSS#SACR_JOIN, hand#1SG#POSS knife#2SG#POSS#SACR_JOIN__</span>  
 > "Your sacred knife, your sacred knife — my hand, your sacred knife"¹
 
 > **Line 5**  
 > __point#IMPF#2SG#CAP way#1SG#POSS#SACR, VOC prophet__  
-> <span class="dinlih" lang="x-chakobsa">__point#IMPF#2SG#CAP way#1SG#POSS#SACR, VOC prophet__</span>  
 > "You point my exalted way, O prophet"
 
 > **Line 6**  
 > __DIST#CAP VOC prophet VOC prophet, way#1SG#POSS#SACR VOC prophet__  
-> <span class="dinlih" lang="x-chakobsa">__DIST#CAP VOC prophet VOC prophet, way#1SG#POSS#SACR VOC prophet__</span>  
 > "O Prophet, O Prophet — my exalted way, O Prophet"¹
 
 Lines 7 and 8 in the full track repeat lines 1 and 6.
