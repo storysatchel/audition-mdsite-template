@@ -227,3 +227,37 @@ inflections:
     - ["$", "hama"]
   NEG_OBJ:
     - ["^(.*)$", "$1-ho"]
+
+targets:
+  transliteration:
+    column: translation
+    fallback: require-explicit
+    capPolicy: ApplyCap
+  ipa:
+    fallback:
+      convertFrom: transliteration
+    capPolicy: NoOp
+    post:
+      - ["[Cc]h", "tʃ"]
+      - ["[Ss]h", "ʃ"]
+      - ["[Zz]h", "ʒ"]
+      - ["[Tt]h", "θ"]
+      - ["[Dd]h", "ð"]
+      - ["[Kk]h", "x"]
+      - ["[Gg]h", "ɣ"]
+      - ["[Aa]a", "aː"]
+      - ["[Ii]i", "iː"]
+      - ["[Uu]u", "uː"]
+      - ["[Ee]e", "eː"]
+      - ["[Oo]o", "oː"]
+      - ["’|'", "ʔ"]
+      - ["[Rr]", "ɾ"]
+      - ["[Yy]", "j"]
+      - ["[Ññ]", "ŋ"]
+      - ["^(.*)$", "$1"]
+  dinlih:
+    fallback:
+      convertFrom: transliteration
+    capPolicy: NoOp
+    post:
+      - ["’", "'"]

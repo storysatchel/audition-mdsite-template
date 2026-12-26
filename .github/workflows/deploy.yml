@@ -31,12 +31,12 @@ jobs:
 
       - name: Install Audition
         run: |
-          git clone --depth 1 https://github.com/benchristel/audition.git /tmp/audition
+          git clone --depth 1 https://github.com/gavmor/audition.git /tmp/audition
           cd /tmp/audition && bun install
 
       - name: Build site with Audition and mdsite
         run: |
-          (cd src && rm -f *.md && /tmp/audition/au -s)
+          (cd src && rm -f *.md && /tmp/audition/au -s --targets transliteration,ipa,dinlih)
           npx -y @benchristel/mdsite
 
       - name: Upload Pages artifact

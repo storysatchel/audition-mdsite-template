@@ -13,6 +13,26 @@
   letter-spacing: 0.01em;
 }
 
+.au-target + .au-target {
+  margin-left: 0.35em;
+}
+
+.au-ipa {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.85em;
+  opacity: 0.85;
+}
+
+.au-ipa::before { content: "/"; }
+.au-ipa::after { content: "/"; }
+
+.au-dinlih {
+  font-family: "Chakobsa", sans-serif;
+  font-size: 0.7rem;
+  font-weight: 400;
+  font-synthesis: none;
+}
+
 .dinlih-output {
   font-size: 1.15rem;
   min-height: 5rem;
