@@ -28,8 +28,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Quickly! Quick-quick!"
 
 > **GROUP**  
-> __chahama_IMPR#CAP gloss_7.__  
-> <span class="dinlih" lang="x-chakobsa">__chahama_IMPR#CAP gloss_7.__</span>  
+> __fall_IMP#CAP gloss_7.__  
+> <span class="dinlih" lang="x-chakobsa">__fall_IMP#CAP gloss_7.__</span>  
 > "Take your positions."
 
 > **STILGAR**  
@@ -308,13 +308,13 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "I’m here to learn your ways."
 
 > **JESSICA**  
-> __VOC#CAP kwisatz_4#CAP kwisatz#CAP, kwisatz_3 gifi_ACC_SG!__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP kwisatz_4#CAP kwisatz#CAP, kwisatz_3 gifi_ACC_SG!__</span>  
+> __VOC#CAP kwisatz_4#CAP kwisatz#CAP, kwisatz_3 path_ACC_SG!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP kwisatz_4#CAP kwisatz#CAP, kwisatz_3 path_ACC_SG!__</span>  
 > "Kwisatz Haderach, show us the way!"
 
 > **ALTERNATE PRONUNCIATION JESSICA**  
-> __VOC#CAP kwisatz_4#CAP kwisatz_2#CAP, kwisatz_3 gifi_ACC_SG!__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP kwisatz_4#CAP kwisatz_2#CAP, kwisatz_3 gifi_ACC_SG!__</span>  
+> __VOC#CAP kwisatz_4#CAP kwisatz_2#CAP, kwisatz_3 path_ACC_SG!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP kwisatz_4#CAP kwisatz_2#CAP, kwisatz_3 path_ACC_SG!__</span>  
 > "Kwisatz Haderach, show us the way!"
 
 > **JESSICA**  
@@ -358,8 +358,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Like Usul, the strength beneath the base of a pillar."
 
 > **CHANI**  
-> __sihai_GEN_SG#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__sihai_GEN_SG#CAP.__</span>  
+> __spring_GEN_SG#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__spring_GEN_SG#CAP.__</span>  
 > "Sihaya."
 
 > **SHISHAKLI**  
@@ -388,8 +388,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "MUAD’DIB! YEAAAAAH!!!"
 
 > **A FEDAYKIN**  
-> __VOC#CAP arrakis_desert_mouse#CAP, kwisatz_3 gifi_ACC_SG!__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP arrakis_desert_mouse#CAP, kwisatz_3 gifi_ACC_SG!__</span>  
+> __VOC#CAP arrakis_desert_mouse#CAP, kwisatz_3 path_ACC_SG!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP arrakis_desert_mouse#CAP, kwisatz_3 path_ACC_SG!__</span>  
 > "Muad’Dib show us the way!"
 
 > **STILGAR**  
@@ -508,8 +508,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "If He comes, you must welcome Him."
 
 > **MAKER KEEPER**  
-> __one_2#CAP at_a_time only. gifi_LOC_SG#CAP other only_4 only_2 until only_3.__  
-> <span class="dinlih" lang="x-chakobsa">__one_2#CAP at_a_time only. gifi_LOC_SG#CAP other only_4 only_2 until only_3.__</span>  
+> __one_2#CAP at_a_time only. path_LOC_SG#CAP other only_4 only_2 until only_3.__  
+> <span class="dinlih" lang="x-chakobsa">__one_2#CAP at_a_time only. path_LOC_SG#CAP other only_4 only_2 until only_3.__</span>  
 > "Only one at a time. Otherwise they fight each other to death."
 
 > **JESSICA**  
@@ -663,8 +663,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "You’re insane."
 
 > **STILGAR**  
-> __FUT#CAP come_back_from_the_dead hello come_2 sihai_GEN_SG#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__FUT#CAP come_back_from_the_dead hello come_2 sihai_GEN_SG#CAP.__</span>  
+> __FUT#CAP come_back_from_the_dead hello come_2 spring_GEN_SG#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__FUT#CAP come_back_from_the_dead hello come_2 spring_GEN_SG#CAP.__</span>  
 > "He shall come back from the dead with Desert Spring tears."
 
 > **CHANI**  
@@ -678,8 +678,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "As written."
 
 > **PAUL**  
-> __is#CAP smash dimib_ACC_SG you attack_2?__  
-> <span class="dinlih" lang="x-chakobsa">__is#CAP smash dimib_ACC_SG you attack_2?__</span>  
+> __is#CAP smash knife_ACC_SG you attack_2?__  
+> <span class="dinlih" lang="x-chakobsa">__is#CAP smash knife_ACC_SG you attack_2?__</span>  
 > "Do you smash a knife before going to BATTLE?"
 
 > **PAUL**  
@@ -733,8 +733,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "A mighty one, Muad’Dib! A great grandmother of a storm."
 
 > **CHANI**  
-> __ru_1PL#CAP gasa_CAUS_IMPF_INF let#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ru_1PL#CAP gasa_CAUS_IMPF_INF let#CAP.__</span>  
+> __ru_1PL#CAP loose_CAUS_INF let#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__ru_1PL#CAP loose_CAUS_INF let#CAP.__</span>  
 > "Let’s free Dune."
 
 > **PAUL/WHOLE FREMEN ARMY**  
@@ -758,9 +758,9 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "LISAN AL-GAIB!!!!"
 
 > **CHANI**  
-> __NEG#CAP doesn_2 cross! funny#CAP stilgar_5#CAP doesn_3. doesn#CAP gifi_ACC_SG which_2?__  
-> <span class="dinlih" lang="x-chakobsa">__NEG#CAP doesn_2 cross! funny#CAP stilgar_5#CAP doesn_3. doesn#CAP gifi_ACC_SG which_2?__</span>  
-> "He doesn’t know how to cross! Stilgar is going to get him killed. What is he trying to prove?"
+> __NEG#CAP know_3SG_NEG cross! funny#CAP stilgar_5#CAP die_3SG_NEG. see_3SG_NEG#CAP path_ACC_SG which_2?__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP know_3SG_NEG cross! funny#CAP stilgar_5#CAP die_3SG_NEG. see_3SG_NEG#CAP path_ACC_SG which_2?__</span>  
+> "He see_3SG_NEG’t know how to cross! Stilgar is going to get him killed. What is he trying to prove?"
 
 > **SHISHAKLI**  
 > __believe_2_SG_IMPF#CAP that?__  
@@ -768,8 +768,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "What do you think?"
 
 > **SHISHAKLI**  
-> __FUT#CAP know_3 gifith_ACC_SG desert. believe_1_SG_IMPF#CAP INTERR know_ALL. (know_5 form_2#CAP know_4) INTERR_what#CAP? know#CAP now_2?__  
-> <span class="dinlih" lang="x-chakobsa">__FUT#CAP know_3 gifith_ACC_SG desert. believe_1_SG_IMPF#CAP INTERR know_ALL. (know_5 form_2#CAP know_4) INTERR_what#CAP? know#CAP now_2?__</span>  
+> __FUT#CAP know_3 way_ACC_SG desert. believe_1_SG_IMPF#CAP INTERR know_ALL. (know_5 form_2#CAP know_4) INTERR_what#CAP? know#CAP now_2?__  
+> <span class="dinlih" lang="x-chakobsa">__FUT#CAP know_3 way_ACC_SG desert. believe_1_SG_IMPF#CAP INTERR know_ALL. (know_5 form_2#CAP know_4) INTERR_what#CAP? know#CAP now_2?__</span>  
 > "He shall know the ways of the desert. I think it’s all for the best. (off Chani’s look) What? You care for him now?"
 
 > **CHANI**  
