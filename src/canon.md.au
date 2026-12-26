@@ -1,15 +1,16 @@
 # Canon check
 
-The distinction matters: **documented** refers to a checked source, not a claim that our interpretation is canon. The Peterson-attributed verse translations below were read only through a secondary search snippet; the primary image was not inspected. All proposed word alignments, segmentation and grammar on this site are **hypotheses**.
+The distinction matters: **documented** refers to a checked source, not a claim that our interpretation is canon. The three verse glosses below were checked against the Petersons' primary chant image (S1), which gives them in script, Latin transliteration and English. All proposed word alignments, segmentation and grammar on this site are **hypotheses**.
 
 ## Sources and limits
 
 | ID | Source | What it supplies | Access and caveat |
 | --- | --- | --- | --- |
-| S1 | [David and Jessie Peterson on Instagram](https://instagram.com/p/DhQsz6-I0ts/) | Primary post about writing the Chakobsa combat-song lyrics; translation reportedly on image 5. | Researcher read the caption, **not image 5**. |
-| S2 | [r/dune relay of the translation](https://www.reddit.com/r/dune/comments/1yra0o8/) | Attributes three verse translations to the Petersons. | Search snippet only; direct fetch returned 403. A secondary relay, not primary verification. |
+| S1 | [David J. Peterson, "Fremen Chant (Dune: Part 3)"](https://dedalvs.tumblr.com/post/836727415726374912/fremen-chant-dune-part-3) | Primary post of the chant image: three lines in Chakobsa script, Latin transliteration and English gloss; "What Jessie and I put together for Dune: Part 3." | **Viewed** on 25 December 2026. Line-level glosses only; no word-by-word translation or script key. |
+| S1b | [The Petersons on Instagram](https://instagram.com/p/DhQsz6-I0ts/) | Related primary post about the lyrics. | Not inspected; superseded for the three lines by S1. |
+| S2 | [r/dune relay of the translation](https://www.reddit.com/r/dune/comments/1yra0o8/) | Earlier secondary relay attributing three verse translations to the Petersons. | Now superseded by S1; matches it. |
 | S3 | [Fan transcription and translation](https://www.reddit.com/r/dune/comments/1ypeszt/) | Alternative readings including “great knife/path”. | Search snippet only; fan interpretation, not canon. |
-| S4 | [Classic FM: Desert Chant](https://www.classicfm.com/composers/zimmer/dune-3-chant-lyrics-explained-lsd/) | Reports the film transcription and background. | Read by researcher; its statement that no official English translation exists may be outdated in light of S1/S2, which we cannot independently reconcile without image 5. |
+| S4 | [Classic FM: Desert Chant](https://www.classicfm.com/composers/zimmer/dune-3-chant-lyrics-explained-lsd/) | Reports the film transcription and background. | Read by researcher. Its claim that no official English translation exists does not match S1 and appears outdated. |
 | S5 | [Petersons' Chakobsa wiki](https://wiki.languageinvention.com/Chakobsa_language) | Film-language lemmas and dialogue: `e`, `ru`, `rudhi`, `dimala`, `bela`, `dimib`, and related material. | Primary for the documented entries; no Part Three dialogue page was found. Absence is not proof of contradiction. |
 | S6 | [Dune: Part Three](https://en.wikipedia.org/wiki/Dune:_Part_Three) | Identifies the closing track as Chakobsa. | Background only, no lexical proof. |
 | S7 | [Chakobsa (Dune)](https://en.wikipedia.org/wiki/Chakobsa_(Dune)) and press background | Context for the film language and its creation. | Background/search snippets, not proof of individual chant forms. |
@@ -17,8 +18,8 @@ The distinction matters: **documented** refers to a checked source, not a claim 
 
 ## Evidence and conflicts
 
-The supplied poster's three verse glosses match S2, but we cannot independently confirm S2 against S1 image 5. S4 and S2 differ on whether a translation is available; the dates and primary image should be checked before resolving this. The repeated-line glosses are poster/fan interpretation, not shown to be Peterson translations.
+The supplied poster's three verse glosses (lines 1, 3 and 5) match S1 exactly. S1 supplies no gloss for the repeated lines (2, 4 and 6), so those remain poster/fan interpretation. S4's claim that no official English translation exists is contradicted by S1 and appears outdated. See [Source](source.html) for the image.
 
-The wiki identifies `e` as vocative and `ru` as a preposition, correcting the drafts' uncertain `e` and their suggestions of a pronoun or clipped `rudhii` for `ru`. None of that establishes `ru`'s precise function in the chant. No checked source establishes `du`, `al-` as “the” or possessive, or the proposed suffix meanings. The draft analyses remain **HYPOTHESES**, as do connections between chant forms and documented roots.
+The wiki identifies `e` as vocative and `ru` as a preposition, and `rudhi` “hand”, `dimala` “to lead, guide”, `bela` “to hold”, `dimib` “knife”. None of those entries gives a word-by-word gloss for the chant, so proposed segmentation and affix meanings remain unconfirmed. No checked source establishes `du`, `al-` as “the” or possessive, or the proposed suffix meanings. The draft analyses remain **HYPOTHESES**, as do connections between chant forms and documented roots.
 
-The supplied transcription preserves `al-dimbish` and `aldimbish` as written. **HYPOTHESIS:** they are spelling variants; the checked research does not prove equivalence. The Part Three dialogue page, Peterson blog or a relevant interview were not found by the researcher. An unread source or absent entry cannot establish that no further material exists.
+The supplied transcription preserves `al-dimbish` and `aldimbish` as written. **HYPOTHESIS:** they are spelling variants; the checked research does not prove equivalence. A Part Three dialogue page on the Petersons' wiki was not found; absence is not proof that no further material exists.

@@ -1,16 +1,32 @@
 # Source and interlinear
 
-The six-line transcription and English glosses below come from the supplied poster, preserved with its mixed hyphenation and capitalization. The supplied transcription repeats line 1 and then line 6 after these six lines; those repetitions add no new forms. Lines 1, 3 and 5 match a secondary relay attributing the translations to David and Jessie Peterson, but we have not viewed the primary translation image. The other line glosses are **fan hypotheses**, not verified official translations. See [Canon check](canon.html).
+The six-line transcription and English glosses below come from the supplied poster, preserved with its mixed hyphenation and capitalization. The supplied transcription repeats line 1 and then line 6 after these six lines; those repetitions add no new forms. Lines 1, 3 and 5 match the Petersons' primary chant image, which has been viewed; the other line glosses are **fan hypotheses**, not verified official translations. See [Canon check](canon.html).
+
+## The Petersons' chant image
+
+[David J. Peterson](https://dedalvs.tumblr.com/post/836727415726374912/fremen-chant-dune-part-3) posted this image on 22 December 2026 as "Fremen Chant (Dune: Part 3)", crediting Jessie Peterson and himself. It gives each line in the Chakobsa script, then in Latin transliteration, then in English:
+
+![Fremen chant: Chakobsa script, Latin transliteration and English gloss for three lines](assets/petersons-chant.png)
+
+| Line | Transliteration | English gloss (Petersons) |
+| --- | --- | --- |
+| 1 | Dimaalash rudhii, e lisnidh | You guide my hand, O Prophet |
+| 3 | Belaaha rudhii al-dimbish | My hand holds your sacred knife |
+| 5 | Yuchaash al-gifthii, e lisnidh | You point my exalted way, O prophet |
+
+The image is line-level: it supplies no word-by-word gloss and no script-to-letter table. The transliteration differs from the poster only in capitalization.
+
+## Poster transcription
 
 | Line | Transcription | Poster gloss | Status |
 | --- | --- | --- | --- |
-| 1 | DIMAALASH RUDHII, E LISNIDH | You guide my hand, O Prophet | Peterson-attributed via relay, line-level only |
+| 1 | DIMAALASH RUDHII, E LISNIDH | You guide my hand, O Prophet | Confirmed in Petersons' image, line-level only |
 | 2 | RU E LISNIDH E LISNIDH, RUDHII E LISNIDH | O Prophet, O Prophet - my hand, O Prophet | **HYPOTHESIS**: fan gloss |
-| 3 | BELAAHA RUDHII AL-DIMBISH | My hand holds your sacred knife | Peterson-attributed via relay, line-level only |
+| 3 | BELAAHA RUDHII AL-DIMBISH | My hand holds your sacred knife | Confirmed in Petersons' image, line-level only |
 | 4 | DU ALDIMBISH ALDIMBISH, RUDHII ALDIMBISH | Your sacred knife, your sacred knife - my hand, your sacred knife | **HYPOTHESIS**: fan gloss |
-| 5 | YUCHAASH AL-GIFTHII, E LISNIDH | You point my exalted way, O prophet | Peterson-attributed via relay, line-level only |
+| 5 | YUCHAASH AL-GIFTHII, E LISNIDH | You point my exalted way, O prophet | Confirmed in Petersons' image, line-level only |
 | 6 | DU E LISNIDH E LISNIDH, AL-GIFTHII E LISNIDH | O Prophet, O Prophet - my exalted way, O Prophet | **HYPOTHESIS**: fan gloss |
-| 7 (repeat of 1) | DIMAALASH RUDHII, E LISNIDH | You guide my hand, O Prophet | Peterson-attributed via relay, line-level only |
+| 7 (repeat of 1) | DIMAALASH RUDHII, E LISNIDH | You guide my hand, O Prophet | Confirmed in Petersons' image, line-level only |
 | 8 (repeat of 6) | DU E LISNIDH E LISNIDH, AL-GIFTHII E LISNIDH | O Prophet, O Prophet - my exalted way, O Prophet | **HYPOTHESIS**: fan gloss |
 
 ## Interlinear working analysis

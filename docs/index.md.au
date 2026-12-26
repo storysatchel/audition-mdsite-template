@@ -2,7 +2,7 @@
 
 This is a **fan workshop, not canon**. It gathers a transcription of the Desert Chant and tests ways to understand it; conjectures are not official language rules. Film Chakobsa and the language described in Frank Herbert's books are distinct layers; this site focuses on the film chant.
 
-The Petersons created the film language and wrote the chant lyrics. Three English verse glosses are attributed to them through a secondary relay: the primary translation image has **not** been checked here. The remaining poster glosses and all proposed grammatical analyses are fan interpretation. See [Canon check](canon.html) for sources, limitations and conflicts.
+The Petersons created the film language and wrote the chant lyrics. Their primary chant image (posted 22 December 2026) pairs three lines in Chakobsa script and Latin transliteration with English glosses; those three glosses have been checked against that image. The remaining poster lines and all proposed grammatical analyses are fan interpretation. See [Canon check](canon.html) for sources, limitations and conflicts.
 
 ## Explore
 
