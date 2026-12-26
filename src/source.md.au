@@ -14,11 +14,11 @@ The plate gives each line in the Chakobsa script, then in Latin transliteration,
 
 ![Fremen chant: Chakobsa script, Latin transliteration and English gloss for three lines](assets/petersons-chant.png)
 
-| Line | Transliteration | Dinlih script | English gloss (Petersons) |
+| Line | Audition-rendered Neo-Chakobsa | Dinlih script | English gloss (Petersons) |
 | --- | --- | --- | --- |
-| 1 | Dimaalash rudhii, e lisnidh | <span class="dinlih" lang="x-chakobsa">Dimaalash rudhii, e lisnidh</span> | You guide my hand, O Prophet |
-| 3 | Belaaha rudhii al-dimbish | <span class="dinlih" lang="x-chakobsa">Belaaha rudhii al-dimbish</span> | My hand holds your sacred knife |
-| 5 | Yuchaash al-gifthii, e lisnidh | <span class="dinlih" lang="x-chakobsa">Yuchaash al-gifthii, e lisnidh</span> | You point my exalted way, O prophet |
+| 1 | __guide#2SG_IMPF#CAP hand#1SG_POSS, VOC prophet__ | <span class="dinlih" lang="x-chakobsa">__guide#2SG_IMPF#CAP hand#1SG_POSS, VOC prophet__</span> | You guide my hand, O Prophet |
+| 3 | __hold#3SG_IMPF#CAP hand#1SG_POSS knife#2SG_POSS#SACR__ | <span class="dinlih" lang="x-chakobsa">__hold#3SG_IMPF#CAP hand#1SG_POSS knife#2SG_POSS#SACR__</span> | My hand holds your sacred knife |
+| 5 | __point#2SG_IMPF#CAP way#1SG_POSS#SACR, VOC prophet__ | <span class="dinlih" lang="x-chakobsa">__point#2SG_IMPF#CAP way#1SG_POSS#SACR, VOC prophet__</span> | You point my exalted way, O prophet |
 
 The plate is line-level: it supplies no word-by-word gloss and no script-to-letter table. The transliteration differs from the poster only in capitalization. Press coverage calls the piece the "Desert Chant"; "War Chant" is the title on the Petersons' credit slide.
 

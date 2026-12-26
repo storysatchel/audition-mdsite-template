@@ -1,16 +1,20 @@
-# Fremen language workshop
+# Neo-Chakobsa corpus & morphology
 
-This is a **fan workshop, not canon**. It gathers a transcription of the Desert Chant (titled "War Chant" in the Petersons' credits) and tests ways to understand it; conjectures are not official language rules. Film Chakobsa and the language described in Frank Herbert's books are distinct layers; this site focuses on the film chant.
+A collection of Neo-Chakobsa texts, phrasebooks, and inflectional paradigms rendered with [Audition](https://github.com/benchristel/audition) (`au`) and displayed in both Latin transliteration and the *Dinlih* script (`Chakobsa.ttf`). Hover or tap any rendered Neo-Chakobsa word to inspect its underlying Audition morphological gloss.
 
-The Petersons created the film language and wrote the chant lyrics. Their primary chant image (posted 22 December 2026) pairs three lines in Chakobsa script and Latin transliteration with English glosses; those three glosses have been checked against that image. The remaining poster lines and all proposed grammatical analyses are fan interpretation. See [Canon check](canon.html) for sources, limitations and conflicts.
+## Documents
 
-## Explore
+- [War Chant (Source & interlinear)](source.html): the *Dune: Part Three* chant rendered with Audition glosses, *Dinlih* script, and the Petersons' primary plates.
+- [Greetings & phrasebook](greetings.html): documented Neo-Chakobsa greetings, expressions of gratitude, and idioms rendered via Audition.
+- [Morphology & paradigms](paradigms.html): exhaustive verb conjugation (*dimala*, *bela*) and noun declension (*rudhi*, *dimib*) tables generated directly from `lexicon.csv` and `morphology.yaml`.
+- [Dinlih script renderer](renderer.html): interactive romanized-to-Chakobsa script renderer.
+- [Lexicon](lexicon.html): documented lemmas and chant forms.
+- [Grammar notes](grammar.html): VSO syntax, case system, aspect/voice/mood, and open hypotheses.
+- [Canon check](canon.html): primary sources and provenance.
+- [Open questions for Gavin](questions.html): unresolved scope and evidence items.
 
-- [Source and interlinear](source.html): transcription, poster glosses and cautious word-by-word notes.
-- [Dinlih script renderer](renderer.html): interactive romanized-to-Chakobsa script renderer using DJP's official font.
-- [Lexicon](lexicon.html): documented related forms and uncertain chant forms.
-- [Grammar notes](grammar.html): hypotheses, explicitly labelled.
-- [Canon check](canon.html): sources and what they do—and do not—establish.
-- [Open questions for Gavin](questions.html): decisions and unresolved evidence.
+## Quick sample
 
-The transcription preserves the supplied poster's mixed hyphenation, including `al-dimbish` and `aldimbish`. Similarity alone does not prove they are identical.
+> __hello#CAP greeting. thank#1SG_IMPF#CAP to#2PL_OBJ.__  
+> <span class="dinlih" lang="x-chakobsa">__hello#CAP greeting. thank#1SG_IMPF#CAP to#2PL_OBJ.__</span>  
+> "Hello / greetings. I thank you (all)."

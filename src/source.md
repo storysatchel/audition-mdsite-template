@@ -14,11 +14,11 @@ The plate gives each line in the Chakobsa script, then in Latin transliteration,
 
 ![Fremen chant: Chakobsa script, Latin transliteration and English gloss for three lines](assets/petersons-chant.png)
 
-| Line | Transliteration | Dinlih script | English gloss (Petersons) |
+| Line | Audition-rendered Neo-Chakobsa | Dinlih script | English gloss (Petersons) |
 | --- | --- | --- | --- |
-| 1 | Dimaalash rudhii, e lisnidh | <span class="dinlih" lang="x-chakobsa">Dimaalash rudhii, e lisnidh</span> | You guide my hand, O Prophet |
-| 3 | Belaaha rudhii al-dimbish | <span class="dinlih" lang="x-chakobsa">Belaaha rudhii al-dimbish</span> | My hand holds your sacred knife |
-| 5 | Yuchaash al-gifthii, e lisnidh | <span class="dinlih" lang="x-chakobsa">Yuchaash al-gifthii, e lisnidh</span> | You point my exalted way, O prophet |
+| 1 | __<x-out>Dimaalash<x-src>guide#2SG_IMPF#CAP</x-src></x-out> <x-out>rudhii<x-src>hand#1SG_POSS</x-src></x-out>, <x-out>e<x-src>VOC</x-src></x-out> <x-out>lisnidh<x-src>prophet</x-src></x-out>__ | <span class="dinlih" lang="x-chakobsa">__<x-out>Dimaalash<x-src>guide#2SG_IMPF#CAP</x-src></x-out> <x-out>rudhii<x-src>hand#1SG_POSS</x-src></x-out>, <x-out>e<x-src>VOC</x-src></x-out> <x-out>lisnidh<x-src>prophet</x-src></x-out>__</span> | You guide my hand, O Prophet |
+| 3 | __<x-out>Belaaha<x-src>hold#3SG_IMPF#CAP</x-src></x-out> <x-out>rudhii<x-src>hand#1SG_POSS</x-src></x-out> <x-out>al-dimbish<x-src>knife#2SG_POSS#SACR</x-src></x-out>__ | <span class="dinlih" lang="x-chakobsa">__<x-out>Belaaha<x-src>hold#3SG_IMPF#CAP</x-src></x-out> <x-out>rudhii<x-src>hand#1SG_POSS</x-src></x-out> <x-out>al-dimbish<x-src>knife#2SG_POSS#SACR</x-src></x-out>__</span> | My hand holds your sacred knife |
+| 5 | __<x-out>Yuchaash<x-src>point#2SG_IMPF#CAP</x-src></x-out> <x-out>al-gifthii<x-src>way#1SG_POSS#SACR</x-src></x-out>, <x-out>e<x-src>VOC</x-src></x-out> <x-out>lisnidh<x-src>prophet</x-src></x-out>__ | <span class="dinlih" lang="x-chakobsa">__<x-out>Yuchaash<x-src>point#2SG_IMPF#CAP</x-src></x-out> <x-out>al-gifthii<x-src>way#1SG_POSS#SACR</x-src></x-out>, <x-out>e<x-src>VOC</x-src></x-out> <x-out>lisnidh<x-src>prophet</x-src></x-out>__</span> | You point my exalted way, O prophet |
 
 The plate is line-level: it supplies no word-by-word gloss and no script-to-letter table. The transliteration differs from the poster only in capitalization. Press coverage calls the piece the "Desert Chant"; "War Chant" is the title on the Petersons' credit slide.
 

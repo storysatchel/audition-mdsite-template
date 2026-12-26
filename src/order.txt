@@ -1,4 +1,6 @@
 source.html
+greetings.html
+paradigms.html
 renderer.html
 lexicon.html
 grammar.html

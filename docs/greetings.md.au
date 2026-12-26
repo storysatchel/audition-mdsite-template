@@ -1,0 +1,28 @@
+# Greetings & phrasebook
+
+Documented Neo-Chakobsa greetings and expressions from David J. Peterson's Chakobsa wiki, rendered via Audition (`au -s`) from `lexicon.csv` and `morphology.yaml`. Hover any rendered word to see its underlying Audition gloss.
+
+## Common greetings
+
+| Audition-rendered Neo-Chakobsa | Dinlih script | English | Morphological note |
+| --- | --- | --- | --- |
+| __hello#CAP greeting__ | <span class="dinlih" lang="x-chakobsa">__hello#CAP greeting__</span> | Hello, greetings | `sa` (greeting particle) + `fadla` |
+| __day#CAP good__ | <span class="dinlih" lang="x-chakobsa">__day#CAP good__</span> | Good day, good afternoon | `fizib` (day) + `gaha` (good) |
+| __water#1PL_POSS#CAP water#2SG_POSS#ALL__ | <span class="dinlih" lang="x-chakobsa">__water#1PL_POSS#CAP water#2SG_POSS#ALL__</span> | Welcome (lit. *our water to your water*) | Compare *ekkerim a-kairash* |
+
+## Gratitude (inflected verbs & prepositions)
+
+In Neo-Chakobsa, the benefactive preposition `ru` ("to, for") inflects for the person and number of its object (`rush` 2SG, `ruk` 2PL), while `fadil` ("to thank") inflects for subject person and number (`-ii` 1SG, `-im` 1PL):
+
+| Audition-rendered Neo-Chakobsa | Dinlih script | English |
+| --- | --- | --- |
+| __thank#1SG_IMPF#CAP to#2SG_OBJ__ | <span class="dinlih" lang="x-chakobsa">__thank#1SG_IMPF#CAP to#2SG_OBJ__</span> | Thank you (I thank you, sg.) |
+| __thank#1SG_IMPF#CAP to#2PL_OBJ__ | <span class="dinlih" lang="x-chakobsa">__thank#1SG_IMPF#CAP to#2PL_OBJ__</span> | Thank you (I thank you, pl.) |
+| __thank#1PL_IMPF#CAP to#2PL_OBJ__ | <span class="dinlih" lang="x-chakobsa">__thank#1PL_IMPF#CAP to#2PL_OBJ__</span> | Thank you (we thank you, pl.) |
+
+## Idioms
+
+| Audition-rendered Neo-Chakobsa | Dinlih script | English |
+| --- | --- | --- |
+| __whisper#3SG_IMPF#CAP unseen#SACR__ | <span class="dinlih" lang="x-chakobsa">__whisper#3SG_IMPF#CAP unseen#SACR__</span> | The universe is whispering |
+| __whisper#CAP unseen#SACR__ | <span class="dinlih" lang="x-chakobsa">__whisper#CAP unseen#SACR__</span> | *Lisan al-Gaib* (clipped form) |
