@@ -6,9 +6,11 @@
 
 .dinlih {
   font-family: "Chakobsa", sans-serif;
-  font-size: 1.75rem;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
+  font-size: 1.15rem;
+  font-weight: 400;
+  font-synthesis: none;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
 }
 
 .dinlih-output {
