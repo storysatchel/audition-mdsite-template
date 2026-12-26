@@ -3,121 +3,121 @@
 All documented Neo-Chakobsa spoken dialogue from *Dune: Part One* (2021), compiled via Audition (`au -s`) and rendered in both Latin transliteration and *Dinlih* script.
 
 > **JESSICA**  
-> __ck_she#CAP ck_fremin#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_she#CAP ck_fremin#CAP.__</span>  
+> __2SG#CAP fremen#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__2SG#CAP fremen#CAP.__</span>  
 > "You’re Fremen."
 
 > **SHADOUT MAPES**  
-> __ck_ruha#CAP secure opinion ck_hi ck_uzzul ck_un_raudhiha.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ruha#CAP secure opinion ck_hi ck_uzzul ck_un_raudhiha.__</span>  
+> __FUT#CAP secure opinion CONJ uzzuli_ACC_SG un_raudhi_3SG_POSS.__  
+> <span class="dinlih" lang="x-chakobsa">__FUT#CAP secure opinion CONJ uzzuli_ACC_SG un_raudhi_3SG_POSS.__</span>  
 > "He shall hold life and death in his hands."
 
 > **DUNCAN IDAHO**  
-> __ck_jila#CAP ck_hiyak hello happiness.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_jila#CAP ck_hiyak hello happiness.__</span>  
+> __go#CAP 3PL_OBJ hello happiness.__  
+> <span class="dinlih" lang="x-chakobsa">__go#CAP 3PL_OBJ hello happiness.__</span>  
 > "Go with them in peace."
 
 > **STILGAR**  
-> __ck_heshiigiishii#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_heshiigiishii#CAP.__</span>  
+> __gloss_3#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__gloss_3#CAP.__</span>  
 > "I recognize you."
 
 > **KYNES**  
-> __ck_ruha#CAP ck_leda ck_gefthak ck_sahiimbit ck_qullaha ck_hiyak.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ruha#CAP ck_leda ck_gefthak ck_sahiimbit ck_qullaha ck_hiyak.__</span>  
+> __FUT#CAP know_2 gloss_2 as_REL_SG qula_PERF_3_SG 3PL_OBJ.__  
+> <span class="dinlih" lang="x-chakobsa">__FUT#CAP know_2 gloss_2 as_REL_SG qula_PERF_3_SG 3PL_OBJ.__</span>  
 > "He shall know your ways as though born to them."
 
 > **MALE FREMEN (O.S.)**  
-> __ck_kaah#CAP ck_so ck_is_resham!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_kaah#CAP ck_so ck_is_resham!__</span>  
+> __3PL#CAP NEG desert_ALL_SG!__  
+> <span class="dinlih" lang="x-chakobsa">__3PL#CAP NEG desert_ALL_SG!__</span>  
 > "They are not of the desert!"
 
 > **STILGAR**  
-> __ck_zeyaashaha#CAP ck_qumih. ck_oma#CAP ck_jiladha ck_a_ich ck_tabra#CAP. PROX#CAP ck_vaanar ck_laiksat ck_ziha ck_dimadhagas ck_chos. ck_a_vannat#CAP ck_belilii ck_hiyak! ck_ukairibii#CAP ck_unak.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_zeyaashaha#CAP ck_qumih. ck_oma#CAP ck_jiladha ck_a_ich ck_tabra#CAP. PROX#CAP ck_vaanar ck_laiksat ck_ziha ck_dimadhagas ck_chos. ck_a_vannat#CAP ck_belilii ck_hiyak! ck_ukairibii#CAP ck_unak.__</span>  
+> __zeyasha_3_SG_IMPF#CAP night. MOD_must#CAP go_as_far_as sietch_ALL night_2#CAP. PROX#CAP vanir_GEN_PL stranger_GEN_PL here_3 decide_PASSIVE_IMPF_INF DEM_FAR. until_then#CAP belil_1SG_POSS 3PL_OBJ! ukairib_1SG_POSS#CAP 3PL_LOC.__  
+> <span class="dinlih" lang="x-chakobsa">__zeyasha_3_SG_IMPF#CAP night. MOD_must#CAP go_as_far_as sietch_ALL night_2#CAP. PROX#CAP vanir_GEN_PL stranger_GEN_PL here_3 decide_PASSIVE_IMPF_INF DEM_FAR. until_then#CAP belil_1SG_POSS 3PL_OBJ! ukairib_1SG_POSS#CAP 3PL_LOC.__</span>  
 > "The night is fading. We must reach Sietch Tabr. The fates of these strangers will be decided there. Until then they have my countenance! My word is on them."
 
 > **JESSICA**  
-> __ck_jarakaa#CAP ck_hadha ck_vizala ck_kwadii.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_jarakaa#CAP ck_hadha ck_vizala ck_kwadii.__</span>  
+> __gloss_5#CAP stop hunt kwadi_1SG_POSS.__  
+> <span class="dinlih" lang="x-chakobsa">__gloss_5#CAP stop hunt kwadi_1SG_POSS.__</span>  
 > "Tell them to stop hunting my son."
 
 > **GROUP**  
-> __ck_a_gef#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_a_gef#CAP.__</span>  
+> __let_s_go#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__let_s_go#CAP.__</span>  
 > "Let’s go."
 
 > **FREMEN**  
-> __ck_sah_ifir#CAP! ck_sa_garga#CAP! ck_tasaho#CAP! ck_tasa#CAP ck_nichii! VOC#CAP ck_jamis#CAP! ck_faiza#CAP! ck_hesshyuho#CAP! ck_aga#CAP ck_dimash! ck_uzzulluho#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_sah_ifir#CAP! ck_sa_garga#CAP! ck_tasaho#CAP! ck_tasa#CAP ck_nichii! VOC#CAP ck_jamis#CAP! ck_faiza#CAP! ck_hesshyuho#CAP! ck_aga#CAP ck_dimash! ck_uzzulluho#CAP!__</span>  
+> __by_power#CAP! by_might#CAP! gloss_8#CAP! strike#CAP quick! VOC#CAP jamis_5#CAP! jump#CAP! gloss_4#CAP! hit#CAP dim_2SG_POSS! gloss_9#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__by_power#CAP! by_might#CAP! gloss_8#CAP! strike#CAP quick! VOC#CAP jamis_5#CAP! jump#CAP! gloss_4#CAP! hit#CAP dim_2SG_POSS! gloss_9#CAP!__</span>  
 > "By power! By might! Strike him! Strike fast! Hey Jamis! Jump! Make him see! Use your blade! Kill him!"
 
 > **STILGAR**  
-> __ck_fashii#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_fashii#CAP!__</span>  
+> __quiet#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__quiet#CAP!__</span>  
 > "Silence!"
 
 > **MALE FREMEN**  
-> __ck_oma#CAP ck_hiila we ck_is_thanaha.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_oma#CAP ck_hiila we ck_is_thanaha.__</span>  
+> __MOD_must#CAP gather we is_thana_3SG_POSS.__  
+> <span class="dinlih" lang="x-chakobsa">__MOD_must#CAP gather we is_thana_3SG_POSS.__</span>  
 > "We must get his body’s water."
 
 > **FEMALE FREMEN**  
-> __ck_nichii#CAP! ck_nichii#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_nichii#CAP! ck_nichii#CAP!__</span>  
+> __quick#CAP! quick#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__quick#CAP! quick#CAP!__</span>  
 > "Quick! Quick!"
 
 > **STILGAR**  
-> __ck_ekkerim#CAP ck_a_kairash!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ekkerim#CAP ck_a_kairash!__</span>  
+> __water_1PL_POSS#CAP a_ker_2SG_POSS!__  
+> <span class="dinlih" lang="x-chakobsa">__water_1PL_POSS#CAP a_ker_2SG_POSS!__</span>  
 > "Welcome!"
 
 > **GROUP**  
-> __ck_vii#CAP ck_minaazashaho ck_vejii ck_ho ck_chausij#CAP?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_vii#CAP ck_minaazashaho ck_vejii ck_ho ck_chausij#CAP?__</span>  
+> __is#CAP really true INTERR the_chosen_one#CAP?__  
+> <span class="dinlih" lang="x-chakobsa">__is#CAP really true INTERR the_chosen_one#CAP?__</span>  
 > "Do you really think he is the One?"
 
 > **GROUP**  
-> __ck_yazaalahao#CAP ck_liiyet#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_yazaalahao#CAP ck_liiyet#CAP.__</span>  
+> __gloss_10#CAP liet#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__gloss_10#CAP liet#CAP.__</span>  
 > "Liet favors him."
 
 > **GROUP**  
-> __ck_azaagahayi#CAP ck_ho ck_ludhii.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_azaagahayi#CAP ck_ho ck_ludhii.__</span>  
+> __gloss#CAP INTERR young.__  
+> <span class="dinlih" lang="x-chakobsa">__gloss#CAP INTERR young.__</span>  
 > "He looks young to me."
 
 > **GROUP**  
-> __ck_oggori#CAP ck_cheshii, VOC ck_akshahii.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_oggori#CAP ck_cheshii, VOC ck_akshahii.__</span>  
+> __coffee#CAP good_2, VOC akshahi_1SG_POSS.__  
+> <span class="dinlih" lang="x-chakobsa">__coffee#CAP good_2, VOC akshahi_1SG_POSS.__</span>  
 > "Good coffee, friend."
 
 > **GROUP**  
-> __ck_is_kiftha#CAP ck_chaiya ck_ho ck_chausij#CAP?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_is_kiftha#CAP ck_chaiya ck_ho ck_chausij#CAP?__</span>  
+> __one_ABL#CAP one_3 INTERR the_chosen_one#CAP?__  
+> <span class="dinlih" lang="x-chakobsa">__one_ABL#CAP one_3 INTERR the_chosen_one#CAP?__</span>  
 > "How can he be the One?"
 
 > **FREMEN 1**  
-> __ck_vii#CAP ck_minaazashaho ck_vejii ck_ho ck_mahdi#CAP?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_vii#CAP ck_minaazashaho ck_vejii ck_ho ck_mahdi#CAP?__</span>  
+> __is#CAP really true INTERR the_savior_from_across_the_stars#CAP?__  
+> <span class="dinlih" lang="x-chakobsa">__is#CAP really true INTERR the_savior_from_across_the_stars#CAP?__</span>  
 > "Do you really think he is the Mahdi?"
 
 > **FREMEN 2**  
-> __ck_hann#CAP... ck_so#CAP ck_ledii. ck_nifriha#CAP ck_minaza...__  
-> <span class="dinlih" lang="x-chakobsa">__ck_hann#CAP... ck_so#CAP ck_ledii. ck_nifriha#CAP ck_minaza...__</span>  
+> __hmm#CAP... NEG#CAP know_1_SG. he#CAP believe...__  
+> <span class="dinlih" lang="x-chakobsa">__hmm#CAP... NEG#CAP know_1_SG. he#CAP believe...__</span>  
 > "Hmm... I don’t know. He could be..."
 
 > **FREMEN 3**  
-> __ck_marriiho#CAP ck_lis_hi ck_lisan#CAP ck_al ck_gaib#CAP, ck_is_nata...ck_ho ck_vejii, ck_vii ck_minaazash?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_marriiho#CAP ck_lis_hi ck_lisan#CAP ck_al ck_gaib#CAP, ck_is_nata...ck_ho ck_vejii, ck_vii ck_minaazash?__</span>  
+> __gloss_6#CAP lisih_ACC_SG heard_3#CAP soul heard#CAP, DEM_DIST#ABL...INTERR true, is believe_2_SG_IMPF?__  
+> <span class="dinlih" lang="x-chakobsa">__gloss_6#CAP lisih_ACC_SG heard_3#CAP soul heard#CAP, DEM_DIST#ABL...INTERR true, is believe_2_SG_IMPF?__</span>  
 > "I’ve heard tell of the Lisan al Ghaib but...could it really be?"
 
 > **FREMEN 1**  
-> __ck_shi#CAP ck_ho ck_chausij#CAP, ck_minaazii, ck_h_is_nata ck_marrasha ck_ho ck_ludhii ck_omaiz impel.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_shi#CAP ck_ho ck_chausij#CAP, ck_minaazii, ck_h_is_nata ck_marrasha ck_ho ck_ludhii ck_omaiz impel.__</span>  
+> __2SG_Q#CAP INTERR the_chosen_one#CAP, believe_1_SG_IMPF, but mara_2_SG_PERF INTERR young too_2 impel.__  
+> <span class="dinlih" lang="x-chakobsa">__2SG_Q#CAP INTERR the_chosen_one#CAP, believe_1_SG_IMPF, but mara_2_SG_PERF INTERR young too_2 impel.__</span>  
 > "I think he may be the chosen one, but he seems too young to lead."
 
 > **FREMEN 2**  
-> __ck_is_kiftha#CAP ck_chaiya ck_rum ck_leda? ck_vii#CAP ck_ruha ck_hura ck_shiidhiz?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_is_kiftha#CAP ck_chaiya ck_rum ck_leda? ck_vii#CAP ck_ruha ck_hura ck_shiidhiz?__</span>  
+> __one_ABL#CAP one_3 ru_1PL know_2? is#CAP FUT come omen?__  
+> <span class="dinlih" lang="x-chakobsa">__one_ABL#CAP one_3 ru_1PL know_2? is#CAP FUT come omen?__</span>  
 > "How are we to know? Will there be a sign?"

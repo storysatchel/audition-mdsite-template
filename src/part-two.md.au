@@ -3,776 +3,776 @@
 All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compiled via Audition (`au -s`) and rendered in both Latin transliteration and *Dinlih* script.
 
 > **GROUP**  
-> __ck_sah#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_sah#CAP.__</span>  
+> __DEM_HERE#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__DEM_HERE#CAP.__</span>  
 > "Here. (When handing something to someone.)"
 
 > **GROUP**  
-> __necessary#CAP. ck_nat#CAP. ck_chos#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__necessary#CAP. ck_nat#CAP. ck_chos#CAP.__</span>  
+> __necessary#CAP. DEM_DIST#CAP. DEM_FAR#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__necessary#CAP. DEM_DIST#CAP. DEM_FAR#CAP.__</span>  
 > "Here. There. Over there. (When pointing to a location.)"
 
 > **GROUP**  
-> __ck_tamra#CAP necessary.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_tamra#CAP necessary.__</span>  
+> __stay_3#CAP necessary.__  
+> <span class="dinlih" lang="x-chakobsa">__stay_3#CAP necessary.__</span>  
 > "Stay here."
 
 > **GROUP**  
-> __ck_yoheshya#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_yoheshya#CAP.__</span>  
+> __observe#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__observe#CAP.__</span>  
 > "Keep an eye out."
 
 > **GROUP**  
-> __ck_nichii#CAP! ck_nich_nich#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_nichii#CAP! ck_nich_nich#CAP!__</span>  
+> __quick#CAP! quick_quick#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__quick#CAP! quick_quick#CAP!__</span>  
 > "Quickly! Quick-quick!"
 
 > **GROUP**  
-> __ck_chahma#CAP ck_ofmak.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_chahma#CAP ck_ofmak.__</span>  
+> __chahama_IMPR#CAP gloss_7.__  
+> <span class="dinlih" lang="x-chakobsa">__chahama_IMPR#CAP gloss_7.__</span>  
 > "Take your positions."
 
 > **STILGAR**  
-> __ck_oma#CAP ck_isadha.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_oma#CAP ck_isadha.__</span>  
+> __MOD_must#CAP leave_2.__  
+> <span class="dinlih" lang="x-chakobsa">__MOD_must#CAP leave_2.__</span>  
 > "We must leave."
 
 > **STILGAR**  
-> __ck_kemim#CAP ck_ekkera: ck_haraadhas_ha#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_kemim#CAP ck_ekkera: ck_haraadhas_ha#CAP!__</span>  
+> __bulk#CAP water_2: form_3#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__bulk#CAP water_2: form_3#CAP!__</span>  
 > "All that water: Lost!"
 
 > **STILGAR**  
-> __ck_so#CAP ck_nifriha ck_sayadha ck_un_reshim!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_so#CAP ck_nifriha ck_sayadha ck_un_reshim!__</span>  
+> __NEG#CAP he be_suited_for desert_LOC!__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP he be_suited_for desert_LOC!__</span>  
 > "She is not fit for the desert!"
 
 > **SENTINELS LEADER**  
-> __ck_so#CAP ck_unaarahashii endow necessary.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_so#CAP ck_unaarahashii endow necessary.__</span>  
+> __NEG#CAP welcome endow necessary.__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP welcome endow necessary.__</span>  
 > "You’re not welcome here."
 
 > **STILGAR**  
-> __ck_sich#CAP ck_tabr#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_sich#CAP ck_tabr#CAP.__</span>  
+> __sietch#CAP sietch_2#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__sietch#CAP sietch_2#CAP.__</span>  
 > "Sietch Tabr."
 
 > **GROUP**  
-> __ck_ru_che#CAP ck_kaah necessary? ck_chifthit_upper! ck_raabjil_upper! ck_sahtha#CAP ck_reshme ck_noqadhakaa! ck_zothib_upper! VOC#CAP ck_mahdi#CAP! ck_vii#CAP ck_she declare#CAP ck_al_ayib?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ru_che#CAP ck_kaah necessary? ck_chifthit_upper! ck_raabjil_upper! ck_sahtha#CAP ck_reshme ck_noqadhakaa! ck_zothib_upper! VOC#CAP ck_mahdi#CAP! ck_vii#CAP ck_she declare#CAP ck_al_ayib?__</span>  
+> __INTERR_what#CAP 3PL necessary? doing_3! doing_6! doing_8#CAP doing_7 doing_4! doing_9! VOC#CAP the_savior_from_across_the_stars#CAP! is#CAP 2SG declare#CAP doing?__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR_what#CAP 3PL necessary? doing_3! doing_6! doing_8#CAP doing_7 doing_4! doing_9! VOC#CAP the_savior_from_across_the_stars#CAP! is#CAP 2SG declare#CAP doing?__</span>  
 > "What are they doing here? WITCH! SPIES! Leave them to the desert! IMPOSTOR! Mahdi! Are you the Lisan al-Gaib?"
 
 > **CHANI**  
-> __ck_marraka#CAP ck_stilgar#CAP. ck_jila#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_marraka#CAP ck_stilgar#CAP. ck_jila#CAP.__</span>  
+> __heard_5#CAP stilgar_5#CAP. go#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__heard_5#CAP stilgar_5#CAP. go#CAP.__</span>  
 > "You heard Stilgar. Move."
 
 > **ALPHA CHILD**  
-> __ck_ho#CAP ck_so ck_mahdi#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ho#CAP ck_so ck_mahdi#CAP!__</span>  
+> __INTERR#CAP NEG the_savior_from_across_the_stars#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP NEG the_savior_from_across_the_stars#CAP!__</span>  
 > "He’s no Mahdi!"
 
 > **PAUL**  
-> __ck_ru_che#CAP ck_ne ck_mahdi#CAP?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ru_che#CAP ck_ne ck_mahdi#CAP?__</span>  
+> __INTERR_what#CAP 1SG the_savior_from_across_the_stars#CAP?__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR_what#CAP 1SG the_savior_from_across_the_stars#CAP?__</span>  
 > "Why should I be?"
 
 > **WATERMASTER**  
-> __ck_vizdhaha#CAP that ck_jamsa#CAP?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_vizdhaha#CAP that ck_jamsa#CAP?__</span>  
+> __killed_8#CAP that killed_4#CAP?__  
+> <span class="dinlih" lang="x-chakobsa">__killed_8#CAP that killed_4#CAP?__</span>  
 > "Who killed Jamis?"
 
 > **STILGAR**  
-> __ck_ho#CAP ck_nat.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ho#CAP ck_nat.__</span>  
+> __INTERR#CAP DEM_DIST.__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP DEM_DIST.__</span>  
 > "He did."
 
 > **CHANI**  
-> __and#CAP ck_zihki ck_lefadhas ck_nichaiza ck_hu ck_haraadhim ck_kimme ck_ekkera.__  
-> <span class="dinlih" lang="x-chakobsa">__and#CAP ck_zihki ck_lefadhas ck_nichaiza ck_hu ck_haraadhim ck_kimme ck_ekkera.__</span>  
+> __and#CAP done_6 done_3 done_4 COND done done_2 water_2.__  
+> <span class="dinlih" lang="x-chakobsa">__and#CAP done_6 done_3 done_4 COND done done_2 water_2.__</span>  
 > "This has to be done as soon as possible otherwise we lose much of the water."
 
 > **WATERMASTER**  
-> __ck_bellaha#CAP ck_thani ck_jamas#CAP ck_jisne ck_thanath, ck_thedem ck_amhadh, ck_hi ck_suunzaad and ck_qels_shoq ck_akkaarcha ck_ekkera. ck_rush#CAP ck_wa ck_nukah.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_bellaha#CAP ck_thani ck_jamas#CAP ck_jisne ck_thanath, ck_thedem ck_amhadh, ck_hi ck_suunzaad and ck_qels_shoq ck_akkaarcha ck_ekkera. ck_rush#CAP ck_wa ck_nukah.__</span>  
+> __jamis_3#CAP body jamis_4#CAP jamis_6 jamis_8, forty jamis_2, CONJ eighty and five_hundred jamis water_2. hair#CAP in_front_of jamis_7.__  
+> <span class="dinlih" lang="x-chakobsa">__jamis_3#CAP body jamis_4#CAP jamis_6 jamis_8, forty jamis_2, CONJ eighty and five_hundred jamis water_2. hair#CAP in_front_of jamis_7.__</span>  
 > "Jamis’s body yields thirty-three liters and seven drachms of water. Yours by right."
 
 > **CHANI**  
-> __ck_ekkeri#CAP ck_is_hamas ck_rush. ck_is_nata#CAP ck_ekkerish ck_rum.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ekkeri#CAP ck_is_hamas ck_rush. ck_is_nata#CAP ck_ekkerish ck_rum.__</span>  
+> __water_3#CAP jamis_ABL hair. DEM_DIST#ABL#CAP fetus ru_1PL.__  
+> <span class="dinlih" lang="x-chakobsa">__water_3#CAP jamis_ABL hair. DEM_DIST#ABL#CAP fetus ru_1PL.__</span>  
 > "Jamis’ water is yours. But your water is ours."
 
 > **STILGAR**  
-> __ck_tamra#CAP ck_hiyak.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_tamra#CAP ck_hiyak.__</span>  
+> __stay_3#CAP 3PL_OBJ.__  
+> <span class="dinlih" lang="x-chakobsa">__stay_3#CAP 3PL_OBJ.__</span>  
 > "Stay with them."
 
 > **STILGAR**  
-> __ck_unaaha#CAP ck_omaiza ck_hajim ck_qumaj. ck_oma#CAP ck_zamashakaa ck_un_yuchkim ck_ozai. ck_robbuuchkaa#CAP ck_is_sih.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_unaaha#CAP ck_omaiza ck_hajim ck_qumaj. ck_oma#CAP ck_zamashakaa ck_un_yuchkim ck_ozai. ck_robbuuchkaa#CAP ck_is_sih.__</span>  
+> __be_3SG_IMPF#CAP outsider patrol outsider_2. MOD_must#CAP outsider_4 outsider_LOC further. outsider_3#CAP from_here.__  
+> <span class="dinlih" lang="x-chakobsa">__be_3SG_IMPF#CAP outsider patrol outsider_2. MOD_must#CAP outsider_4 outsider_LOC further. outsider_3#CAP from_here.__</span>  
 > "That outsider patrol was too close. We need to engage them further north. Lure them away."
 
 > **FEMALE ELDER**  
-> __ck_belaalimshii#CAP, VOC ck_stilgar#CAP. ck_zamha#CAP ck_qumju ck_un_yuchkim ck_ozai.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_belaalimshii#CAP, VOC ck_stilgar#CAP. ck_zamha#CAP ck_qumju ck_un_yuchkim ck_ozai.__</span>  
+> __blessing#CAP, VOC stilgar_5#CAP. blessing_3#CAP blessing_2 outsider_LOC further.__  
+> <span class="dinlih" lang="x-chakobsa">__blessing#CAP, VOC stilgar_5#CAP. blessing_3#CAP blessing_2 outsider_LOC further.__</span>  
 > "You have our blessing, Stilgar. Attack the enemy further north."
 
 > **STILGAR**  
-> __ck_ruqaafiikaa#CAP ck_dimalanii ck_rii ck_leksat ck_thaa.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ruqaafiikaa#CAP ck_dimalanii ck_rii ck_leksat ck_thaa.__</span>  
+> __need_3#CAP need about need_2 two.__  
+> <span class="dinlih" lang="x-chakobsa">__need_3#CAP need about need_2 two.__</span>  
 > "I need your guidance with the two foreigners."
 
 > **FEMALE ELDER**  
-> __ck_qabdhikakaa#CAP ck_a_reshme.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_qabdhikakaa#CAP ck_a_reshme.__</span>  
+> __give_2#CAP give_ALL.__  
+> <span class="dinlih" lang="x-chakobsa">__give_2#CAP give_ALL.__</span>  
 > "Give them back to the desert."
 
 > **STILGAR**  
-> __ck_heshkii#CAP ck_shyadhza.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_heshkii#CAP ck_shyadhza.__</span>  
+> __saw#CAP saw_8.__  
+> <span class="dinlih" lang="x-chakobsa">__saw#CAP saw_8.__</span>  
 > "I saw the signs."
 
 > **FEMALE ELDER**  
-> __ck_yoshla#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_yoshla#CAP.__</span>  
+> __again#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__again#CAP.__</span>  
 > "Again."
 
 > **OLDEST ELDER**  
-> __VOC#CAP ck_stilgar#CAP, ck_erah ck_chaiya ck_heshkasha ck_shyadhza? ck_jahhuufahashii#CAP ck_minzidhash ck_a_fii.__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP ck_stilgar#CAP, ck_erah ck_chaiya ck_heshkasha ck_shyadhza? ck_jahhuufahashii#CAP ck_minzidhash ck_a_fii.__</span>  
+> __VOC#CAP stilgar_5#CAP, stilgar one_3 stilgar_2 saw_8? stilgar_3#CAP stilgar_4 stilgar_ALL.__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP stilgar_5#CAP, stilgar one_3 stilgar_2 saw_8? stilgar_3#CAP stilgar_4 stilgar_ALL.__</span>  
 > "Stilgar, how many times have you seen the signs? Your faith is playing tricks on you."
 
 > **FEMALE ELDER**  
-> __ck_so#CAP ck_chukkuha declare#CAP ck_al_ayib ck_lek! ck_he#CAP, ck_he, ck_he! ck_so#CAP ck_a_vadzih!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_so#CAP ck_chukkuha declare#CAP ck_al_ayib ck_lek! ck_he#CAP, ck_he, ck_he! ck_so#CAP ck_a_vadzih!__</span>  
+> __NEG#CAP lisan declare#CAP doing lisan_2! as#CAP, as, as! NEG#CAP yet!__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP lisan declare#CAP doing lisan_2! as#CAP, as, as! NEG#CAP yet!__</span>  
 > "The Lisan al-Gaib has not shown his face yet! Ha, ha, ha! Not yet!"
 
 > **STILGAR**  
-> __ck_vizdhaha#CAP ck_jamsa#CAP and ck_zanla ck_vejii. ck_jaraagaha#CAP hello ck_kyurhum. ck_hajaagaha#CAP ck_nichii ck_geftham. ck_qiraashii#CAP ck_dhikadhaho ck_eddemii.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_vizdhaha#CAP ck_jamsa#CAP and ck_zanla ck_vejii. ck_jaraagaha#CAP hello ck_kyurhum. ck_hajaagaha#CAP ck_nichii ck_geftham. ck_qiraashii#CAP ck_dhikadhaho ck_eddemii.__</span>  
+> __killed_8#CAP killed_4#CAP and killed_9 true. killed_5#CAP hello killed_6. killed_3#CAP quick killed_2. killed_7#CAP killed live_1SG.__  
+> <span class="dinlih" lang="x-chakobsa">__killed_8#CAP killed_4#CAP and killed_9 true. killed_5#CAP hello killed_6. killed_3#CAP quick killed_2. killed_7#CAP killed live_1SG.__</span>  
 > "He killed Jamis in a fair fight. He speaks our language. He will quickly learn our ways. I’m ready to pledge my life for him."
 
 > **OLDEST ELDER**  
-> __ck_ho#CAP ck_so ck_fremin#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ho#CAP ck_so ck_fremin#CAP.__</span>  
+> __INTERR#CAP NEG fremen#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP NEG fremen#CAP.__</span>  
 > "He’s no Fremen."
 
 > **OLDEST ELDER**  
-> __ck_is_nata#CAP ck_hu ck_she ck_qoriir ck_minaza ck_oziigi...__  
-> <span class="dinlih" lang="x-chakobsa">__ck_is_nata#CAP ck_hu ck_she ck_qoriir ck_minaza ck_oziigi...__</span>  
+> __DEM_DIST#ABL#CAP COND 2SG blind_2 believe blind...__  
+> <span class="dinlih" lang="x-chakobsa">__DEM_DIST#ABL#CAP COND 2SG blind_2 believe blind...__</span>  
 > "But if you are so blind as to think otherwise..."
 
 > **OLDEST ELDER**  
-> __ck_shi#CAP ck_eddemaadhaha... and#CAP ck_erle ck_sahaathahaho ck_reshim ck_obit.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_shi#CAP ck_eddemaadhaha... and#CAP ck_erle ck_sahaathahaho ck_reshim ck_obit.__</span>  
+> __2SG_Q#CAP live_2... and#CAP live_4 live_6 desert_2 live_5.__  
+> <span class="dinlih" lang="x-chakobsa">__2SG_Q#CAP live_2... and#CAP live_4 live_6 desert_2 live_5.__</span>  
 > "He may live... For as long as the desert allows."
 
 > **FEMALE ELDER**  
-> __PROX#CAP ck_resham ck_dimadhag ck_vanraha. ck_ho#CAP ck_cheshii.__  
-> <span class="dinlih" lang="x-chakobsa">__PROX#CAP ck_resham ck_dimadhag ck_vanraha. ck_ho#CAP ck_cheshii.__</span>  
+> __PROX#CAP desert decide desert_3. INTERR#CAP good_2.__  
+> <span class="dinlih" lang="x-chakobsa">__PROX#CAP desert decide desert_3. INTERR#CAP good_2.__</span>  
 > "The desert will handle his fate. That’s good."
 
 > **OLDEST ELDER**  
-> __ck_hi#CAP ck_rii ck_bil?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_hi#CAP ck_rii ck_bil?__</span>  
+> __CONJ#CAP about now?__  
+> <span class="dinlih" lang="x-chakobsa">__CONJ#CAP about now?__</span>  
 > "What about the woman?"
 
 > **SHISHAKLI**  
-> __ck_vaiyiz#CAP ck_omaiz and ck_lekset?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_vaiyiz#CAP ck_omaiz and ck_lekset?__</span>  
+> __melange#CAP too_2 and too?__  
+> <span class="dinlih" lang="x-chakobsa">__melange#CAP too_2 and too?__</span>  
 > "Too spicy for the foreigner?"
 
 > **CHANI**  
-> __ck_so#CAP ck_vaklaho. ck_oma#CAP ck_hesshyuho ck_vothim. ck_ho#CAP ck_zamit ck_cheshii.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_so#CAP ck_vaklaho. ck_oma#CAP ck_hesshyuho ck_vothim. ck_ho#CAP ck_zamit ck_cheshii.__</span>  
+> __NEG#CAP don_3. MOD_must#CAP gloss_4 don_4. INTERR#CAP fighter good_2.__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP don_3. MOD_must#CAP gloss_4 don_4. INTERR#CAP fighter good_2.__</span>  
 > "Don’t mock him. He deserves our respect. He’s a good fighter."
 
 > **NUN**  
-> __VOC#CAP ck_sayyadina#CAP, ck_vii ck_sahaalash ck_kalhaha?__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP ck_sayyadina#CAP, ck_vii ck_sahaalash ck_kalhaha?__</span>  
+> __VOC#CAP sayyadina_3#CAP, is sayyadina_2 sayyadina?__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP sayyadina_3#CAP, is sayyadina_2 sayyadina?__</span>  
 > "Sayyadina, do you accept her heritage?"
 
 > **SHISHAKLI**  
-> __ck_belal#CAP ck_kaifa!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_belal#CAP ck_kaifa!__</span>  
+> __without#CAP amen!__  
+> <span class="dinlih" lang="x-chakobsa">__without#CAP amen!__</span>  
 > "Amen!"
 
 > **SHISHAKLI**  
-> __ck_zaihaalaha#CAP ck_uqnu ck_noqaj!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_zaihaalaha#CAP ck_uqnu ck_noqaj!__</span>  
+> __drink_5#CAP drink_3 drink_2!__  
+> <span class="dinlih" lang="x-chakobsa">__drink_5#CAP drink_3 drink_2!__</span>  
 > "She’ll drink worm piss!"
 
 > **CHANI**  
-> __ck_so#CAP ck_vakkii. ck_qiraashaha#CAP ck_saya ck_belalaha.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_so#CAP ck_vakkii. ck_qiraashaha#CAP ck_saya ck_belalaha.__</span>  
+> __NEG#CAP funny_2. funny#CAP walk without_3SG_IMPF.__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP funny_2. funny#CAP walk without_3SG_IMPF.__</span>  
 > "Not funny. He’s about to lose her."
 
 > **SHISHAKLI**  
-> __ck_hu#CAP ck_ho ck_fiidhiir ck_zaiha ck_nah ck_nati ck_naziim ck_so ck_gondho.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_hu#CAP ck_ho ck_fiidhiir ck_zaiha ck_nah ck_nati ck_naziim ck_so ck_gondho.__</span>  
+> __COND#CAP INTERR stupid drink_4 path that_3 stupid_3 NEG stupid_2.__  
+> <span class="dinlih" lang="x-chakobsa">__COND#CAP INTERR stupid drink_4 path that_3 stupid_3 NEG stupid_2.__</span>  
 > "If she’s stupid enough to drink that poison that’s not our problem."
 
 > **STILGAR**  
-> __ck_fasshur#CAP! ck_ruqaazim#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_fasshur#CAP! ck_ruqaazim#CAP.__</span>  
+> __shut#CAP! shut_2#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__shut#CAP! shut_2#CAP.__</span>  
 > "Shut up! We’re praying."
 
 > **STILGAR**  
-> __ck_rum#CAP ck_ruqaza ck_hiili.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_rum#CAP ck_ruqaza ck_hiili.__</span>  
+> __ru_1PL#CAP pray 3PL_ACC.__  
+> <span class="dinlih" lang="x-chakobsa">__ru_1PL#CAP pray 3PL_ACC.__</span>  
 > "Let’s pray together."
 
 > **OLD WATERMASTER**  
-> __ck_zihik#CAP ck_ekkeri#CAP ck_eddema#CAP, ck_gassuubit ck_fedh.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_zihik#CAP ck_ekkeri#CAP ck_eddema#CAP, ck_gassuubit ck_fedh.__</span>  
+> __this#CAP water_3#CAP live#CAP, here_2 here.__  
+> <span class="dinlih" lang="x-chakobsa">__this#CAP water_3#CAP live#CAP, here_2 here.__</span>  
 > "Here is the Water of Life, which frees the soul."
 
 > **OLD WATERMASTER**  
-> __ck_hu#CAP ck_zaihaash, ck_rush ck_uzzulatha. ck_hu#CAP ck_zaihaash, ck_shi ck_heshyaash.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_hu#CAP ck_zaihaash, ck_rush ck_uzzulatha. ck_hu#CAP ck_zaihaash, ck_shi ck_heshyaash.__</span>  
+> __COND#CAP drink_2SG_IMPF, hair die. COND#CAP drink_2SG_IMPF, 2SG_Q drink.__  
+> <span class="dinlih" lang="x-chakobsa">__COND#CAP drink_2SG_IMPF, hair die. COND#CAP drink_2SG_IMPF, 2SG_Q drink.__</span>  
 > "If you drink, you shall die. If you drink, you may see."
 
 > **NUN**  
-> __ck_zehla#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_zehla#CAP!__</span>  
+> __drink_6#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__drink_6#CAP!__</span>  
 > "Drink!"
 
 > **OLD WATERMASTER**  
-> __ck_zihik#CAP earth#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_zihik#CAP earth#CAP.__</span>  
+> __this#CAP earth#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__this#CAP earth#CAP.__</span>  
 > "This is the Agony."
 
 > **REVEREND MOTHER RAMALLO**  
-> __ck_sahthimi#CAP that?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_sahthimi#CAP that?__</span>  
+> __done_5#CAP that?__  
+> <span class="dinlih" lang="x-chakobsa">__done_5#CAP that?__</span>  
 > "What have we done?"
 
 > **REVEREND MOTHER RAMALLO**  
-> __ck_ekkerish#CAP ck_jiyaha!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ekkerish#CAP ck_jiyaha!__</span>  
+> __fetus#CAP pregnant!__  
+> <span class="dinlih" lang="x-chakobsa">__fetus#CAP pregnant!__</span>  
 > "She is pregnant!"
 
 > **OLD WATERMASTER**  
-> __ck_nazgahaho#CAP. ck_jahhufha#CAP ck_vizdhik#CAP ck_ezlii#CAP ck_a_ker!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_nazgahaho#CAP. ck_jahhufha#CAP ck_vizdhik#CAP ck_ezlii#CAP ck_a_ker!__</span>  
+> __changed_2#CAP. changed#CAP killer#CAP holy#CAP water_ALL_SG!__  
+> <span class="dinlih" lang="x-chakobsa">__changed_2#CAP. changed#CAP killer#CAP holy#CAP water_ALL_SG!__</span>  
 > "She did it. She changed the Holy Poison into water!"
 
 > **STILGAR**  
-> __ck_qithlas_ha#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_qithlas_ha#CAP!__</span>  
+> __form_5#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__form_5#CAP!__</span>  
 > "As written!"
 
 > **OLD WATERMASTER (CONT'D)**  
-> __ck_ho#CAP ck_lehii ck_vadzih. ck_nifrish#CAP ck_zaihaho.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ho#CAP ck_lehii ck_vadzih. ck_nifrish#CAP ck_zaihaho.__</span>  
+> __INTERR#CAP safe now_2. safe_2#CAP safe_3.__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP safe now_2. safe_2#CAP safe_3.__</span>  
 > "It is safe now. You can drink it."
 
 > **STILGAR**  
-> __ck_mahdi#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_mahdi#CAP.__</span>  
+> __the_savior_from_across_the_stars#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__the_savior_from_across_the_stars#CAP.__</span>  
 > "Mahdi."
 
 > **CHANI**  
-> __ck_chausik#CAP ck_so ck_ezlish!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_chausik#CAP ck_so ck_ezlish!__</span>  
+> __that_2#CAP NEG miracle!__  
+> <span class="dinlih" lang="x-chakobsa">__that_2#CAP NEG miracle!__</span>  
 > "That was no miracle!"
 
 > **STILGAR**  
-> __ck_hesshyashaho#CAP hello ck_vothash ck_birsii! "PROX#CAP ck_kala#CAP ck_dhika we ck_a_wad"! ck_hi#CAP ck_ho ck_vejii! ck_qithlas_ha#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_hesshyashaho#CAP hello ck_vothash ck_birsii! "PROX#CAP ck_kala#CAP ck_dhika we ck_a_wad"! ck_hi#CAP ck_ho ck_vejii! ck_qithlas_ha#CAP!__</span>  
+> __saw_5#CAP hello saw_9 own! "PROX#CAP talk#CAP give we saw_ALL"! CONJ#CAP INTERR true! form_5#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__saw_5#CAP hello saw_9 own! "PROX#CAP talk#CAP give we saw_ALL"! CONJ#CAP INTERR true! form_5#CAP!__</span>  
 > "You saw it with your OWN EYES! “The Mother shall give the water to the Son”! And she did it! As written!"
 
 > **CHANI**  
-> __ck_qithlaka#CAP ck_haiyitaha ck_choska!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_qithlaka#CAP ck_haiyitaha ck_choska!__</span>  
+> __people_3#CAP people_2 people!__  
+> <span class="dinlih" lang="x-chakobsa">__people_3#CAP people_2 people!__</span>  
 > "Her people wrote that!"
 
 > **STILGAR**  
-> __ck_dhonaashash#CAP! ck_lefthas_ha#CAP ck_ledib! ck_ho#CAP ck_chausij#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_dhonaashash#CAP! ck_lefthas_ha#CAP ck_ledib! ck_ho#CAP ck_chausij#CAP.__</span>  
+> __blasphemy#CAP! form_4#CAP prophecy! INTERR#CAP the_chosen_one#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__blasphemy#CAP! form_4#CAP prophecy! INTERR#CAP the_chosen_one#CAP.__</span>  
 > "Blasphemy! The prophecy has been accomplished! He is the One."
 
 > **SHISHAKLI**  
-> __and#CAP ck_mahda#CAP ck_ho ck_fremin#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__and#CAP ck_mahda#CAP ck_ho ck_fremin#CAP!__</span>  
+> __and#CAP mahdi#CAP INTERR fremen#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__and#CAP mahdi#CAP INTERR fremen#CAP!__</span>  
 > "The Mahdi must be Fremen!"
 
 > **CHANI**  
-> __and#CAP ck_arraksa#CAP ck_gasas ck_isru ck_haiyataha ck_birsiiya!__  
-> <span class="dinlih" lang="x-chakobsa">__and#CAP ck_arraksa#CAP ck_gasas ck_isru ck_haiyataha ck_birsiiya!__</span>  
+> __and#CAP arrakis#CAP arrakis_3 by arrakis_4 arrakis_2!__  
+> <span class="dinlih" lang="x-chakobsa">__and#CAP arrakis#CAP arrakis_3 by arrakis_4 arrakis_2!__</span>  
 > "Arrakis must be freed by its own people!"
 
 > **PAUL**  
-> __ck_ne#CAP necessary ck_hajaga ck_gefthak.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ne#CAP necessary ck_hajaga ck_gefthak.__</span>  
+> __1SG#CAP necessary learn gloss_2.__  
+> <span class="dinlih" lang="x-chakobsa">__1SG#CAP necessary learn gloss_2.__</span>  
 > "I’m here to learn your ways."
 
 > **JESSICA**  
-> __VOC#CAP ck_kwisats#CAP ck_haderach#CAP, ck_hesshyumaho ck_gif!__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP ck_kwisats#CAP ck_haderach#CAP, ck_hesshyumaho ck_gif!__</span>  
+> __VOC#CAP kwisatz_4#CAP kwisatz#CAP, kwisatz_3 gifi_ACC_SG!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP kwisatz_4#CAP kwisatz#CAP, kwisatz_3 gifi_ACC_SG!__</span>  
 > "Kwisatz Haderach, show us the way!"
 
 > **ALTERNATE PRONUNCIATION JESSICA**  
-> __VOC#CAP ck_kwisats#CAP ck_haderak#CAP, ck_hesshyumaho ck_gif!__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP ck_kwisats#CAP ck_haderak#CAP, ck_hesshyumaho ck_gif!__</span>  
+> __VOC#CAP kwisatz_4#CAP kwisatz_2#CAP, kwisatz_3 gifi_ACC_SG!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP kwisatz_4#CAP kwisatz_2#CAP, kwisatz_3 gifi_ACC_SG!__</span>  
 > "Kwisatz Haderach, show us the way!"
 
 > **JESSICA**  
-> __ck_rush_upper ck_heshyakaa_upper! ck_yozbo_upper ck_hi_upper ck_jahkaz_upper!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_rush_upper ck_heshyakaa_upper! ck_yozbo_upper ck_hi_upper ck_jahkaz_upper!__</span>  
+> __hair_2 see! see_3 CONJ_EMPH see_2!__  
+> <span class="dinlih" lang="x-chakobsa">__hair_2 see! see_3 CONJ_EMPH see_2!__</span>  
 > "YOU WILL SEE! THE BEAUTY AND THE HORROR!"
 
 > **SHISHAKLI**  
-> __ck_abraanaha#CAP ck_mwaddib ck_gebreha! ck_he#CAP, ck_he, ck_he!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_abraanaha#CAP ck_mwaddib ck_gebreha! ck_he#CAP, ck_he, ck_he!__</span>  
+> __muad#CAP arrakis_desert_mouse muad_2! as#CAP, as, as!__  
+> <span class="dinlih" lang="x-chakobsa">__muad#CAP arrakis_desert_mouse muad_2! as#CAP, as, as!__</span>  
 > "Muad’Dib likes his smell! Ha, ha, ha!"
 
 > **STILGAR**  
-> __ck_hesshyaka#CAP that ck_nazgahabit. ck_hesshyaha#CAP ck_huraaha — ck_hi ck_kasshahaho. ck_hesshyahaho#CAP! ck_nifriha#CAP ck_heshisha.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_hesshyaka#CAP that ck_nazgahabit. ck_hesshyaha#CAP ck_huraaha — ck_hi ck_kasshahaho. ck_hesshyahaho#CAP! ck_nifriha#CAP ck_heshisha.__</span>  
-> "You saw what he did. He saw it coming__ — __and he saved her life. He saw it! He can foresee."
+> __saw_4#CAP that saw_7. saw_2#CAP come_3SG_IMPF__ — __CONJ saw_6. saw_3#CAP! he#CAP foresee.__  
+> <span class="dinlih" lang="x-chakobsa">__saw_4#CAP that saw_7. saw_2#CAP come_3SG_IMPF__ — __CONJ saw_6. saw_3#CAP! he#CAP foresee.__</span>  
+> "You saw what he did. He saw it coming — and he saved her life. He saw it! He can foresee."
 
 > **PAUL**  
-> __ck_hinat#CAP ck_ruyi ck_uzzulatha. ck_shi#CAP ck_ruk, ck_faafa. ck_is_nata#CAP ck_kiraalak ck_taamrih ck_zamaha. ck_hi#CAP ck_so ck_hadhaak ck_hwishi ck_fraimin#CAP ck_gasiig.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_hinat#CAP ck_ruyi ck_uzzulatha. ck_shi#CAP ck_ruk, ck_faafa. ck_is_nata#CAP ck_kiraalak ck_taamrih ck_zamaha. ck_hi#CAP ck_so ck_hadhaak ck_hwishi ck_fraimin#CAP ck_gasiig.__</span>  
+> __then_3#CAP then_5 die. 2SG_Q#CAP having_to_do_with_pain, also. DEM_DIST#ABL#CAP then_4 then_6 attack. CONJ#CAP NEG stop_3PL_IMPF until then_2#CAP free.__  
+> <span class="dinlih" lang="x-chakobsa">__then_3#CAP then_5 die. 2SG_Q#CAP having_to_do_with_pain, also. DEM_DIST#ABL#CAP then_4 then_6 attack. CONJ#CAP NEG stop_3PL_IMPF until then_2#CAP free.__</span>  
 > "Then I’ll die. Maybe you will, too. But the others will keep going. And they won’t stop until the Fremen are free."
 
 > **SHISHAKLI**  
-> __ck_qazdhaha#CAP ck_ho ck_fedaikin#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_qazdhaha#CAP ck_ho ck_fedaikin#CAP!__</span>  
+> __deserves#CAP INTERR fedaykin#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__deserves#CAP INTERR fedaykin#CAP!__</span>  
 > "He deserves to be Fedaykin!"
 
 > **A FEDAYKIN**  
-> __ck_ho#CAP ck_belal ck_kairat, VOC ck_stilgar#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ho#CAP ck_belal ck_kairat, VOC ck_stilgar#CAP!__</span>  
+> __INTERR#CAP without needs, VOC stilgar_5#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP without needs, VOC stilgar_5#CAP!__</span>  
 > "He needs names, Stilgar!"
 
 > **STILGAR**  
-> __ck_ho#CAP ck_vejii.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ho#CAP ck_vejii.__</span>  
+> __INTERR#CAP true.__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP true.__</span>  
 > "He does."
 
 > **STILGAR**  
-> __ck_sahiim#CAP ck_usla#CAP, ck_garig ck_un_bachi ck_belak.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_sahiim#CAP ck_usla#CAP, ck_garig ck_un_bachi ck_belak.__</span>  
+> __as_2#CAP like_3#CAP, strength beneath like.__  
+> <span class="dinlih" lang="x-chakobsa">__as_2#CAP like_3#CAP, strength beneath like.__</span>  
 > "Like Usul, the strength beneath the base of a pillar."
 
 > **CHANI**  
-> __ck_sihaya#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_sihaya#CAP.__</span>  
+> __sihai_GEN_SG#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__sihai_GEN_SG#CAP.__</span>  
 > "Sihaya."
 
 > **SHISHAKLI**  
-> __VOC#CAP ck_fizi ck_nitha PROX ck_mwaddib#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP ck_fizi ck_nitha PROX ck_mwaddib#CAP!__</span>  
+> __VOC#CAP sun be_kind PROX arrakis_desert_mouse#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP sun be_kind PROX arrakis_desert_mouse#CAP!__</span>  
 > "Sun be kind to Muad’Dib!"
 
 > **FEDAYKIN**  
-> __ck_shaidish#CAP day! VOC#CAP ck_mwaddib#CAP! ck_oja#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_shaidish#CAP day! VOC#CAP ck_mwaddib#CAP! ck_oja#CAP!__</span>  
+> __today#CAP day! VOC#CAP arrakis_desert_mouse#CAP! be_strong#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__today#CAP day! VOC#CAP arrakis_desert_mouse#CAP! be_strong#CAP!__</span>  
 > "Today is the day! Muad’Dib! Be strong!"
 
 > **STILGAR**  
-> __VOC#CAP ck_mwaddib#CAP! ck_so#CAP ck_gommudhma! ck_jarma#CAP ck_vahcha!__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP ck_mwaddib#CAP! ck_so#CAP ck_gommudhma! ck_jarma#CAP ck_vahcha!__</span>  
+> __VOC#CAP arrakis_desert_mouse#CAP! NEG#CAP muad_3! muad_5#CAP muad_9!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP arrakis_desert_mouse#CAP! NEG#CAP muad_3! muad_5#CAP muad_9!__</span>  
 > "Muad’Dib! Don’t embarrass us! Call a big one!"
 
 > **SHISHAKLI**  
-> __ck_so#CAP ck_chivlaho. ck_ledduhaho#CAP ck_cheshii ck_stilgar#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_so#CAP ck_chivlaho. ck_ledduhaho#CAP ck_cheshii ck_stilgar#CAP.__</span>  
+> __NEG#CAP don. don_2#CAP good_2 stilgar_5#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP don. don_2#CAP good_2 stilgar_5#CAP.__</span>  
 > "Don’t worry. Stilgar taught him well."
 
 > **FREMEN**  
-> __VOC#CAP ck_mwaddib_upper! ck_viiiiii_upper!!!__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP ck_mwaddib_upper! ck_viiiiii_upper!!!__</span>  
+> __VOC#CAP arrakis_desert_mouse_2! muad_10!!!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP arrakis_desert_mouse_2! muad_10!!!__</span>  
 > "MUAD’DIB! YEAAAAAH!!!"
 
 > **A FEDAYKIN**  
-> __VOC#CAP ck_mwaddib#CAP, ck_hesshyumaho ck_gif!__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP ck_mwaddib#CAP, ck_hesshyumaho ck_gif!__</span>  
+> __VOC#CAP arrakis_desert_mouse#CAP, kwisatz_3 gifi_ACC_SG!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP arrakis_desert_mouse#CAP, kwisatz_3 gifi_ACC_SG!__</span>  
 > "Muad’Dib show us the way!"
 
 > **STILGAR**  
-> __ck_qithlas_ha#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_qithlas_ha#CAP.__</span>  
+> __form_5#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__form_5#CAP.__</span>  
 > "As written."
 
 > **STILGAR**  
-> __ck_reshiiiiii#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_reshiiiiii#CAP!__</span>  
+> __whoa#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__whoa#CAP!__</span>  
 > "Whoa!"
 
 > **STILGAR**  
-> __ck_so#CAP ck_vahii ck_sanai!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_so#CAP ck_vahii ck_sanai!__</span>  
+> __NEG#CAP big so!__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP big so!__</span>  
 > "Not that big!"
 
 > **YOUNG NUN**  
-> __VOC#CAP ck_kalidh#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP ck_kalidh#CAP.__</span>  
+> __VOC#CAP reverend_mother#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP reverend_mother#CAP.__</span>  
 > "Reverend Mother."
 
 > **YOUNG NUN**  
-> __ck_wa#CAP ck_shaidah ck_sekkaha ck_mwaddib#CAP happiness ck_hi ck_shai#CAP ck_huluud#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_wa#CAP ck_shaidah ck_sekkaha ck_mwaddib#CAP happiness ck_hi ck_shai#CAP ck_huluud#CAP!__</span>  
+> __in_front_of#CAP muad_8 muad_6 arrakis_desert_mouse#CAP happiness CONJ muad_7#CAP muad_4#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__in_front_of#CAP muad_8 muad_6 arrakis_desert_mouse#CAP happiness CONJ muad_7#CAP muad_4#CAP!__</span>  
 > "Muad’Dib finally made peace with Shai-Hulud!"
 
 > **DEVOTEES**  
-> __ck_belal#CAP ck_kaifa!!!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_belal#CAP ck_kaifa!!!__</span>  
+> __without#CAP amen!!!__  
+> <span class="dinlih" lang="x-chakobsa">__without#CAP amen!!!__</span>  
 > "Bi-lal kaifa!!!"
 
 > **YOUNG NUN**  
-> __ck_jarmaha#CAP ck_noqcho ck_juugo. ck_vaahaiza#CAP ck_hesshyahabit ck_unij ck_a_vadzih.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_jarmaha#CAP ck_noqcho ck_juugo. ck_vaahaiza#CAP ck_hesshyahabit ck_unij ck_a_vadzih.__</span>  
+> __called_2#CAP called_4 called_3. called_5#CAP called anyone yet.__  
+> <span class="dinlih" lang="x-chakobsa">__called_2#CAP called_4 called_3. called_5#CAP called anyone yet.__</span>  
 > "He called a grandfather worm. The biggest anyone’s ever seen."
 
 > **DEVOTEES**  
-> __ck_qithlas_ha#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_qithlas_ha#CAP!__</span>  
+> __form_5#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__form_5#CAP!__</span>  
 > "As written!"
 
 > **JESSICA**  
-> __ck_ledaaha#CAP ck_shayi#CAP ck_huluud#CAP ck_hura ck_afshal.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ledaaha#CAP ck_shayi#CAP ck_huluud#CAP ck_hura ck_afshal.__</span>  
+> __know_3SG_IMPF#CAP shai_3#CAP muad_4#CAP come shai.__  
+> <span class="dinlih" lang="x-chakobsa">__know_3SG_IMPF#CAP shai_3#CAP muad_4#CAP come shai.__</span>  
 > "Shai-Hulud knows the coming of the storm."
 
 > **DEVOTEES**  
-> __ck_itthuz#CAP ck_vessha#CAP ck_hi ck_nazgaha.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_itthuz#CAP ck_vessha#CAP ck_hi ck_nazgaha.__</span>  
+> __bless#CAP bless_3#CAP CONJ bless_2.__  
+> <span class="dinlih" lang="x-chakobsa">__bless#CAP bless_3#CAP CONJ bless_2.__</span>  
 > "Bless the Maker and his works."
 
 > **JESSICA**  
-> __ck_so#CAP ck_vii PROX ck_shaya#CAP ck_huluud#CAP ck_leda ck_mahda#CAP ck_hu ck_huraaha?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_so#CAP ck_vii PROX ck_shaya#CAP ck_huluud#CAP ck_leda ck_mahda#CAP ck_hu ck_huraaha?__</span>  
+> __NEG#CAP is PROX shai_2#CAP muad_4#CAP know_2 mahdi#CAP COND come_3SG_IMPF?__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP is PROX shai_2#CAP muad_4#CAP know_2 mahdi#CAP COND come_3SG_IMPF?__</span>  
 > "Will not Shai-Hulud know the Mahdi when he comes?"
 
 > **JESSICA**  
-> __ck_hinat#CAP ck_dhiktha ck_ker!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_hinat#CAP ck_dhiktha ck_ker!__</span>  
+> __then_3#CAP then measure!__  
+> <span class="dinlih" lang="x-chakobsa">__then_3#CAP then measure!__</span>  
 > "Then share the words!"
 
 > **NUN**  
-> __ck_vii#CAP ck_hiilih ck_cheshii, VOC ck_kalidh#CAP?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_vii#CAP ck_hiilih ck_cheshii, VOC ck_kalidh#CAP?__</span>  
+> __is#CAP everything good_2, VOC reverend_mother#CAP?__  
+> <span class="dinlih" lang="x-chakobsa">__is#CAP everything good_2, VOC reverend_mother#CAP?__</span>  
 > "Is everything all right, Reverend Mother?"
 
 > **JESSICA**  
-> __ck_marraha#CAP ck_letshe.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_marraha#CAP ck_letshe.__</span>  
+> __heard_4#CAP heard_2.__  
+> <span class="dinlih" lang="x-chakobsa">__heard_4#CAP heard_2.__</span>  
 > "She heard the news."
 
 > **JESSICA**  
-> __ck_afiz#CAP PROX ck_shaidash. ck_jila#CAP ck_vadzih.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_afiz#CAP PROX ck_shaidash. ck_jila#CAP ck_vadzih.__</span>  
+> __surplus#CAP PROX enough. go#CAP now_2.__  
+> <span class="dinlih" lang="x-chakobsa">__surplus#CAP PROX enough. go#CAP now_2.__</span>  
 > "Enough for today. Go now."
 
 > **JESSICA**  
-> __ck_jila#CAP ck_isim.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_jila#CAP ck_isim.__</span>  
+> __go#CAP leave_3.__  
+> <span class="dinlih" lang="x-chakobsa">__go#CAP leave_3.__</span>  
 > "Leave us."
 
 > **CHANI**  
-> __ck_vii#CAP ck_unaarash ck_hiyii ck_nosshaidah?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_vii#CAP ck_unaarash ck_hiyii ck_nosshaidah?__</span>  
+> __is#CAP always_3 always always_2?__  
+> <span class="dinlih" lang="x-chakobsa">__is#CAP always_3 always always_2?__</span>  
 > "Will you always be with me?"
 
 > **FREMEN FIGHTER**  
-> __ck_hadha#CAP ck_zanla!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_hadha#CAP ck_zanla!__</span>  
+> __stop#CAP killed_9!__  
+> <span class="dinlih" lang="x-chakobsa">__stop#CAP killed_9!__</span>  
 > "Stop the fight!"
 
 > **SHISHAKLI**  
-> __ck_is_kiftha#CAP ck_chaiya ck_omaakathshaho?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_is_kiftha#CAP ck_chaiya ck_omaakathshaho?__</span>  
+> __one_ABL#CAP one_3 think?__  
+> <span class="dinlih" lang="x-chakobsa">__one_ABL#CAP one_3 think?__</span>  
 > "What do you think of him?"
 
 > **SHISHAKLI**  
-> __ck_minaazii#CAP ck_ho ck_fishlin.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_minaazii#CAP ck_ho ck_fishlin.__</span>  
+> __believe_1_SG_IMPF#CAP INTERR trouble.__  
+> <span class="dinlih" lang="x-chakobsa">__believe_1_SG_IMPF#CAP INTERR trouble.__</span>  
 > "I think he’s trouble."
 
 > **CHANI**  
-> __ck_ho#CAP ck_jedhii ck_omaiz!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ho#CAP ck_jedhii ck_omaiz!__</span>  
+> __INTERR#CAP fat too_2!__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP fat too_2!__</span>  
 > "He’s too fat!"
 
 > **PILGRIM**  
-> __ck_ruha#CAP ck_hura?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ruha#CAP ck_hura?__</span>  
+> __FUT#CAP come?__  
+> <span class="dinlih" lang="x-chakobsa">__FUT#CAP come?__</span>  
 > "Will He come?"
 
 > **JESSICA**  
-> __ck_hu#CAP ck_huraaha, ck_oshii ck_solagaho.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_hu#CAP ck_huraaha, ck_oshii ck_solagaho.__</span>  
+> __COND#CAP come_3SG_IMPF, comes comes_2.__  
+> <span class="dinlih" lang="x-chakobsa">__COND#CAP come_3SG_IMPF, comes comes_2.__</span>  
 > "If He comes, you must welcome Him."
 
 > **MAKER KEEPER**  
-> __ck_bii#CAP ck_un_nukim ck_biibii. ck_un_gifi#CAP ck_oziig ck_zamaak ck_junju ck_hwishi ck_uzzulaathak.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_bii#CAP ck_un_nukim ck_biibii. ck_un_gifi#CAP ck_oziig ck_zamaak ck_junju ck_hwishi ck_uzzulaathak.__</span>  
+> __one_2#CAP at_a_time only. gifi_LOC_SG#CAP other only_4 only_2 until only_3.__  
+> <span class="dinlih" lang="x-chakobsa">__one_2#CAP at_a_time only. gifi_LOC_SG#CAP other only_4 only_2 until only_3.__</span>  
 > "Only one at a time. Otherwise they fight each other to death."
 
 > **JESSICA**  
-> __that#CAP ck_erigaha?__  
-> <span class="dinlih" lang="x-chakobsa">__that#CAP ck_erigaha?__</span>  
+> __that#CAP old?__  
+> <span class="dinlih" lang="x-chakobsa">__that#CAP old?__</span>  
 > "How old?"
 
 > **MAKER KEEPER**  
-> __ck_ludhaiz#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ludhaiz#CAP.__</span>  
+> __very#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__very#CAP.__</span>  
 > "Very young."
 
 > **ALIA**  
-> __ck_noqchich#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_noqchich#CAP!__</span>  
+> __baby_sand_worm#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__baby_sand_worm#CAP!__</span>  
 > "Baby worm!"
 
 > **JESSICA**  
-> __ck_is_kiftha#CAP ck_chaiya ck_anzagaas_ha?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_is_kiftha#CAP ck_chaiya ck_anzagaas_ha?__</span>  
+> __one_ABL#CAP one_3 accomplish_PASS_3SG_IMPF?__  
+> <span class="dinlih" lang="x-chakobsa">__one_ABL#CAP one_3 accomplish_PASS_3SG_IMPF?__</span>  
 > "How is it done?"
 
 > **ALIA**  
-> __ck_is_kiftha#CAP ck_chaiya ck_ogaaraha?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_is_kiftha#CAP ck_chaiya ck_ogaaraha?__</span>  
+> __one_ABL#CAP one_3 doing_5?__  
+> <span class="dinlih" lang="x-chakobsa">__one_ABL#CAP one_3 doing_5?__</span>  
 > "What is she doing?"
 
 > **MAKER KEEPER**  
-> __ck_ekkeri#CAP ck_eddema#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ekkeri#CAP ck_eddema#CAP.__</span>  
+> __water_3#CAP live#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__water_3#CAP live#CAP.__</span>  
 > "The Water of Life."
 
 > **JESSICA**  
-> __ck_marza#CAP ck_cheshii. ck_noj#CAP ck_erach, PROX ck_redha ck_hurana ck_a_minzimash. ck_ish#CAP ck_ruqaahashii ck_anzaga ck_ogrog.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_marza#CAP ck_cheshii. ck_noj#CAP ck_erach, PROX ck_redha ck_hurana ck_a_minzimash. ck_ish#CAP ck_ruqaahashii ck_anzaga ck_ogrog.__</span>  
+> __listen_2#CAP good_2. listen_3#CAP listen, PROX listen_5 visit listen_ALL. moment_ACC_SG#CAP listen_6 accomplish listen_4.__  
+> <span class="dinlih" lang="x-chakobsa">__listen_2#CAP good_2. listen_3#CAP listen, PROX listen_5 visit listen_ALL. moment_ACC_SG#CAP listen_6 accomplish listen_4.__</span>  
 > "Listen carefully. Soon, a man will visit your Temple. He may want you to perform the rite."
 
 > **JESSICA (OPTION 1)**  
-> __ck_marza#CAP ck_cheshii. PROX#CAP ck_redha ck_hura — __  
-> <span class="dinlih" lang="x-chakobsa">__ck_marza#CAP ck_cheshii. PROX#CAP ck_redha ck_hura — __</span>  
-> "Listen carefully. A man is going to arrive__ — __"
+> __listen_2#CAP good_2. PROX#CAP listen_5 come__ —   
+> <span class="dinlih" lang="x-chakobsa">__listen_2#CAP good_2. PROX#CAP listen_5 come__ — </span>  
+> "Listen carefully. A man is going to arrive — "
 
 > **JESSICA (OPTION 2)**  
-> __ck_marza#CAP ck_cheshii. ck_nishi#CAP ck_huraaha ck_obit, ck_shi — __  
-> <span class="dinlih" lang="x-chakobsa">__ck_marza#CAP ck_cheshii. ck_nishi#CAP ck_huraaha ck_obit, ck_shi — __</span>  
-> "Listen carefully. When he arrives, he may__ — __"
+> __listen_2#CAP good_2. moment_LOC_SG#CAP come_3SG_IMPF live_5, 2SG_Q__ —   
+> <span class="dinlih" lang="x-chakobsa">__listen_2#CAP good_2. moment_LOC_SG#CAP come_3SG_IMPF live_5, 2SG_Q__ — </span>  
+> "Listen carefully. When he arrives, he may — "
 
 > **MAKER KEEPER**  
-> __ck_ats#CAP, ck_so ck_nifrii ck_anzaga ck_ogrog.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ats#CAP, ck_so ck_nifrii ck_anzaga ck_ogrog.__</span>  
+> __no#CAP, NEG perform accomplish listen_4.__  
+> <span class="dinlih" lang="x-chakobsa">__no#CAP, NEG perform accomplish listen_4.__</span>  
 > "No, I can’t perform the rite."
 
 > **JESSICA**  
-> __ck_yimaathash#CAP ck_a_ledbe?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_yimaathash#CAP ck_a_ledbe?__</span>  
+> __question#CAP question_ALL?__  
+> <span class="dinlih" lang="x-chakobsa">__question#CAP question_ALL?__</span>  
 > "You question the prophecy?"
 
 > **MAKER KEEPER**  
-> __ck_qithnaka#CAP ck_riidhi ck_afii — ck_uzzulthaka ck_hiil.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_qithnaka#CAP ck_riidhi ck_afii — ck_uzzulthaka ck_hiil.__</span>  
-> "Many men tried__ — __all have died."
+> __many_2#CAP many_3 many__ — __many_4 3PL_GEN.__  
+> <span class="dinlih" lang="x-chakobsa">__many_2#CAP many_3 many__ — __many_4 3PL_GEN.__</span>  
+> "Many men tried — all have died."
 
 > **MAKER KEEPER**  
-> __ck_so#CAP ck_ruha ck_eddemadha.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_so#CAP ck_ruha ck_eddemadha.__</span>  
+> __NEG#CAP FUT live_3.__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP FUT live_3.__</span>  
 > "He won’t survive."
 
 > **JESSICA**  
-> __ck_sahathaho#CAP ck_qithana.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_sahathaho#CAP ck_qithana.__</span>  
+> __let_2#CAP try.__  
+> <span class="dinlih" lang="x-chakobsa">__let_2#CAP try.__</span>  
 > "Let him try."
 
 > **OLD WOMAN**  
-> __ck_hardhiikaa#CAP ck_hiilhi ck_is_lisha.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_hardhiikaa#CAP ck_hiilhi ck_is_lisha.__</span>  
+> __lost#CAP lost_2 lost_ABL.__  
+> <span class="dinlih" lang="x-chakobsa">__lost#CAP lost_2 lost_ABL.__</span>  
 > "I lost them all in the fire."
 
 > **SHISHAKLI**  
-> __ck_tassasak#CAP ck_saich ck_hiil ck_un_yuchkim. ck_unaaraha#CAP ck_jarmik ck_rii ck_qabgab ck_deqah ck_unnoqchim. VOC#CAP ck_mwaddib#CAP. ck_tamaakshii#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_tassasak#CAP ck_saich ck_hiil ck_un_yuchkim. ck_unaaraha#CAP ck_jarmik ck_rii ck_qabgab ck_deqah ck_unnoqchim. VOC#CAP ck_mwaddib#CAP. ck_tamaakshii#CAP.__</span>  
+> __northern_5#CAP northern_3 3PL_GEN outsider_LOC. for_there_to_be_IMPF_3_SG#CAP call about northern_2 northern northern_6. VOC#CAP arrakis_desert_mouse#CAP. northern_4#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__northern_5#CAP northern_3 3PL_GEN outsider_LOC. for_there_to_be_IMPF_3_SG#CAP call about northern_2 northern northern_6. VOC#CAP arrakis_desert_mouse#CAP. northern_4#CAP.__</span>  
 > "All Northern Sietches have been hit. There is a call for a war council in the south. Muad’Dib. They’re waiting for you."
 
 > **SHISHAKLI**  
-> __ck_so#CAP ck_nifrish ck_atmara necessary, VOC ck_mwaddib#CAP! ck_isaadhak#CAP ck_ziihij ck_savi ck_hu ck_so ck_isaadhash!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_so#CAP ck_nifrish ck_atmara necessary, VOC ck_mwaddib#CAP! ck_isaadhak#CAP ck_ziihij ck_savi ck_hu ck_so ck_isaadhash!__</span>  
+> __NEG#CAP safe_2 remain necessary, VOC arrakis_desert_mouse#CAP! stay#CAP stay_4 no_2 COND NEG stay_2!__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP safe_2 remain necessary, VOC arrakis_desert_mouse#CAP! stay#CAP stay_4 no_2 COND NEG stay_2!__</span>  
 > "You can’t stay here Muad’Dib! None of these people will leave if you don’t leave!"
 
 > **PAUL**  
-> __ck_so_upper ck_nifriyi_upper ck_jila_upper ck_a_noqchom_upper!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_so_upper ck_nifriyi_upper ck_jila_upper ck_a_noqchom_upper!__</span>  
+> __NEG_EMPH south go_2 south_ALL!__  
+> <span class="dinlih" lang="x-chakobsa">__NEG_EMPH south go_2 south_ALL!__</span>  
 > "I CAN’T GO SOUTH!"
 
 > **MAKER KEEPER**  
-> __ck_so#CAP ck_oshii ck_una necessary, VOC ck_leksit. ck_isa#CAP ck_hu ck_uzzulaash.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_so#CAP ck_oshii ck_una necessary, VOC ck_leksit. ck_isa#CAP ck_hu ck_uzzulaash.__</span>  
+> __NEG#CAP comes be necessary, VOC stranger. leave#CAP COND allowed.__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP comes be necessary, VOC stranger. leave#CAP COND allowed.__</span>  
 > "You’re not allowed in here, stranger. Leave or die."
 
 > **PAUL**  
-> __ck_ruyi#CAP ck_solagas.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ruyi#CAP ck_solagas.__</span>  
+> __then_5#CAP should.__  
+> <span class="dinlih" lang="x-chakobsa">__then_5#CAP should.__</span>  
 > "I should be welcomed."
 
 > **MAKER KEEPER**  
-> __ck_hu#CAP ck_she ck_chausij#CAP — __  
-> <span class="dinlih" lang="x-chakobsa">__ck_hu#CAP ck_she ck_chausij#CAP — __</span>  
-> "If you are the One__ — __"
+> __COND#CAP 2SG the_chosen_one#CAP__ —   
+> <span class="dinlih" lang="x-chakobsa">__COND#CAP 2SG the_chosen_one#CAP__ — </span>  
+> "If you are the One — "
 
 > **MAKER KEEPER**  
-> __ck_tamaahashii#CAP form.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_tamaahashii#CAP form.__</span>  
+> __god#CAP form.__  
+> <span class="dinlih" lang="x-chakobsa">__god#CAP form.__</span>  
 > "God is waiting for you."
 
 > **MAKER KEEPER**  
-> __ck_hu#CAP ck_zaihaash, ck_rush ck_uzzulatha. ck_hu#CAP ck_zaihaash, ck_shi ck_heshyaash.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_hu#CAP ck_zaihaash, ck_rush ck_uzzulatha. ck_hu#CAP ck_zaihaash, ck_shi ck_heshyaash.__</span>  
+> __COND#CAP drink_2SG_IMPF, hair die. COND#CAP drink_2SG_IMPF, 2SG_Q drink.__  
+> <span class="dinlih" lang="x-chakobsa">__COND#CAP drink_2SG_IMPF, hair die. COND#CAP drink_2SG_IMPF, 2SG_Q drink.__</span>  
 > "If you drink, you shall die. If you drink, you may see."
 
 > **JESSICA**  
-> __ck_ledaaha#CAP that ck_rii ck_zihki?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ledaaha#CAP that ck_rii ck_zihki?__</span>  
+> __know_3SG_IMPF#CAP that about done_6?__  
+> <span class="dinlih" lang="x-chakobsa">__know_3SG_IMPF#CAP that about done_6?__</span>  
 > "Who knows about this?"
 
 > **MAKER KEEPER**  
-> __ck_she#CAP ck_biibii, VOC ck_kalidh#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_she#CAP ck_biibii, VOC ck_kalidh#CAP.__</span>  
+> __2SG#CAP only, VOC reverend_mother#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__2SG#CAP only, VOC reverend_mother#CAP.__</span>  
 > "Only you, Reverend Mother."
 
 > **JESSICA**  
-> __ck_cheshii#CAP. ck_minaash#CAP that ck_riiho?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_cheshii#CAP. ck_minaash#CAP that ck_riiho?__</span>  
+> __good_2#CAP. good_3#CAP that good_4?__  
+> <span class="dinlih" lang="x-chakobsa">__good_2#CAP. good_3#CAP that good_4?__</span>  
 > "Good. What do you make of it?"
 
 > **FEDAYKIN**  
-> __ck_junaazaha#CAP. ck_hiyaalaha#CAP ck_iferha ck_ezlii ck_wa ck_zamah ck_edhiiya.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_junaazaha#CAP. ck_hiyaalaha#CAP ck_iferha ck_ezlii ck_wa ck_zamah ck_edhiiya.__</span>  
+> __sacred_4#CAP. sacred_2#CAP sacred_3 holy in_front_of sacred_5 sacred.__  
+> <span class="dinlih" lang="x-chakobsa">__sacred_4#CAP. sacred_2#CAP sacred_3 holy in_front_of sacred_5 sacred.__</span>  
 > "He is in a sacred trance, gathering his holy powers before the final battle."
 
 > **JESSICA**  
-> __ck_belal#CAP ck_kaifa#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_belal#CAP ck_kaifa#CAP.__</span>  
+> __without#CAP amen#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__without#CAP amen#CAP.__</span>  
 > "Amen."
 
 > **STILGAR**  
-> __PROX#CAP ck_vaija ck_ho ck_chausij#CAP. PROX#CAP declare#CAP ck_al_ayib ck_huratha ck_a_chem ck_jillaha ck_so ck_redhi ck_a_bit.__  
-> <span class="dinlih" lang="x-chakobsa">__PROX#CAP ck_vaija ck_ho ck_chausij#CAP. PROX#CAP declare#CAP ck_al_ayib ck_huratha ck_a_chem ck_jillaha ck_so ck_redhi ck_a_bit.__</span>  
+> __PROX#CAP because_2 INTERR the_chosen_one#CAP. PROX#CAP declare#CAP doing find_one_s_way because_ALL_2 because NEG man because_ALL.__  
+> <span class="dinlih" lang="x-chakobsa">__PROX#CAP because_2 INTERR the_chosen_one#CAP. PROX#CAP declare#CAP doing find_one_s_way because_ALL_2 because NEG man because_ALL.__</span>  
 > "Because he’s the One. The Lisan al-Gaib should find his way to where no man has ever been."
 
 > **CHANI**  
-> __ck_zaihaash#CAP ck_lek.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_zaihaash#CAP ck_lek.__</span>  
+> __drink_2SG_IMPF#CAP lisan_2.__  
+> <span class="dinlih" lang="x-chakobsa">__drink_2SG_IMPF#CAP lisan_2.__</span>  
 > "You’re insane."
 
 > **STILGAR**  
-> __ck_ruha#CAP ck_chizzulatha hello ck_mothcha ck_sihaya#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ruha#CAP ck_chizzulatha hello ck_mothcha ck_sihaya#CAP.__</span>  
+> __FUT#CAP come_back_from_the_dead hello come_2 sihai_GEN_SG#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__FUT#CAP come_back_from_the_dead hello come_2 sihai_GEN_SG#CAP.__</span>  
 > "He shall come back from the dead with Desert Spring tears."
 
 > **CHANI**  
-> __ck_nazdhanii#CAP ck_ekkercha ck_ekkera#CAP ck_eddema#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_nazdhanii#CAP ck_ekkercha ck_ekkera#CAP ck_eddema#CAP.__</span>  
+> __bring_5#CAP bring_3 water_2#CAP live#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__bring_5#CAP bring_3 water_2#CAP live#CAP.__</span>  
 > "Bring me a drop of Water of Life."
 
 > **STILGAR**  
-> __ck_qithlas_ha#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_qithlas_ha#CAP.__</span>  
+> __form_5#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__form_5#CAP.__</span>  
 > "As written."
 
 > **PAUL**  
-> __ck_vii#CAP ck_juraak ck_dimbi ck_wak ck_zamaha_upper?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_vii#CAP ck_juraak ck_dimbi ck_wak ck_zamaha_upper?__</span>  
+> __is#CAP smash dimib_ACC_SG you attack_2?__  
+> <span class="dinlih" lang="x-chakobsa">__is#CAP smash dimib_ACC_SG you attack_2?__</span>  
 > "Do you smash a knife before going to BATTLE?"
 
 > **PAUL**  
-> __ck_unara#CAP ck_sot ck_un_taufih ck_zihi ck_nifribit ck_qummunii.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_unara#CAP ck_sot ck_un_taufih ck_zihi ck_nifribit ck_qummunii.__</span>  
+> __for_there_to_be#CAP no_one there_LOC here_EMPH there there_2.__  
+> <span class="dinlih" lang="x-chakobsa">__for_there_to_be#CAP no_one there_LOC here_EMPH there there_2.__</span>  
 > "There is no one in this room who can stand against me."
 
 > **PAUL**  
-> __ck_qaubaka#CAP ck_kaalik ck_akaa ck_rii ck_hurayi. ck_jaha#CAP ck_ish.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_qaubaka#CAP ck_kaalik ck_akaa ck_rii ck_hurayi. ck_jaha#CAP ck_ish.__</span>  
+> __mothers_3#CAP mothers_2 3PL_ALL about mothers. fear#CAP moment_ACC_SG.__  
+> <span class="dinlih" lang="x-chakobsa">__mothers_3#CAP mothers_2 3PL_ALL about mothers. fear#CAP moment_ACC_SG.__</span>  
 > "Your mothers warned you about my coming. Fear the moment."
 
 > **PAUL (CONT'D)**  
-> __VOC#CAP ck_she ck_minaazash ck_nifrish ck_qira ck_sahiim ck_zaihadh.__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP ck_she ck_minaazash ck_nifrish ck_qira ck_sahiim ck_zaihadh.__</span>  
+> __VOC#CAP 2SG believe_2_SG_IMPF safe_2 stand as_2 think_2.__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP 2SG believe_2_SG_IMPF safe_2 stand as_2 think_2.__</span>  
 > "You think you could have a chance."
 
 > **PAUL (CONT'D)**  
-> __ck_is_nata#CAP ck_jahaash: ck_shi#CAP ck_ho ck_chausij#CAP? ck_shi#CAP ck_zihik ck_ishi ck_tammashabit and ck_eddemash ck_hiili. ck_ruqaazash#CAP ck_vadzih — ck_kalagash — ck_uzzulthabit ck_nairgevi ck_barthaa ck_wadzih. ck_hardhaha#CAP ck_uuth. ck_jurraha#CAP ck_gari ck_yimash ck_neril ck_yaqaalaha ck_jeske#CAP ck_obit. ck_sayyaha#CAP ck_airhur ck_zaad ck_hi ck_thaa ck_nishi ck_vannaha ck_obit. and#CAP ck_erle ck_chausi, ck_jaraamas_ha ck_abzih ck_zihi hello ck_kyurtu ck_fremnii#CAP — ck_ho ck_lekis#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_is_nata#CAP ck_jahaash: ck_shi#CAP ck_ho ck_chausij#CAP? ck_shi#CAP ck_zihik ck_ishi ck_tammashabit and ck_eddemash ck_hiili. ck_ruqaazash#CAP ck_vadzih — ck_kalagash — ck_uzzulthabit ck_nairgevi ck_barthaa ck_wadzih. ck_hardhaha#CAP ck_uuth. ck_jurraha#CAP ck_gari ck_yimash ck_neril ck_yaqaalaha ck_jeske#CAP ck_obit. ck_sayyaha#CAP ck_airhur ck_zaad ck_hi ck_thaa ck_nishi ck_vannaha ck_obit. and#CAP ck_erle ck_chausi, ck_jaraamas_ha ck_abzih ck_zihi hello ck_kyurtu ck_fremnii#CAP — ck_ho ck_lekis#CAP.__</span>  
-> "But you’re afraid: What if he could be the One? This could be the moment you’ve been waiting for all your life. You’re praying now__ — __to your grandmother__ — __who passed away nine moons ago. She lost an eye. A rock had smashed her face as she was crossing the Belt. She was twelve when it happened. At that time, this world had a Fremen name__ — __Dune."
+> __DEM_DIST#ABL#CAP fear_2SG_IMPF: 2SG_Q#CAP INTERR the_chosen_one#CAP? 2SG_Q#CAP this moment afraid_13 and live_2SG_IMPF 3PL_ACC. afraid_11#CAP now_2__ — __afraid_7__ — __afraid_15 afraid_9 nine ago. afraid_3#CAP afraid_14. afraid_6#CAP rock afraid_18 afraid_10 afraid_17 afraid_5#CAP live_5. afraid_12#CAP afraid ten CONJ two moment_LOC_SG afraid_16 live_5. and#CAP live_4 afraid_2, afraid_4 world here_EMPH hello afraid_8 fremen_2#CAP__ — __INTERR dune#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__DEM_DIST#ABL#CAP fear_2SG_IMPF: 2SG_Q#CAP INTERR the_chosen_one#CAP? 2SG_Q#CAP this moment afraid_13 and live_2SG_IMPF 3PL_ACC. afraid_11#CAP now_2__ — __afraid_7__ — __afraid_15 afraid_9 nine ago. afraid_3#CAP afraid_14. afraid_6#CAP rock afraid_18 afraid_10 afraid_17 afraid_5#CAP live_5. afraid_12#CAP afraid ten CONJ two moment_LOC_SG afraid_16 live_5. and#CAP live_4 afraid_2, afraid_4 world here_EMPH hello afraid_8 fremen_2#CAP__ — __INTERR dune#CAP.__</span>  
+> "But you’re afraid: What if he could be the One? This could be the moment you’ve been waiting for all your life. You’re praying now — to your grandmother — who passed away nine moons ago. She lost an eye. A rock had smashed her face as she was crossing the Belt. She was twelve when it happened. At that time, this world had a Fremen name — Dune."
 
 > **HUGE FIGHTER**  
-> __declare#CAP ck_al_ayib!__  
-> <span class="dinlih" lang="x-chakobsa">__declare#CAP ck_al_ayib!__</span>  
+> __declare#CAP doing!__  
+> <span class="dinlih" lang="x-chakobsa">__declare#CAP doing!__</span>  
 > "Lisan al-Gaib!"
 
 > **PAUL**  
-> __ck_un_faisifash#CAP ck_is_ruzam, ck_dhikaash we ck_a_zulhu. ck_hi#CAP ck_anzaadhaha ck_chimbi ck_hukrash.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_un_faisifash#CAP ck_is_ruzam, ck_dhikaash we ck_a_zulhu. ck_hi#CAP ck_anzaadhaha ck_chimbi ck_hukrash.__</span>  
+> __nightmares_LOC#CAP nightmares_ABL, give_2SG_IMPF we nightmares_ALL. CONJ#CAP nightmares nightmares_2 nightmares_3.__  
+> <span class="dinlih" lang="x-chakobsa">__nightmares_LOC#CAP nightmares_ABL, give_2SG_IMPF we nightmares_ALL. CONJ#CAP nightmares nightmares_2 nightmares_3.__</span>  
 > "In your nightmares, you give water to the dead. And it brings joy to your heart."
 
 > **PAUL**  
-> __ck_shiidhgim#CAP ck_sharii#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_shiidhgim#CAP ck_sharii#CAP.__</span>  
+> __paradise#CAP green#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__paradise#CAP green#CAP.__</span>  
 > "Green Paradise."
 
 > **PAUL**  
-> __VOC#CAP hand#CAP ck_dina#CAP, ck_heshidhanii: ck_ne declare#CAP ck_al_ayib. ck_ruyi#CAP impel ck_ruk ck_a.__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP hand#CAP ck_dina#CAP, ck_heshidhanii: ck_ne declare#CAP ck_al_ayib. ck_ruyi#CAP impel ck_ruk ck_a.__</span>  
+> __VOC#CAP hand#CAP dinner#CAP, hand_3: 1SG declare#CAP doing. then_5#CAP impel having_to_do_with_pain hand_2.__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP hand#CAP dinner#CAP, hand_3: 1SG declare#CAP doing. then_5#CAP impel having_to_do_with_pain hand_2.__</span>  
 > "The Hand of God be my witness, I am the Voice from the Outer World. I will lead you to PARADISE."
 
 > **ALL FREMEN**  
-> __ck_lisaan_upper ck_al_gayib_upper!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_lisaan_upper ck_al_gayib_upper!__</span>  
+> __whisper_EMPH doing_2!__  
+> <span class="dinlih" lang="x-chakobsa">__whisper_EMPH doing_2!__</span>  
 > "LISAN AL-GAIB!"
 
 > **SHISHAKLI**  
-> __ck_ojij#CAP, VOC ck_mwaddib#CAP! ck_afshil#CAP ck_al_kalig.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ojij#CAP, VOC ck_mwaddib#CAP! ck_afshil#CAP ck_al_kalig.__</span>  
+> __mighty_one#CAP, VOC arrakis_desert_mouse#CAP! storm#CAP great_grandmother.__  
+> <span class="dinlih" lang="x-chakobsa">__mighty_one#CAP, VOC arrakis_desert_mouse#CAP! storm#CAP great_grandmother.__</span>  
 > "A mighty one, Muad’Dib! A great grandmother of a storm."
 
 > **CHANI**  
-> __ck_rum#CAP ck_gassu ck_lekse#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_rum#CAP ck_gassu ck_lekse#CAP.__</span>  
+> __ru_1PL#CAP gasa_CAUS_IMPF_INF let#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__ru_1PL#CAP gasa_CAUS_IMPF_INF let#CAP.__</span>  
 > "Let’s free Dune."
 
 > **PAUL/WHOLE FREMEN ARMY**  
-> __ck_addaam_upper ck_reshii_upper ck_a_zaanta_upper!!!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_addaam_upper ck_reshii_upper ck_a_zaanta_upper!!!__</span>  
+> __long long_2 long_ALL!!!__  
+> <span class="dinlih" lang="x-chakobsa">__long long_2 long_ALL!!!__</span>  
 > "LONG LIVE THE FIGHTERS!!!"
 
 > **PAUL**  
-> __ck_dinla#CAP ck_thoddhat ck_hozjom#CAP. ck_vizdha#CAP ck_sardaakra#CAP. ck_dhika#CAP ck_than ck_dhonaj#CAP ck_a_reshme.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_dinla#CAP ck_thoddhat ck_hozjom#CAP. ck_vizdha#CAP ck_sardaakra#CAP. ck_dhika#CAP ck_than ck_dhonaj#CAP ck_a_reshme.__</span>  
+> __bring_2#CAP bring_8 bring_4#CAP. bring_9#CAP bring_6#CAP. give#CAP bring_7 bring#CAP give_ALL.__  
+> <span class="dinlih" lang="x-chakobsa">__bring_2#CAP bring_8 bring_4#CAP. bring_9#CAP bring_6#CAP. give#CAP bring_7 bring#CAP give_ALL.__</span>  
 > "Bring the prisoners to the Residency. Kill the Sardaukar. Give the Baron’s body to the desert."
 
 > **STILGAR**  
-> __ck_charra#CAP, VOC ck_mwaddib#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_charra#CAP, VOC ck_mwaddib#CAP.__</span>  
+> __yes#CAP, VOC arrakis_desert_mouse#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__yes#CAP, VOC arrakis_desert_mouse#CAP.__</span>  
 > "Yes, Muad’Dib."
 
 > **ALL FEDAYKIN**  
-> __ck_lisaan_upper ck_al_gayib_upper!!!!__  
-> <span class="dinlih" lang="x-chakobsa">__ck_lisaan_upper ck_al_gayib_upper!!!!__</span>  
+> __whisper_EMPH doing_2!!!!__  
+> <span class="dinlih" lang="x-chakobsa">__whisper_EMPH doing_2!!!!__</span>  
 > "LISAN AL-GAIB!!!!"
 
 > **CHANI**  
-> __ck_so#CAP ck_ledaaraha ck_yaqala! ck_qiraashaha#CAP ck_stilgar#CAP ck_uzzulluth_ho. ck_hesshyuuhama#CAP ck_gif ck_chaiyi?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_so#CAP ck_ledaaraha ck_yaqala! ck_qiraashaha#CAP ck_stilgar#CAP ck_uzzulluth_ho. ck_hesshyuuhama#CAP ck_gif ck_chaiyi?__</span>  
+> __NEG#CAP doesn_2 cross! funny#CAP stilgar_5#CAP doesn_3. doesn#CAP gifi_ACC_SG which_2?__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP doesn_2 cross! funny#CAP stilgar_5#CAP doesn_3. doesn#CAP gifi_ACC_SG which_2?__</span>  
 > "He doesn’t know how to cross! Stilgar is going to get him killed. What is he trying to prove?"
 
 > **SHISHAKLI**  
-> __ck_minaazash#CAP that?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_minaazash#CAP that?__</span>  
+> __believe_2_SG_IMPF#CAP that?__  
+> <span class="dinlih" lang="x-chakobsa">__believe_2_SG_IMPF#CAP that?__</span>  
 > "What do you think?"
 
 > **SHISHAKLI**  
-> __ck_ruha#CAP ck_ledaga ck_geftha ck_resham. ck_minaazii#CAP ck_ho ck_a_cheshhe. (ck_off ck_chani_s#CAP ck_look) ck_ru_che#CAP? ck_abraachashho#CAP ck_vadzih?__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ruha#CAP ck_ledaga ck_geftha ck_resham. ck_minaazii#CAP ck_ho ck_a_cheshhe. (ck_off ck_chani_s#CAP ck_look) ck_ru_che#CAP? ck_abraachashho#CAP ck_vadzih?__</span>  
+> __FUT#CAP know_3 gifith_ACC_SG desert. believe_1_SG_IMPF#CAP INTERR know_ALL. (know_5 form_2#CAP know_4) INTERR_what#CAP? know#CAP now_2?__  
+> <span class="dinlih" lang="x-chakobsa">__FUT#CAP know_3 gifith_ACC_SG desert. believe_1_SG_IMPF#CAP INTERR know_ALL. (know_5 form_2#CAP know_4) INTERR_what#CAP? know#CAP now_2?__</span>  
 > "He shall know the ways of the desert. I think it’s all for the best. (off Chani’s look) What? You care for him now?"
 
 > **CHANI**  
-> __ck_ho#CAP ck_so ck_sahiim ck_laiksat ck_oziiyag. ck_minaazii#CAP ck_ho ck_vejii.__  
-> <span class="dinlih" lang="x-chakobsa">__ck_ho#CAP ck_so ck_sahiim ck_laiksat ck_oziiyag. ck_minaazii#CAP ck_ho ck_vejii.__</span>  
+> __INTERR#CAP NEG as_2 stranger_GEN_PL like_2. believe_1_SG_IMPF#CAP INTERR true.__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP NEG as_2 stranger_GEN_PL like_2. believe_1_SG_IMPF#CAP INTERR true.__</span>  
 > "He’s not like the other strangers. I feel he’s sincere."
