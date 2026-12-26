@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dinlih script renderer</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@sveti/blades@3/css/blades.min.css">
+    <link rel="stylesheet" href="assets/style.css">
+  </head>
+  <body>
+    <header class="container site-header">
+      <nav>
+        <ul>
+          <li>
+            <a class="site-title contrast" href="index.html">
+              <strong>Fremen language workshop</strong>
+            </a>
+          </li>
+        </ul>
+        <ul class="mobile-nav">
+          <li>
+            <details class="dropdown">
+              <summary role="button" class="outline secondary">Pages</summary>
+              <ul class="mdsite-toc"><li><a href="source.html">Source and interlinear</a></li><li class="mdsite-current-file"><a href="renderer.html">Dinlih script renderer</a></li><li><a href="lexicon.html">Lexicon</a></li><li><a href="grammar.html">Grammar notes</a></li><li><a href="canon.html">Canon check</a></li><li><a href="questions.html">Open questions for Gavin</a></li></ul>
+            </details>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container page-body">
+      <aside class="sidebar">
+        <nav aria-label="Pages">
+          <ul class="mdsite-toc"><li><a href="source.html">Source and interlinear</a></li><li class="mdsite-current-file"><a href="renderer.html">Dinlih script renderer</a></li><li><a href="lexicon.html">Lexicon</a></li><li><a href="grammar.html">Grammar notes</a></li><li><a href="canon.html">Canon check</a></li><li><a href="questions.html">Open questions for Gavin</a></li></ul>
+        </nav>
+      </aside>
+      <article>
+        <header class="article-header">
+          <div class="prev-and-next-links">
+            <div class="left"><a href="source.html" class="mdsite-prev-link">Prev</a></div>
+            <div class="right"><a href="lexicon.html" class="mdsite-next-link">Next</a></div>
+          </div>
+          <h1>Dinlih script renderer</h1>
+        </header>
+        <h1 id="dinlih-script-renderer">Dinlih script renderer</h1>
+<p>Type romanized Neo-Chakobsa below to render it in <em>Dinlih</em> (the official Chakobsa orthography font by David J. Peterson). This tool integrates the font and space-padding convention from <a href="https://github.com/mixolydianmel/chakobsa-tools">mixolydianmel/chakobsa-tools</a>.</p>
+<div class="preset-buttons" aria-label="Sample lines">
+  <button type="button" class="outline secondary" data-line="Dimaalash rudhii, e lisnidh">Line 1: Dimaalash rudhii, e lisnidh</button>
+  <button type="button" class="outline secondary" data-line="Belaaha rudhii al-dimbish">Line 3: Belaaha rudhii al-dimbish</button>
+  <button type="button" class="outline secondary" data-line="Yuchaash al-gifthii, e lisnidh">Line 5: Yuchaash al-gifthii, e lisnidh</button>
+  <button type="button" class="outline secondary" data-line="Dinlih Ruzam">Dinlih Ruzam</button>
+  <button type="button" class="outline secondary" data-line="Sa fadla .">Sa fadla .</button>
+</div>
+
+<p><label for="romanized">Romanized Neo-Chakobsa</label></p>
+<textarea id="romanized" rows="3" placeholder="Enter romanized Neo-Chakobsa...">Dimaalash rudhii, e lisnidh</textarea>
+
+<p><strong>Dinlih output</strong></p>
+<p id="rendered" class="dinlih dinlih-output" aria-live="polite"></p>
+
+<script>
+(function () {
+  var input = document.getElementById("romanized");
+  var output = document.getElementById("rendered");
+  if (!input || !output) return;
+
+  function render() {
+    var text = (input.value + " ").replaceAll(" ", " \u00a0 ");
+    output.textContent = text;
+  }
+
+  input.addEventListener("input", render);
+  document.querySelectorAll(".preset-buttons button[data-line]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      input.value = btn.getAttribute("data-line") || "";
+      render();
+      input.focus();
+    });
+  });
+
+  render();
+})();
+</script>
+
+<h2 id="attribution-and-notes">Attribution and notes</h2>
+<ul>
+<li>Font and renderer convention: <a href="https://github.com/mixolydianmel/chakobsa-tools">Chakobsa Tools</a> by Melody, using David J. Peterson&#39;s official <em>Dinlih</em> font (<code>Chakobsa.ttf</code>).</li>
+<li>Note that the War Chant transliteration (<code>dimaalash</code>, <code>rudhii</code>, <code>al-dimbish</code>, etc.) uses a movie/poster romanization rather than strict DJP <em>Dinlih</em> input conventions, so rendered glyphs from raw poster text are exploratory — compare against the Petersons&#39; plate on the <a href="source.html">Source and interlinear</a> page.</li>
+</ul>
+        <footer>
+          <div class="prev-and-next-links">
+            <div class="left"><a href="source.html" class="mdsite-prev-link">Prev</a></div>
+            <div class="right"><a href="lexicon.html" class="mdsite-next-link">Next</a></div>
+          </div>
+        </footer>
+      </article>
+    </main>
+  </body>
+</html>

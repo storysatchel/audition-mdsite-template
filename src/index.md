@@ -7,6 +7,7 @@ The Petersons created the film language and wrote the chant lyrics. Their primar
 ## Explore
 
 - [Source and interlinear](source.html): transcription, poster glosses and cautious word-by-word notes.
+- [Dinlih script renderer](renderer.html): interactive romanized-to-Chakobsa script renderer using DJP's official font.
 - [Lexicon](lexicon.html): documented related forms and uncertain chant forms.
 - [Grammar notes](grammar.html): hypotheses, explicitly labelled.
 - [Canon check](canon.html): sources and what they do—and do not—establish.

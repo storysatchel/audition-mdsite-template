@@ -1,3 +1,38 @@
+@font-face {
+  font-family: "Chakobsa";
+  src: url("https://cdn.jsdelivr.net/gh/mixolydianmel/chakobsa-tools@main/static/Chakobsa.ttf") format("truetype");
+  font-display: swap;
+}
+
+.dinlih {
+  font-family: "Chakobsa", sans-serif;
+  font-size: 1.75rem;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+
+.dinlih-output {
+  min-height: 5rem;
+  padding: var(--pico-spacing);
+  border: 1px solid var(--pico-muted-border-color);
+  border-radius: var(--pico-border-radius);
+  background: var(--pico-code-background-color);
+  word-break: break-word;
+}
+
+.preset-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: var(--pico-spacing);
+}
+
+.preset-buttons button {
+  margin-bottom: 0;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.875rem;
+}
+
 .site-header {
   padding-top: var(--pico-spacing);
   padding-bottom: 0;

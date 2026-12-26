@@ -1,4 +1,5 @@
 source.html
+renderer.html
 lexicon.html
 grammar.html
 canon.html
