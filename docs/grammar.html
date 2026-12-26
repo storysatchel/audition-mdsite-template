@@ -1,32 +1,47 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Grammar notes</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@sveti/blades@3/css/blades.min.css">
     <link rel="stylesheet" href="assets/style.css">
   </head>
   <body>
-    <div class="page">
-      <header>
-        <nav>
-          <div class="left"></div>
-          <div class="center">
-            <a class="site-title" href="index.html">
-              Fremen language workshop
+    <header class="container site-header">
+      <nav>
+        <ul>
+          <li>
+            <a class="site-title contrast" href="index.html">
+              <strong>Fremen language workshop</strong>
             </a>
-          </div>
-          <div class="right"></div>
-        </nav>
-      </header>
-      <div class="page-body">
-        <nav class="sidebar">
+          </li>
+        </ul>
+        <ul class="mobile-nav">
+          <li>
+            <details class="dropdown">
+              <summary role="button" class="outline secondary">Pages</summary>
+              <ul class="mdsite-toc"><li><a href="source.html">Source and interlinear</a></li><li><a href="lexicon.html">Lexicon</a></li><li class="mdsite-current-file"><a href="grammar.html">Grammar notes</a></li><li><a href="canon.html">Canon check</a></li><li><a href="questions.html">Open questions for Gavin</a></li></ul>
+            </details>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container page-body">
+      <aside class="sidebar">
+        <nav aria-label="Pages">
           <ul class="mdsite-toc"><li><a href="source.html">Source and interlinear</a></li><li><a href="lexicon.html">Lexicon</a></li><li class="mdsite-current-file"><a href="grammar.html">Grammar notes</a></li><li><a href="canon.html">Canon check</a></li><li><a href="questions.html">Open questions for Gavin</a></li></ul>
         </nav>
-        <article>
+      </aside>
+      <article>
+        <header class="article-header">
           <div class="prev-and-next-links">
-            <div class="left"><a href="lexicon.html" class="mdsite-prev-link">Prev</a></div><div class="middle"><h1>Grammar notes</h1></div><div class="right"><a href="canon.html" class="mdsite-next-link">Next</a></div>
+            <div class="left"><a href="lexicon.html" class="mdsite-prev-link">Prev</a></div>
+            <div class="right"><a href="canon.html" class="mdsite-next-link">Next</a></div>
           </div>
-          <hr/>
-          <h1 id="grammar-notes">Grammar notes</h1>
+          <h1>Grammar notes</h1>
+        </header>
+        <h1 id="grammar-notes">Grammar notes</h1>
 <p>These notes are a <strong>fan hypothesis workshop</strong>, not a description of established Chakobsa grammar. The corpus is tiny and its English translations are line-level, not morphological glosses. For what is independently documented, see <a href="canon.html">Canon check</a> and <a href="lexicon.html">Lexicon</a>.</p>
 <h2 id="word-order">Word order</h2>
 <p><strong>HYPOTHESIS:</strong> Lines 1, 3 and 5 suggest verb-first order; line 3 could be verb–subject–object, while 1 and 5 could omit a separate subject word. English translation order does not prove the analysis. The repeated lines have no obvious verb, but whether they are grammatical clauses is unknown.</p>
@@ -48,12 +63,13 @@
 <li>The verse glosses use “sacred” and “exalted”; a fan relay gives “great” instead. Prefer the Peterson-attributed relay, while acknowledging that the primary image was not inspected.</li>
 <li><code>lisnidh</code> is not documented as “whisperer” or a derivative of <em>Lisan al-Gaib</em>. <strong>HYPOTHESIS:</strong> any proposed etymology remains speculation.</li>
 </ul>
-          <hr/>
+        <footer>
           <div class="prev-and-next-links">
-            <div class="left"><a href="lexicon.html" class="mdsite-prev-link">Prev</a></div><div class="right"><a href="canon.html" class="mdsite-next-link">Next</a></div>
+            <div class="left"><a href="lexicon.html" class="mdsite-prev-link">Prev</a></div>
+            <div class="right"><a href="canon.html" class="mdsite-next-link">Next</a></div>
           </div>
-        </article>
-      </div>
-    </div>
+        </footer>
+      </article>
+    </main>
   </body>
 </html>

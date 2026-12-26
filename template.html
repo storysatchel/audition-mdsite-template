@@ -1,38 +1,54 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{title}}</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@sveti/blades@3/css/blades.min.css">
     <link rel="stylesheet" href="/assets/style.css">
   </head>
   <body>
-    <div class="page">
-      <header>
-        <nav>
-          <div class="left"></div>
-          <div class="center">
-            <a class="site-title" href="index.html">
-              Fremen language workshop
+    <header class="container site-header">
+      <nav>
+        <ul>
+          <li>
+            <a class="site-title contrast" href="index.html">
+              <strong>Fremen language workshop</strong>
             </a>
-          </div>
-          <div class="right"></div>
-        </nav>
-      </header>
-      <div class="page-body">
-        <nav class="sidebar">
+          </li>
+        </ul>
+        <ul class="mobile-nav">
+          <li>
+            <details class="dropdown">
+              <summary role="button" class="outline secondary">Pages</summary>
+              {{toc}}
+            </details>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container page-body">
+      <aside class="sidebar">
+        <nav aria-label="Pages">
           {{toc}}
         </nav>
-        <article>
+      </aside>
+      <article>
+        <header class="article-header">
           <div class="prev-and-next-links">
-            <div class="left">{{prev}}</div><div class="middle"><h1>{{title}}</h1></div><div class="right">{{next}}</div>
+            <div class="left">{{prev}}</div>
+            <div class="right">{{next}}</div>
           </div>
-          <hr/>
-          {{content}}
-          <hr/>
+          <h1>{{title}}</h1>
+        </header>
+        {{content}}
+        <footer>
           <div class="prev-and-next-links">
-            <div class="left">{{prev}}</div><div class="right">{{next}}</div>
+            <div class="left">{{prev}}</div>
+            <div class="right">{{next}}</div>
           </div>
-        </article>
-      </div>
-    </div>
+        </footer>
+      </article>
+    </main>
   </body>
 </html>

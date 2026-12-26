@@ -1,32 +1,47 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Lexicon</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@sveti/blades@3/css/blades.min.css">
     <link rel="stylesheet" href="assets/style.css">
   </head>
   <body>
-    <div class="page">
-      <header>
-        <nav>
-          <div class="left"></div>
-          <div class="center">
-            <a class="site-title" href="index.html">
-              Fremen language workshop
+    <header class="container site-header">
+      <nav>
+        <ul>
+          <li>
+            <a class="site-title contrast" href="index.html">
+              <strong>Fremen language workshop</strong>
             </a>
-          </div>
-          <div class="right"></div>
-        </nav>
-      </header>
-      <div class="page-body">
-        <nav class="sidebar">
+          </li>
+        </ul>
+        <ul class="mobile-nav">
+          <li>
+            <details class="dropdown">
+              <summary role="button" class="outline secondary">Pages</summary>
+              <ul class="mdsite-toc"><li><a href="source.html">Source and interlinear</a></li><li class="mdsite-current-file"><a href="lexicon.html">Lexicon</a></li><li><a href="grammar.html">Grammar notes</a></li><li><a href="canon.html">Canon check</a></li><li><a href="questions.html">Open questions for Gavin</a></li></ul>
+            </details>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container page-body">
+      <aside class="sidebar">
+        <nav aria-label="Pages">
           <ul class="mdsite-toc"><li><a href="source.html">Source and interlinear</a></li><li class="mdsite-current-file"><a href="lexicon.html">Lexicon</a></li><li><a href="grammar.html">Grammar notes</a></li><li><a href="canon.html">Canon check</a></li><li><a href="questions.html">Open questions for Gavin</a></li></ul>
         </nav>
-        <article>
+      </aside>
+      <article>
+        <header class="article-header">
           <div class="prev-and-next-links">
-            <div class="left"><a href="source.html" class="mdsite-prev-link">Prev</a></div><div class="middle"><h1>Lexicon</h1></div><div class="right"><a href="grammar.html" class="mdsite-next-link">Next</a></div>
+            <div class="left"><a href="source.html" class="mdsite-prev-link">Prev</a></div>
+            <div class="right"><a href="grammar.html" class="mdsite-next-link">Next</a></div>
           </div>
-          <hr/>
-          <h1 id="lexicon">Lexicon</h1>
+          <h1>Lexicon</h1>
+        </header>
+        <h1 id="lexicon">Lexicon</h1>
 <p>Whole-line translations are not word-by-word definitions. <strong>HYPOTHESIS</strong> labels every proposed alignment or segmentation below; even plausible relations to documented lemmas remain unconfirmed for the chant. Sources are in <a href="canon.html">Canon check</a>; occurrence numbers are in <a href="source.html">Source</a>.</p>
 <h2 id="forms-in-the-chant">Forms in the chant</h2>
 <table>
@@ -127,12 +142,13 @@
 </tr>
 </tbody></table>
 <p><strong>Conflict corrected:</strong> the draft treated <code>e</code> as only a hypothesis and floated <code>ru</code> as a clipped form of <code>rudhii</code>; the wiki documents <code>e</code> as vocative and <code>ru</code> as a preposition. A role for <code>ru</code> in this chant is still unverified. The draft&#39;s suggestion that <code>al-</code> is “the” is unsupported, not a grammatical rule.</p>
-          <hr/>
+        <footer>
           <div class="prev-and-next-links">
-            <div class="left"><a href="source.html" class="mdsite-prev-link">Prev</a></div><div class="right"><a href="grammar.html" class="mdsite-next-link">Next</a></div>
+            <div class="left"><a href="source.html" class="mdsite-prev-link">Prev</a></div>
+            <div class="right"><a href="grammar.html" class="mdsite-next-link">Next</a></div>
           </div>
-        </article>
-      </div>
-    </div>
+        </footer>
+      </article>
+    </main>
   </body>
 </html>
