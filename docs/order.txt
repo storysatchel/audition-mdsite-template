@@ -1,7 +1,5 @@
-phonology.html
-inflections.html
-syntax.html
-culture.html
-
-!unspecified
+source.html
 lexicon.html
+grammar.html
+canon.html
+questions.html
