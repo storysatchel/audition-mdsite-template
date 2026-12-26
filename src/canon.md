@@ -1,6 +1,6 @@
 # Canon check
 
-The distinction matters: **documented** refers to a checked source, not a claim that our interpretation is canon. The three verse glosses below were checked against the Petersons' own carousel (S1), which gives them in script, Latin transliteration and English and credits the translation to David J. Peterson and Jessie Peterson. All proposed word alignments, segmentation and grammar on this site are **hypotheses**.
+The distinction matters: **documented** refers to a checked source, not a claim that our interpretation is canon. The three verse glosses below were checked against the Petersons' own carousel (S1), which gives them in script, Latin transliteration and English and credits the translation to David J. Peterson and Jessie Peterson. Proposed word alignments and segmentations are tentative.
 
 ## Sources and limits
 
@@ -20,6 +20,6 @@ The distinction matters: **documented** refers to a checked source, not a claim 
 
 The supplied poster's three verse glosses (lines 1, 3 and 5) match S1 exactly. S1 supplies no gloss for the repeated lines (2, 4 and 6), so those remain poster/fan interpretation. S4's claim that no official English translation exists is contradicted by S1 and appears outdated. See [Source](source.html) for the image.
 
-The wiki identifies `e` as vocative and `ru` as a preposition, and `rudhi` “hand”, `dimala` “to lead, guide”, `bela` “to hold”, `dimib` “knife”. None of those entries gives a word-by-word gloss for the chant, so proposed segmentation and affix meanings remain unconfirmed. No checked source establishes `du`, `al-` as “the” or possessive, or the proposed suffix meanings. The draft analyses remain **HYPOTHESES**, as do connections between chant forms and documented roots.
+The wiki identifies `e` as vocative and `ru` as a preposition, and `rudhi` “hand”, `dimala` “to lead, guide”, `bela` “to hold”, `dimib` “knife”. None of those entries gives a word-by-word gloss for the chant, so proposed segmentation and affix meanings remain unconfirmed. No checked source establishes `du`, `al-` as “the” or possessive, or the proposed suffix meanings. These draft analyses remain tentative, as do connections between chant forms and documented roots.
 
-The supplied transcription preserves `al-dimbish` and `aldimbish` as written. **HYPOTHESIS:** they are spelling variants; the checked research does not prove equivalence. A Part Three dialogue page on the Petersons' wiki was not found; absence is not proof that no further material exists.
+The supplied transcription preserves `al-dimbish` and `aldimbish` as written. They may be spelling variants; the checked research does not prove equivalence. A Part Three dialogue page on the Petersons' wiki was not found; absence is not proof that no further material exists.

@@ -1,6 +1,6 @@
 # Source and interlinear
 
-The six-line transcription and English glosses below come from the supplied poster, preserved with its mixed hyphenation and capitalization. The supplied transcription repeats line 1 and then line 6 after these six lines; those repetitions add no new forms. Lines 1, 3 and 5 match the Petersons' primary chant image, which has been viewed; the other line glosses are **fan hypotheses**, not verified official translations. See [Canon check](canon.html).
+The six-line transcription and English glosses below come from the supplied poster, preserved with its mixed hyphenation and capitalization. The supplied transcription repeats line 1 and then line 6 after these six lines; those repetitions add no new forms. Lines 1, 3 and 5 match the Petersons' primary chant image, which has been viewed; the other line glosses are fan-inferred. See [Canon check](canon.html).
 
 ## The Petersons' "War Chant" image
 
@@ -27,19 +27,21 @@ The plate is line-level: it supplies no word-by-word gloss and no script-to-lett
 | Line | Transcription | Poster gloss | Status |
 | --- | --- | --- | --- |
 | 1 | DIMAALASH RUDHII, E LISNIDH | You guide my hand, O Prophet | Confirmed in Petersons' image, line-level only |
-| 2 | RU E LISNIDH E LISNIDH, RUDHII E LISNIDH | O Prophet, O Prophet - my hand, O Prophet | **HYPOTHESIS**: fan gloss |
+| 2 | RU E LISNIDH E LISNIDH, RUDHII E LISNIDH | O Prophet, O Prophet - my hand, O Prophet | Fan gloss¹ |
 | 3 | BELAAHA RUDHII AL-DIMBISH | My hand holds your sacred knife | Confirmed in Petersons' image, line-level only |
-| 4 | DU ALDIMBISH ALDIMBISH, RUDHII ALDIMBISH | Your sacred knife, your sacred knife - my hand, your sacred knife | **HYPOTHESIS**: fan gloss |
+| 4 | DU ALDIMBISH ALDIMBISH, RUDHII ALDIMBISH | Your sacred knife, your sacred knife - my hand, your sacred knife | Fan gloss¹ |
 | 5 | YUCHAASH AL-GIFTHII, E LISNIDH | You point my exalted way, O prophet | Confirmed in Petersons' image, line-level only |
-| 6 | DU E LISNIDH E LISNIDH, AL-GIFTHII E LISNIDH | O Prophet, O Prophet - my exalted way, O Prophet | **HYPOTHESIS**: fan gloss |
+| 6 | DU E LISNIDH E LISNIDH, AL-GIFTHII E LISNIDH | O Prophet, O Prophet - my exalted way, O Prophet | Fan gloss¹ |
 | 7 (repeat of 1) | DIMAALASH RUDHII, E LISNIDH | You guide my hand, O Prophet | Confirmed in Petersons' image, line-level only |
-| 8 (repeat of 6) | DU E LISNIDH E LISNIDH, AL-GIFTHII E LISNIDH | O Prophet, O Prophet - my exalted way, O Prophet | **HYPOTHESIS**: fan gloss |
+| 8 (repeat of 6) | DU E LISNIDH E LISNIDH, AL-GIFTHII E LISNIDH | O Prophet, O Prophet - my exalted way, O Prophet | Fan gloss¹ |
+
+¹ *Fan glosses for lines 2, 4, 6, and 8 are inferred from the poster; lines 1, 3, and 5 match the Petersons' plate.*
 
 ## Interlinear working analysis
 
-These are **HYPOTHESES**, not published word-by-word translations: aligned meanings are approximations from whole-line English and need not map one-to-one. A question mark means unassigned. The wiki independently documents *e* as a vocative; see [Lexicon](lexicon.html).
+Aligned meanings below are tentative approximations from the whole-line English and need not map one-to-one. A question mark means unassigned. The wiki independently documents *e* as a vocative; see [Lexicon](lexicon.html).
 
-| Line | Word-by-word alignment — **HYPOTHESIS** |
+| Line | Word-by-word alignment |
 | --- | --- |
 | 1 | dimaalash ≈ you guide / rudhii ≈ my hand / e ≈ O / lisnidh ≈ Prophet |
 | 2 | ru = ? / e ≈ O / lisnidh ≈ Prophet / e ≈ O / lisnidh ≈ Prophet / rudhii ≈ my hand / e ≈ O / lisnidh ≈ Prophet |
