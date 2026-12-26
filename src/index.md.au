@@ -5,6 +5,7 @@ A collection of Neo-Chakobsa texts, phrasebooks, and inflectional paradigms rend
 ## Documents
 
 - [War Chant (Source & interlinear)](source.html): the *Dune: Part Three* chant rendered with Audition glosses, *Dinlih* script, and the Petersons' primary plates.
+- [Declaration of Independence](declaration.html): opening passages glossed into Neo-Chakobsa VSO syntax via Audition.
 - [Greetings & phrasebook](greetings.html): documented Neo-Chakobsa greetings, expressions of gratitude, and idioms rendered via Audition.
 - [Morphology & paradigms](paradigms.html): exhaustive verb conjugation (*dimala*, *bela*) and noun declension (*rudhi*, *dimib*) tables generated directly from `lexicon.csv` and `morphology.yaml`.
 - [Dinlih script renderer](renderer.html): interactive romanized-to-Chakobsa script renderer.

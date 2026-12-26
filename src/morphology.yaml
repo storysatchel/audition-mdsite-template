@@ -13,6 +13,8 @@ inflections:
     - ["^rudhi$", "raudhi"]
     - ["^dimib$", "daimib"]
     - ["^kaira$", "kairaa"]
+    - ["([aeiou])$", "$1n"]
+    - ["$", "i"]
 
   # --- Nominal Case ---
   NOM:
@@ -22,11 +24,15 @@ inflections:
     - ["^raudhi$", "rodh"]
     - ["^dimib$", "dimbi"]
     - ["^daimib$", "demba"]
+    - ["([aeiou])$", "$1"]
+    - ["$", "i"]
   GEN:
     - ["^rudhi$", "rudha"]
     - ["^raudhi$", "raudha"]
     - ["^dimib$", "dimab"]
     - ["^daimib$", "daimab"]
+    - ["([aeiou])$", "$1n"]
+    - ["$", "a"]
   LOC:
     - ["^(.*)$", "un-$1"]
   ALL:
@@ -197,6 +203,13 @@ inflections:
   PASS_2PL_IMPF:
     - ["^dimala$", "dimaalasak"]
     - ["^bela$", "belaasak"]
+    - ["a$", "aasak"]
+    - ["$", "asak"]
+  PASS_3PL_IMPF:
+    - ["^dimala$", "dimaalasak"]
+    - ["^bela$", "belaasak"]
+    - ["a$", "aasak"]
+    - ["$", "asak"]
   PASS_1SG_PERF:
     - ["^dimala$", "dinlasii"]
     - ["^bela$", "bellasii"]
@@ -212,9 +225,16 @@ inflections:
   PASS_2PL_PERF:
     - ["^dimala$", "dinlasak"]
     - ["^bela$", "bellasak"]
+  INF:
+    - ["^(.*)$", "$1"]
   PASS_INF:
     - ["^dimala$", "dimalas"]
     - ["^bela$", "belas"]
+    - ["a$", "as"]
+    - ["$", "as"]
   PASS_IMP:
     - ["^dimala$", "dimalas"]
     - ["^bela$", "belas"]
+  ADJ:
+    - ["i$", "ii"]
+    - ["$", "ii"]

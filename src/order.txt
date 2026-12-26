@@ -1,4 +1,5 @@
 source.html
+declaration.html
 greetings.html
 paradigms.html
 renderer.html
