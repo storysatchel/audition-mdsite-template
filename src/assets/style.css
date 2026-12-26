@@ -17,6 +17,10 @@
   display: block;
 }
 
+.au-target-inline {
+  display: inline;
+}
+
 .au-ipa {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 0.85em;
