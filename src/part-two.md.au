@@ -28,8 +28,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Quickly! Quick-quick!"
 
 > **GROUP**  
-> __fall#IMP#CAP position#PL_2PL_POSS.__  
-> <span class="dinlih" lang="x-chakobsa">__fall#IMP#CAP position#PL_2PL_POSS.__</span>  
+> __fall#IMP#CAP position#PL#2PL_POSS.__  
+> <span class="dinlih" lang="x-chakobsa">__fall#IMP#CAP position#PL#2PL_POSS.__</span>  
 > "Take your positions."
 
 > **STILGAR**  
@@ -38,8 +38,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "We must leave."
 
 > **STILGAR**  
-> __bulk#CAP water_2: lose#PASS_3SG_IMPF#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__bulk#CAP water_2: lose#PASS_3SG_IMPF#CAP!__</span>  
+> __bulk#CAP water_2: lose#PASS#3SG#IMPF#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__bulk#CAP water_2: lose#PASS#3SG#IMPF#CAP!__</span>  
 > "All that water: Lost!"
 
 > **STILGAR**  
@@ -98,8 +98,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Jamis’s body yields thirty-three liters and seven drachms of water. Yours by right."
 
 > **CHANI**  
-> __water_3#CAP Jamis_c#ABL hair. DEM_DIST#ABL#CAP fetus to#1PL_OBJ.__  
-> <span class="dinlih" lang="x-chakobsa">__water_3#CAP Jamis_c#ABL hair. DEM_DIST#ABL#CAP fetus to#1PL_OBJ.__</span>  
+> __water_3#CAP Jamis_c#ABL hair. DEM_DIST#ABL#CAP fetus to#1PL#OBJ.__  
+> <span class="dinlih" lang="x-chakobsa">__water_3#CAP Jamis_c#ABL hair. DEM_DIST#ABL#CAP fetus to#1PL#OBJ.__</span>  
 > "Jamis’ water is yours. But your water is ours."
 
 > **STILGAR**  
@@ -108,8 +108,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Stay with them."
 
 > **STILGAR**  
-> __be#3SG_IMPF#CAP outsider patrol outsider_2. MOD_must#CAP outsider_4 outsider_y#LOC further. outsider_3#CAP from_here.__  
-> <span class="dinlih" lang="x-chakobsa">__be#3SG_IMPF#CAP outsider patrol outsider_2. MOD_must#CAP outsider_4 outsider_y#LOC further. outsider_3#CAP from_here.__</span>  
+> __be#3SG#IMPF#CAP outsider patrol outsider_2. MOD_must#CAP outsider_4 outsider_y#LOC further. outsider_3#CAP from_here.__  
+> <span class="dinlih" lang="x-chakobsa">__be#3SG#IMPF#CAP outsider patrol outsider_2. MOD_must#CAP outsider_4 outsider_y#LOC further. outsider_3#CAP from_here.__</span>  
 > "That outsider patrol was too close. We need to engage them further north. Lure them away."
 
 > **FEMALE ELDER**  
@@ -148,8 +148,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "The Lisan al-Gaib has not shown his face yet! Ha, ha, ha! Not yet!"
 
 > **STILGAR**  
-> __killed_8#CAP killed_4#CAP and killed_9 true. killed_5#CAP hello killed_6. killed_3#CAP quick killed_2. killed_7#CAP killed live_ed#1SG_IMPF.__  
-> <span class="dinlih" lang="x-chakobsa">__killed_8#CAP killed_4#CAP and killed_9 true. killed_5#CAP hello killed_6. killed_3#CAP quick killed_2. killed_7#CAP killed live_ed#1SG_IMPF.__</span>  
+> __killed_8#CAP killed_4#CAP and killed_9 true. killed_5#CAP hello killed_6. killed_3#CAP quick killed_2. killed_7#CAP killed live_ed#1SG#IMPF.__  
+> <span class="dinlih" lang="x-chakobsa">__killed_8#CAP killed_4#CAP and killed_9 true. killed_5#CAP hello killed_6. killed_3#CAP quick killed_2. killed_7#CAP killed live_ed#1SG#IMPF.__</span>  
 > "He killed Jamis in a fair fight. He speaks our language. He will quickly learn our ways. I’m ready to pledge my life for him."
 
 > **OLDEST ELDER**  
@@ -183,8 +183,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Too spicy for the foreigner?"
 
 > **CHANI**  
-> __NEG#CAP don_3. MOD_must#CAP see_c#3SG_OBJ don_4. INTERR#CAP fighter good_2.__  
-> <span class="dinlih" lang="x-chakobsa">__NEG#CAP don_3. MOD_must#CAP see_c#3SG_OBJ don_4. INTERR#CAP fighter good_2.__</span>  
+> __NEG#CAP don_3. MOD_must#CAP see_c#3SG#OBJ don_4. INTERR#CAP fighter good_2.__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP don_3. MOD_must#CAP see_c#3SG#OBJ don_4. INTERR#CAP fighter good_2.__</span>  
 > "Don’t mock him. He deserves our respect. He’s a good fighter."
 
 > **NUN**  
@@ -203,8 +203,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "She’ll drink worm piss!"
 
 > **CHANI**  
-> __NEG#CAP funny_2. funny#CAP walk without#3SG_IMPF.__  
-> <span class="dinlih" lang="x-chakobsa">__NEG#CAP funny_2. funny#CAP walk without#3SG_IMPF.__</span>  
+> __NEG#CAP funny_2. funny#CAP walk without#3SG#IMPF.__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP funny_2. funny#CAP walk without#3SG#IMPF.__</span>  
 > "Not funny. He’s about to lose her."
 
 > **SHISHAKLI**  
@@ -218,8 +218,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Shut up! We’re praying."
 
 > **STILGAR**  
-> __to#1PL_OBJ#CAP pray 3PL_ACC.__  
-> <span class="dinlih" lang="x-chakobsa">__to#1PL_OBJ#CAP pray 3PL_ACC.__</span>  
+> __to#1PL#OBJ#CAP pray 3PL_ACC.__  
+> <span class="dinlih" lang="x-chakobsa">__to#1PL#OBJ#CAP pray 3PL_ACC.__</span>  
 > "Let’s pray together."
 
 > **OLD WATERMASTER**  
@@ -228,8 +228,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Here is the Water of Life, which frees the soul."
 
 > **OLD WATERMASTER**  
-> __COND#CAP drink_z#2SG_IMPF, hair die. COND#CAP drink_z#2SG_IMPF, 2SG_Q drink.__  
-> <span class="dinlih" lang="x-chakobsa">__COND#CAP drink_z#2SG_IMPF, hair die. COND#CAP drink_z#2SG_IMPF, 2SG_Q drink.__</span>  
+> __COND#CAP drink_z#2SG#IMPF, hair die. COND#CAP drink_z#2SG#IMPF, 2SG_Q drink.__  
+> <span class="dinlih" lang="x-chakobsa">__COND#CAP drink_z#2SG#IMPF, hair die. COND#CAP drink_z#2SG#IMPF, 2SG_Q drink.__</span>  
 > "If you drink, you shall die. If you drink, you may see."
 
 > **NUN**  
@@ -258,8 +258,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "She did it. She changed the Holy Poison into water!"
 
 > **STILGAR**  
-> __write#PASS_3SG_IMPF#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__write#PASS_3SG_IMPF#CAP!__</span>  
+> __write#PASS#3SG#IMPF#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__write#PASS#3SG#IMPF#CAP!__</span>  
 > "As written!"
 
 > **OLD WATERMASTER (CONT'D)**  
@@ -278,8 +278,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "That was no miracle!"
 
 > **STILGAR**  
-> __saw_5#CAP hello saw_9 own! "PROX#CAP talk#CAP give we saw_a#ALL"! CONJ#CAP INTERR true! write#PASS_3SG_IMPF#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__saw_5#CAP hello saw_9 own! "PROX#CAP talk#CAP give we saw_a#ALL"! CONJ#CAP INTERR true! write#PASS_3SG_IMPF#CAP!__</span>  
+> __saw_5#CAP hello saw_9 own! "PROX#CAP talk#CAP give we saw_a#ALL"! CONJ#CAP INTERR true! write#PASS#3SG#IMPF#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__saw_5#CAP hello saw_9 own! "PROX#CAP talk#CAP give we saw_a#ALL"! CONJ#CAP INTERR true! write#PASS#3SG#IMPF#CAP!__</span>  
 > "You saw it with your OWN EYES! “The Mother shall give the water to the Son”! And she did it! As written!"
 
 > **CHANI**  
@@ -288,8 +288,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Her people wrote that!"
 
 > **STILGAR**  
-> __blasphemy#CAP! fulfill#PASS_3SG_IMPF#CAP prophecy! INTERR#CAP the_chosen_one#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__blasphemy#CAP! fulfill#PASS_3SG_IMPF#CAP prophecy! INTERR#CAP the_chosen_one#CAP.__</span>  
+> __blasphemy#CAP! fulfill#PASS#3SG#IMPF#CAP prophecy! INTERR#CAP the_chosen_one#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__blasphemy#CAP! fulfill#PASS#3SG#IMPF#CAP prophecy! INTERR#CAP the_chosen_one#CAP.__</span>  
 > "Blasphemy! The prophecy has been accomplished! He is the One."
 
 > **SHISHAKLI**  
@@ -303,8 +303,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Arrakis must be freed by its own people!"
 
 > **PAUL**  
-> __1SG#CAP necessary learn way_g#PL_2PL_POSS.__  
-> <span class="dinlih" lang="x-chakobsa">__1SG#CAP necessary learn way_g#PL_2PL_POSS.__</span>  
+> __1SG#CAP necessary learn way_g#PL#2PL_POSS.__  
+> <span class="dinlih" lang="x-chakobsa">__1SG#CAP necessary learn way_g#PL#2PL_POSS.__</span>  
 > "I’m here to learn your ways."
 
 > **JESSICA**  
@@ -328,13 +328,13 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Muad’Dib likes his smell! Ha, ha, ha!"
 
 > **STILGAR**  
-> __saw_4#CAP that saw_7. saw_2#CAP come_h#3SG_IMPF__ — __CONJ saw_6. saw_3#CAP! he#CAP foresee.__  
-> <span class="dinlih" lang="x-chakobsa">__saw_4#CAP that saw_7. saw_2#CAP come_h#3SG_IMPF__ — __CONJ saw_6. saw_3#CAP! he#CAP foresee.__</span>  
+> __saw_4#CAP that saw_7. saw_2#CAP come_h#3SG#IMPF__ — __CONJ saw_6. saw_3#CAP! he#CAP foresee.__  
+> <span class="dinlih" lang="x-chakobsa">__saw_4#CAP that saw_7. saw_2#CAP come_h#3SG#IMPF__ — __CONJ saw_6. saw_3#CAP! he#CAP foresee.__</span>  
 > "You saw what he did. He saw it coming — and he saved her life. He saw it! He can foresee."
 
 > **PAUL**  
-> __then_3#CAP then_5 die. 2SG_Q#CAP having_to_do_with_pain, also. DEM_DIST#ABL#CAP then_4 then_6 attack. CONJ#CAP NEG stop#3PL_IMPF until then_2#CAP free.__  
-> <span class="dinlih" lang="x-chakobsa">__then_3#CAP then_5 die. 2SG_Q#CAP having_to_do_with_pain, also. DEM_DIST#ABL#CAP then_4 then_6 attack. CONJ#CAP NEG stop#3PL_IMPF until then_2#CAP free.__</span>  
+> __then_3#CAP then_5 die. 2SG_Q#CAP having_to_do_with_pain, also. DEM_DIST#ABL#CAP then_4 then_6 attack. CONJ#CAP NEG stop#3PL#IMPF until then_2#CAP free.__  
+> <span class="dinlih" lang="x-chakobsa">__then_3#CAP then_5 die. 2SG_Q#CAP having_to_do_with_pain, also. DEM_DIST#ABL#CAP then_4 then_6 attack. CONJ#CAP NEG stop#3PL#IMPF until then_2#CAP free.__</span>  
 > "Then I’ll die. Maybe you will, too. But the others will keep going. And they won’t stop until the Fremen are free."
 
 > **SHISHAKLI**  
@@ -393,8 +393,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Muad’Dib show us the way!"
 
 > **STILGAR**  
-> __write#PASS_3SG_IMPF#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__write#PASS_3SG_IMPF#CAP.__</span>  
+> __write#PASS#3SG#IMPF#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__write#PASS#3SG#IMPF#CAP.__</span>  
 > "As written."
 
 > **STILGAR**  
@@ -428,13 +428,13 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "He called a grandfather worm. The biggest anyone’s ever seen."
 
 > **DEVOTEES**  
-> __write#PASS_3SG_IMPF#CAP!__  
-> <span class="dinlih" lang="x-chakobsa">__write#PASS_3SG_IMPF#CAP!__</span>  
+> __write#PASS#3SG#IMPF#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__write#PASS#3SG#IMPF#CAP!__</span>  
 > "As written!"
 
 > **JESSICA**  
-> __know_l#3SG_IMPF#CAP shai_3#CAP muad_4#CAP come shai.__  
-> <span class="dinlih" lang="x-chakobsa">__know_l#3SG_IMPF#CAP shai_3#CAP muad_4#CAP come shai.__</span>  
+> __know_l#3SG#IMPF#CAP shai_3#CAP muad_4#CAP come shai.__  
+> <span class="dinlih" lang="x-chakobsa">__know_l#3SG#IMPF#CAP shai_3#CAP muad_4#CAP come shai.__</span>  
 > "Shai-Hulud knows the coming of the storm."
 
 > **DEVOTEES**  
@@ -443,8 +443,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Bless the Maker and his works."
 
 > **JESSICA**  
-> __NEG#CAP is PROX shai_2#CAP muad_4#CAP know_2 mahdi#CAP COND come_h#3SG_IMPF?__  
-> <span class="dinlih" lang="x-chakobsa">__NEG#CAP is PROX shai_2#CAP muad_4#CAP know_2 mahdi#CAP COND come_h#3SG_IMPF?__</span>  
+> __NEG#CAP is PROX shai_2#CAP muad_4#CAP know_2 mahdi#CAP COND come_h#3SG#IMPF?__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP is PROX shai_2#CAP muad_4#CAP know_2 mahdi#CAP COND come_h#3SG#IMPF?__</span>  
 > "Will not Shai-Hulud know the Mahdi when he comes?"
 
 > **JESSICA**  
@@ -488,8 +488,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "What do you think of him?"
 
 > **SHISHAKLI**  
-> __believe#1SG_IMPF#CAP INTERR trouble.__  
-> <span class="dinlih" lang="x-chakobsa">__believe#1SG_IMPF#CAP INTERR trouble.__</span>  
+> __believe#1SG#IMPF#CAP INTERR trouble.__  
+> <span class="dinlih" lang="x-chakobsa">__believe#1SG#IMPF#CAP INTERR trouble.__</span>  
 > "I think he’s trouble."
 
 > **CHANI**  
@@ -503,8 +503,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Will He come?"
 
 > **JESSICA**  
-> __COND#CAP come_h#3SG_IMPF, comes comes_2.__  
-> <span class="dinlih" lang="x-chakobsa">__COND#CAP come_h#3SG_IMPF, comes comes_2.__</span>  
+> __COND#CAP come_h#3SG#IMPF, comes comes_2.__  
+> <span class="dinlih" lang="x-chakobsa">__COND#CAP come_h#3SG#IMPF, comes comes_2.__</span>  
 > "If He comes, you must welcome Him."
 
 > **MAKER KEEPER**  
@@ -528,8 +528,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Baby worm!"
 
 > **JESSICA**  
-> __one_k#ABL#CAP one_3 accomplish#PASS_3SG_IMPF?__  
-> <span class="dinlih" lang="x-chakobsa">__one_k#ABL#CAP one_3 accomplish#PASS_3SG_IMPF?__</span>  
+> __one_k#ABL#CAP one_3 accomplish#PASS#3SG#IMPF?__  
+> <span class="dinlih" lang="x-chakobsa">__one_k#ABL#CAP one_3 accomplish#PASS#3SG#IMPF?__</span>  
 > "How is it done?"
 
 > **ALIA**  
@@ -553,8 +553,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Listen carefully. A man is going to arrive — "
 
 > **JESSICA (OPTION 2)**  
-> __listen_2#CAP good_2. moment#LOC_PLAIN#CAP come_h#3SG_IMPF live_5, 2SG_Q__ —   
-> <span class="dinlih" lang="x-chakobsa">__listen_2#CAP good_2. moment#LOC_PLAIN#CAP come_h#3SG_IMPF live_5, 2SG_Q__ — </span>  
+> __listen_2#CAP good_2. moment#LOC_PLAIN#CAP come_h#3SG#IMPF live_5, 2SG_Q__ —   
+> <span class="dinlih" lang="x-chakobsa">__listen_2#CAP good_2. moment#LOC_PLAIN#CAP come_h#3SG#IMPF live_5, 2SG_Q__ — </span>  
 > "Listen carefully. When he arrives, he may — "
 
 > **MAKER KEEPER**  
@@ -588,8 +588,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "I lost them all in the fire."
 
 > **SHISHAKLI**  
-> __northern_5#CAP northern_3 3PL_GEN outsider_y#LOC. exist#3SG_IMPF#CAP call about northern_2 northern northern_6. VOC#CAP arrakis_desert_mouse#CAP. northern_4#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__northern_5#CAP northern_3 3PL_GEN outsider_y#LOC. exist#3SG_IMPF#CAP call about northern_2 northern northern_6. VOC#CAP arrakis_desert_mouse#CAP. northern_4#CAP.__</span>  
+> __northern_5#CAP northern_3 3PL_GEN outsider_y#LOC. exist#3SG#IMPF#CAP call about northern_2 northern northern_6. VOC#CAP arrakis_desert_mouse#CAP. northern_4#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__northern_5#CAP northern_3 3PL_GEN outsider_y#LOC. exist#3SG#IMPF#CAP call about northern_2 northern northern_6. VOC#CAP arrakis_desert_mouse#CAP. northern_4#CAP.__</span>  
 > "All Northern Sietches have been hit. There is a call for a war council in the south. Muad’Dib. They’re waiting for you."
 
 > **SHISHAKLI**  
@@ -623,13 +623,13 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "God is waiting for you."
 
 > **MAKER KEEPER**  
-> __COND#CAP drink_z#2SG_IMPF, hair die. COND#CAP drink_z#2SG_IMPF, 2SG_Q drink.__  
-> <span class="dinlih" lang="x-chakobsa">__COND#CAP drink_z#2SG_IMPF, hair die. COND#CAP drink_z#2SG_IMPF, 2SG_Q drink.__</span>  
+> __COND#CAP drink_z#2SG#IMPF, hair die. COND#CAP drink_z#2SG#IMPF, 2SG_Q drink.__  
+> <span class="dinlih" lang="x-chakobsa">__COND#CAP drink_z#2SG#IMPF, hair die. COND#CAP drink_z#2SG#IMPF, 2SG_Q drink.__</span>  
 > "If you drink, you shall die. If you drink, you may see."
 
 > **JESSICA**  
-> __know_l#3SG_IMPF#CAP that about done_6?__  
-> <span class="dinlih" lang="x-chakobsa">__know_l#3SG_IMPF#CAP that about done_6?__</span>  
+> __know_l#3SG#IMPF#CAP that about done_6?__  
+> <span class="dinlih" lang="x-chakobsa">__know_l#3SG#IMPF#CAP that about done_6?__</span>  
 > "Who knows about this?"
 
 > **MAKER KEEPER**  
@@ -658,8 +658,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Because he’s the One. The Lisan al-Gaib should find his way to where no man has ever been."
 
 > **CHANI**  
-> __drink_z#2SG_IMPF#CAP lisan_2.__  
-> <span class="dinlih" lang="x-chakobsa">__drink_z#2SG_IMPF#CAP lisan_2.__</span>  
+> __drink_z#2SG#IMPF#CAP lisan_2.__  
+> <span class="dinlih" lang="x-chakobsa">__drink_z#2SG#IMPF#CAP lisan_2.__</span>  
 > "You’re insane."
 
 > **STILGAR**  
@@ -673,8 +673,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Bring me a drop of Water of Life."
 
 > **STILGAR**  
-> __write#PASS_3SG_IMPF#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__write#PASS_3SG_IMPF#CAP.__</span>  
+> __write#PASS#3SG#IMPF#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__write#PASS#3SG#IMPF#CAP.__</span>  
 > "As written."
 
 > **PAUL**  
@@ -693,13 +693,13 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Your mothers warned you about my coming. Fear the moment."
 
 > **PAUL (CONT'D)**  
-> __VOC#CAP 2SG believe#2SG_IMPF safe_2 stand as_2 think_2.__  
-> <span class="dinlih" lang="x-chakobsa">__VOC#CAP 2SG believe#2SG_IMPF safe_2 stand as_2 think_2.__</span>  
+> __VOC#CAP 2SG believe#2SG#IMPF safe_2 stand as_2 think_2.__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP 2SG believe#2SG#IMPF safe_2 stand as_2 think_2.__</span>  
 > "You think you could have a chance."
 
 > **PAUL (CONT'D)**  
-> __DEM_DIST#ABL#CAP fear#2SG_IMPF: 2SG_Q#CAP INTERR the_chosen_one#CAP? 2SG_Q#CAP this moment afraid_13 and live_ed#2SG_IMPF 3PL_ACC. afraid_11#CAP now_2__ — __afraid_7__ — __afraid_15 afraid_9 nine ago. afraid_3#CAP afraid_14. afraid_6#CAP rock afraid_18 afraid_10 afraid_17 afraid_5#CAP live_5. afraid_12#CAP afraid ten CONJ two moment#LOC_PLAIN afraid_16 live_5. and#CAP live_4 afraid_2, afraid_4 world here_EMPH hello afraid_8 fremen_2#CAP__ — __INTERR dune#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__DEM_DIST#ABL#CAP fear#2SG_IMPF: 2SG_Q#CAP INTERR the_chosen_one#CAP? 2SG_Q#CAP this moment afraid_13 and live_ed#2SG_IMPF 3PL_ACC. afraid_11#CAP now_2__ — __afraid_7__ — __afraid_15 afraid_9 nine ago. afraid_3#CAP afraid_14. afraid_6#CAP rock afraid_18 afraid_10 afraid_17 afraid_5#CAP live_5. afraid_12#CAP afraid ten CONJ two moment#LOC_PLAIN afraid_16 live_5. and#CAP live_4 afraid_2, afraid_4 world here_EMPH hello afraid_8 fremen_2#CAP__ — __INTERR dune#CAP.__</span>  
+> __DEM_DIST#ABL#CAP fear#2SG#IMPF: 2SG_Q#CAP INTERR the_chosen_one#CAP? 2SG_Q#CAP this moment afraid_13 and live_ed#2SG#IMPF 3PL_ACC. afraid_11#CAP now_2__ — __afraid_7__ — __afraid_15 afraid_9 nine ago. afraid_3#CAP afraid_14. afraid_6#CAP rock afraid_18 afraid_10 afraid_17 afraid_5#CAP live_5. afraid_12#CAP afraid ten CONJ two moment#LOC_PLAIN afraid_16 live_5. and#CAP live_4 afraid_2, afraid_4 world here_EMPH hello afraid_8 fremen_2#CAP__ — __INTERR dune#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__DEM_DIST#ABL#CAP fear#2SG#IMPF: 2SG_Q#CAP INTERR the_chosen_one#CAP? 2SG_Q#CAP this moment afraid_13 and live_ed#2SG#IMPF 3PL_ACC. afraid_11#CAP now_2__ — __afraid_7__ — __afraid_15 afraid_9 nine ago. afraid_3#CAP afraid_14. afraid_6#CAP rock afraid_18 afraid_10 afraid_17 afraid_5#CAP live_5. afraid_12#CAP afraid ten CONJ two moment#LOC_PLAIN afraid_16 live_5. and#CAP live_4 afraid_2, afraid_4 world here_EMPH hello afraid_8 fremen_2#CAP__ — __INTERR dune#CAP.__</span>  
 > "But you’re afraid: What if he could be the One? This could be the moment you’ve been waiting for all your life. You’re praying now — to your grandmother — who passed away nine moons ago. She lost an eye. A rock had smashed her face as she was crossing the Belt. She was twelve when it happened. At that time, this world had a Fremen name — Dune."
 
 > **HUGE FIGHTER**  
@@ -708,8 +708,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Lisan al-Gaib!"
 
 > **PAUL**  
-> __nightmares_f#LOC#CAP nightmares_r#ABL, give_dh#2SG_IMPF we nightmares_z#ALL. CONJ#CAP nightmares nightmares_2 nightmares_3.__  
-> <span class="dinlih" lang="x-chakobsa">__nightmares_f#LOC#CAP nightmares_r#ABL, give_dh#2SG_IMPF we nightmares_z#ALL. CONJ#CAP nightmares nightmares_2 nightmares_3.__</span>  
+> __nightmares_f#LOC#CAP nightmares_r#ABL, give_dh#2SG#IMPF we nightmares_z#ALL. CONJ#CAP nightmares nightmares_2 nightmares_3.__  
+> <span class="dinlih" lang="x-chakobsa">__nightmares_f#LOC#CAP nightmares_r#ABL, give_dh#2SG#IMPF we nightmares_z#ALL. CONJ#CAP nightmares nightmares_2 nightmares_3.__</span>  
 > "In your nightmares, you give water to the dead. And it brings joy to your heart."
 
 > **PAUL**  
@@ -733,8 +733,8 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "A mighty one, Muad’Dib! A great grandmother of a storm."
 
 > **CHANI**  
-> __to#1PL_OBJ#CAP loose#CAUS_INF let#CAP.__  
-> <span class="dinlih" lang="x-chakobsa">__to#1PL_OBJ#CAP loose#CAUS_INF let#CAP.__</span>  
+> __to#1PL#OBJ#CAP loose#CAUS#INF let#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__to#1PL#OBJ#CAP loose#CAUS#INF let#CAP.__</span>  
 > "Let’s free Dune."
 
 > **PAUL/WHOLE FREMEN ARMY**  
@@ -763,16 +763,16 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "He see_h#3SG_NEG’t know how to cross! Stilgar is going to get him killed. What is he trying to prove?"
 
 > **SHISHAKLI**  
-> __believe#2SG_IMPF#CAP that?__  
-> <span class="dinlih" lang="x-chakobsa">__believe#2SG_IMPF#CAP that?__</span>  
+> __believe#2SG#IMPF#CAP that?__  
+> <span class="dinlih" lang="x-chakobsa">__believe#2SG#IMPF#CAP that?__</span>  
 > "What do you think?"
 
 > **SHISHAKLI**  
-> __FUT#CAP know_3 way_g#ACC desert. believe#1SG_IMPF#CAP INTERR know_a#ALL. (know_5 Chani#POSS#CAP know_4) INTERR_what#CAP? know#CAP now_2?__  
-> <span class="dinlih" lang="x-chakobsa">__FUT#CAP know_3 way_g#ACC desert. believe#1SG_IMPF#CAP INTERR know_a#ALL. (know_5 Chani#POSS#CAP know_4) INTERR_what#CAP? know#CAP now_2?__</span>  
+> __FUT#CAP know_3 way_g#ACC desert. believe#1SG#IMPF#CAP INTERR know_a#ALL. (know_5 Chani#POSS#CAP know_4) INTERR_what#CAP? know#CAP now_2?__  
+> <span class="dinlih" lang="x-chakobsa">__FUT#CAP know_3 way_g#ACC desert. believe#1SG#IMPF#CAP INTERR know_a#ALL. (know_5 Chani#POSS#CAP know_4) INTERR_what#CAP? know#CAP now_2?__</span>  
 > "He shall know the ways of the desert. I think it’s all for the best. (off Chani’s look) What? You care for him now?"
 
 > **CHANI**  
-> __INTERR#CAP NEG as_2 stranger#GEN_PL like_2. believe#1SG_IMPF#CAP INTERR true.__  
-> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP NEG as_2 stranger#GEN_PL like_2. believe#1SG_IMPF#CAP INTERR true.__</span>  
+> __INTERR#CAP NEG as_2 stranger#GEN#PL like_2. believe#1SG#IMPF#CAP INTERR true.__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP NEG as_2 stranger#GEN#PL like_2. believe#1SG#IMPF#CAP INTERR true.__</span>  
 > "He’s not like the other strangers. I feel he’s sincere."

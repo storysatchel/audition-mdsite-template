@@ -296,3 +296,66 @@ inflections:
     - ["$", "sat"]
   REL_SG:
     - ["^(.*)$", "$1bit"]
+  1SG:
+    - ["^heshiig$", "heshiigii"]
+    - ["^marri$", "marrii"]
+    - ["^azaagaha$", "azaagahayi"]
+    - ["^leda$", "ledii"]
+    - ["^eddem$", "eddemii"]
+    - ["^minaaz$", "minaazii"]
+    - ["$", "ii"]
+  2SG:
+    - ["^heshiigii$", "heshiigiish"]
+    - ["^dhika$", "dhikaash"]
+    - ["^eddem$", "eddemash"]
+    - ["^jaha$", "jahaash"]
+    - ["^minaaz$", "minaazash"]
+    - ["^zaiha$", "zaihaash"]
+    - ["^ru$", "rush"]
+    - ["a$", "aash"]
+    - ["$", "ish"]
+  3SG:
+    - ["^(.*)as$", "$1as’ha"]
+    - ["^zeyasha$", "zeyaashaha"]
+    - ["^hura$", "huraaha"]
+    - ["^una$", "unaaha"]
+    - ["^unaar$", "unaaraha"]
+    - ["^leda$", "ledaaha"]
+    - ["^qula$", "qullaha"]
+    - ["^marrii$", "marrii"]
+    - ["^azaagaha$", "azaagaha"]
+    - ["^yazaalaha$", "yazaalaha"]
+    - ["^hesshyu$", "hesshyu"]
+    - ["^tasa$", "tasa"]
+    - ["^uzzullu$", "uzzullu"]
+    - ["a$", "aaha"]
+    - ["$", "aha"]
+  3PL:
+    - ["^hadha$", "hadhaak"]
+    - ["^jara$", "jara"]
+    - ["^ru$", "ruk"]
+  IMPF:
+    - ["^(.*)$", "$1"]
+  PERF:
+    - ["^(.*)$", "$1"]
+  PASS:
+    - ["a$", "aas"]
+    - ["$", "as"]
+  CAUS:
+    - ["^gasa$", "gassu"]
+    - ["^(.*)$", "$1"]
+  OBJ:
+    - ["^heshiigiish$", "heshiigiishii"]
+    - ["^marrii$", "marriiho"]
+    - ["^azaagahayi$", "azaagahayi"]
+    - ["^yazaalaha$", "yazaalahao"]
+    - ["^jara$", "jarakaa"]
+    - ["^tasa$", "tasaho"]
+    - ["^hesshyu$", "hesshyuho"]
+    - ["^uzzullu$", "uzzulluho"]
+    - ["^ru$", "ruk"]
+
+  SG:
+    - ["^(.*)$", "$1"]
+  REL:
+    - ["^(.*)$", "$1bit"]
