@@ -1,0 +1,778 @@
+# Dune: Part Two dialogue
+
+All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compiled via Audition (`au -s`) and rendered in both Latin transliteration and *Dinlih* script.
+
+> **GROUP**  
+> __DEM_HERE#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__DEM_HERE#CAP.__</span>  
+> "Here. (When handing something to someone.)"
+
+> **GROUP**  
+> __necessary#CAP. DEM_DIST#CAP. DEM_FAR#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__necessary#CAP. DEM_DIST#CAP. DEM_FAR#CAP.__</span>  
+> "Here. There. Over there. (When pointing to a location.)"
+
+> **GROUP**  
+> __stay_3#CAP necessary.__  
+> <span class="dinlih" lang="x-chakobsa">__stay_3#CAP necessary.__</span>  
+> "Stay here."
+
+> **GROUP**  
+> __observe#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__observe#CAP.__</span>  
+> "Keep an eye out."
+
+> **GROUP**  
+> __quick#CAP! quick_quick#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__quick#CAP! quick_quick#CAP!__</span>  
+> "Quickly! Quick-quick!"
+
+> **GROUP**  
+> __fall#IMP#CAP position#PL_2PL_POSS.__  
+> <span class="dinlih" lang="x-chakobsa">__fall#IMP#CAP position#PL_2PL_POSS.__</span>  
+> "Take your positions."
+
+> **STILGAR**  
+> __MOD_must#CAP leave_2.__  
+> <span class="dinlih" lang="x-chakobsa">__MOD_must#CAP leave_2.__</span>  
+> "We must leave."
+
+> **STILGAR**  
+> __bulk#CAP water_2: lose#PASS_3SG_IMPF#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__bulk#CAP water_2: lose#PASS_3SG_IMPF#CAP!__</span>  
+> "All that water: Lost!"
+
+> **STILGAR**  
+> __NEG#CAP he be_suited_for desert_i#LOC!__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP he be_suited_for desert_i#LOC!__</span>  
+> "She is not fit for the desert!"
+
+> **SENTINELS LEADER**  
+> __NEG#CAP welcome endow necessary.__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP welcome endow necessary.__</span>  
+> "You’re not welcome here."
+
+> **STILGAR**  
+> __sietch#CAP sietch_2#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__sietch#CAP sietch_2#CAP.__</span>  
+> "Sietch Tabr."
+
+> **GROUP**  
+> __INTERR_what#CAP 3PL necessary? doing_3! doing_6! doing_8#CAP doing_7 doing_4! doing_9! VOC#CAP the_savior_from_across_the_stars#CAP! is#CAP 2SG declare#CAP doing?__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR_what#CAP 3PL necessary? doing_3! doing_6! doing_8#CAP doing_7 doing_4! doing_9! VOC#CAP the_savior_from_across_the_stars#CAP! is#CAP 2SG declare#CAP doing?__</span>  
+> "What are they doing here? WITCH! SPIES! Leave them to the desert! IMPOSTOR! Mahdi! Are you the Lisan al-Gaib?"
+
+> **CHANI**  
+> __heard_5#CAP stilgar_5#CAP. go#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__heard_5#CAP stilgar_5#CAP. go#CAP.__</span>  
+> "You heard Stilgar. Move."
+
+> **ALPHA CHILD**  
+> __INTERR#CAP NEG the_savior_from_across_the_stars#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP NEG the_savior_from_across_the_stars#CAP!__</span>  
+> "He’s no Mahdi!"
+
+> **PAUL**  
+> __INTERR_what#CAP 1SG the_savior_from_across_the_stars#CAP?__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR_what#CAP 1SG the_savior_from_across_the_stars#CAP?__</span>  
+> "Why should I be?"
+
+> **WATERMASTER**  
+> __killed_8#CAP that killed_4#CAP?__  
+> <span class="dinlih" lang="x-chakobsa">__killed_8#CAP that killed_4#CAP?__</span>  
+> "Who killed Jamis?"
+
+> **STILGAR**  
+> __INTERR#CAP DEM_DIST.__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP DEM_DIST.__</span>  
+> "He did."
+
+> **CHANI**  
+> __and#CAP done_6 done_3 done_4 COND done done_2 water_2.__  
+> <span class="dinlih" lang="x-chakobsa">__and#CAP done_6 done_3 done_4 COND done done_2 water_2.__</span>  
+> "This has to be done as soon as possible otherwise we lose much of the water."
+
+> **WATERMASTER**  
+> __jamis_3#CAP body jamis_4#CAP jamis_6 jamis_8, forty jamis_2, CONJ eighty and five_hundred jamis water_2. hair#CAP in_front_of jamis_7.__  
+> <span class="dinlih" lang="x-chakobsa">__jamis_3#CAP body jamis_4#CAP jamis_6 jamis_8, forty jamis_2, CONJ eighty and five_hundred jamis water_2. hair#CAP in_front_of jamis_7.__</span>  
+> "Jamis’s body yields thirty-three liters and seven drachms of water. Yours by right."
+
+> **CHANI**  
+> __water_3#CAP Jamis_c#ABL hair. DEM_DIST#ABL#CAP fetus to#1PL_OBJ.__  
+> <span class="dinlih" lang="x-chakobsa">__water_3#CAP Jamis_c#ABL hair. DEM_DIST#ABL#CAP fetus to#1PL_OBJ.__</span>  
+> "Jamis’ water is yours. But your water is ours."
+
+> **STILGAR**  
+> __stay_3#CAP 3PL_OBJ.__  
+> <span class="dinlih" lang="x-chakobsa">__stay_3#CAP 3PL_OBJ.__</span>  
+> "Stay with them."
+
+> **STILGAR**  
+> __be#3SG_IMPF#CAP outsider patrol outsider_2. MOD_must#CAP outsider_4 outsider_y#LOC further. outsider_3#CAP from_here.__  
+> <span class="dinlih" lang="x-chakobsa">__be#3SG_IMPF#CAP outsider patrol outsider_2. MOD_must#CAP outsider_4 outsider_y#LOC further. outsider_3#CAP from_here.__</span>  
+> "That outsider patrol was too close. We need to engage them further north. Lure them away."
+
+> **FEMALE ELDER**  
+> __blessing#CAP, VOC stilgar_5#CAP. blessing_3#CAP blessing_2 outsider_y#LOC further.__  
+> <span class="dinlih" lang="x-chakobsa">__blessing#CAP, VOC stilgar_5#CAP. blessing_3#CAP blessing_2 outsider_y#LOC further.__</span>  
+> "You have our blessing, Stilgar. Attack the enemy further north."
+
+> **STILGAR**  
+> __need_3#CAP need about need_2 two.__  
+> <span class="dinlih" lang="x-chakobsa">__need_3#CAP need about need_2 two.__</span>  
+> "I need your guidance with the two foreigners."
+
+> **FEMALE ELDER**  
+> __give_2#CAP give_a#ALL.__  
+> <span class="dinlih" lang="x-chakobsa">__give_2#CAP give_a#ALL.__</span>  
+> "Give them back to the desert."
+
+> **STILGAR**  
+> __saw#CAP saw_8.__  
+> <span class="dinlih" lang="x-chakobsa">__saw#CAP saw_8.__</span>  
+> "I saw the signs."
+
+> **FEMALE ELDER**  
+> __again#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__again#CAP.__</span>  
+> "Again."
+
+> **OLDEST ELDER**  
+> __VOC#CAP stilgar_5#CAP, stilgar one_3 stilgar_2 saw_8? stilgar_3#CAP stilgar_4 stilgar_a#ALL.__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP stilgar_5#CAP, stilgar one_3 stilgar_2 saw_8? stilgar_3#CAP stilgar_4 stilgar_a#ALL.__</span>  
+> "Stilgar, how many times have you seen the signs? Your faith is playing tricks on you."
+
+> **FEMALE ELDER**  
+> __NEG#CAP lisan declare#CAP doing lisan_2! as#CAP, as, as! NEG#CAP yet!__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP lisan declare#CAP doing lisan_2! as#CAP, as, as! NEG#CAP yet!__</span>  
+> "The Lisan al-Gaib has not shown his face yet! Ha, ha, ha! Not yet!"
+
+> **STILGAR**  
+> __killed_8#CAP killed_4#CAP and killed_9 true. killed_5#CAP hello killed_6. killed_3#CAP quick killed_2. killed_7#CAP killed live_ed#1SG_IMPF.__  
+> <span class="dinlih" lang="x-chakobsa">__killed_8#CAP killed_4#CAP and killed_9 true. killed_5#CAP hello killed_6. killed_3#CAP quick killed_2. killed_7#CAP killed live_ed#1SG_IMPF.__</span>  
+> "He killed Jamis in a fair fight. He speaks our language. He will quickly learn our ways. I’m ready to pledge my life for him."
+
+> **OLDEST ELDER**  
+> __INTERR#CAP NEG fremen#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP NEG fremen#CAP.__</span>  
+> "He’s no Fremen."
+
+> **OLDEST ELDER**  
+> __DEM_DIST#ABL#CAP COND 2SG blind_2 believe blind...__  
+> <span class="dinlih" lang="x-chakobsa">__DEM_DIST#ABL#CAP COND 2SG blind_2 believe blind...__</span>  
+> "But if you are so blind as to think otherwise..."
+
+> **OLDEST ELDER**  
+> __2SG_Q#CAP live_2... and#CAP live_4 live_6 desert_2 live_5.__  
+> <span class="dinlih" lang="x-chakobsa">__2SG_Q#CAP live_2... and#CAP live_4 live_6 desert_2 live_5.__</span>  
+> "He may live... For as long as the desert allows."
+
+> **FEMALE ELDER**  
+> __PROX#CAP desert decide desert_3. INTERR#CAP good_2.__  
+> <span class="dinlih" lang="x-chakobsa">__PROX#CAP desert decide desert_3. INTERR#CAP good_2.__</span>  
+> "The desert will handle his fate. That’s good."
+
+> **OLDEST ELDER**  
+> __CONJ#CAP about now?__  
+> <span class="dinlih" lang="x-chakobsa">__CONJ#CAP about now?__</span>  
+> "What about the woman?"
+
+> **SHISHAKLI**  
+> __melange#CAP too_2 and too?__  
+> <span class="dinlih" lang="x-chakobsa">__melange#CAP too_2 and too?__</span>  
+> "Too spicy for the foreigner?"
+
+> **CHANI**  
+> __NEG#CAP don_3. MOD_must#CAP see_c#3SG_OBJ don_4. INTERR#CAP fighter good_2.__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP don_3. MOD_must#CAP see_c#3SG_OBJ don_4. INTERR#CAP fighter good_2.__</span>  
+> "Don’t mock him. He deserves our respect. He’s a good fighter."
+
+> **NUN**  
+> __VOC#CAP sayyadina_3#CAP, is sayyadina_2 sayyadina?__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP sayyadina_3#CAP, is sayyadina_2 sayyadina?__</span>  
+> "Sayyadina, do you accept her heritage?"
+
+> **SHISHAKLI**  
+> __without#CAP amen!__  
+> <span class="dinlih" lang="x-chakobsa">__without#CAP amen!__</span>  
+> "Amen!"
+
+> **SHISHAKLI**  
+> __drink_5#CAP drink_3 drink_2!__  
+> <span class="dinlih" lang="x-chakobsa">__drink_5#CAP drink_3 drink_2!__</span>  
+> "She’ll drink worm piss!"
+
+> **CHANI**  
+> __NEG#CAP funny_2. funny#CAP walk without#3SG_IMPF.__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP funny_2. funny#CAP walk without#3SG_IMPF.__</span>  
+> "Not funny. He’s about to lose her."
+
+> **SHISHAKLI**  
+> __COND#CAP INTERR stupid drink_4 path that_3 stupid_3 NEG stupid_2.__  
+> <span class="dinlih" lang="x-chakobsa">__COND#CAP INTERR stupid drink_4 path that_3 stupid_3 NEG stupid_2.__</span>  
+> "If she’s stupid enough to drink that poison that’s not our problem."
+
+> **STILGAR**  
+> __shut#CAP! shut_2#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__shut#CAP! shut_2#CAP.__</span>  
+> "Shut up! We’re praying."
+
+> **STILGAR**  
+> __to#1PL_OBJ#CAP pray 3PL_ACC.__  
+> <span class="dinlih" lang="x-chakobsa">__to#1PL_OBJ#CAP pray 3PL_ACC.__</span>  
+> "Let’s pray together."
+
+> **OLD WATERMASTER**  
+> __this#CAP water_3#CAP live#CAP, here_2 here.__  
+> <span class="dinlih" lang="x-chakobsa">__this#CAP water_3#CAP live#CAP, here_2 here.__</span>  
+> "Here is the Water of Life, which frees the soul."
+
+> **OLD WATERMASTER**  
+> __COND#CAP drink_z#2SG_IMPF, hair die. COND#CAP drink_z#2SG_IMPF, 2SG_Q drink.__  
+> <span class="dinlih" lang="x-chakobsa">__COND#CAP drink_z#2SG_IMPF, hair die. COND#CAP drink_z#2SG_IMPF, 2SG_Q drink.__</span>  
+> "If you drink, you shall die. If you drink, you may see."
+
+> **NUN**  
+> __drink_6#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__drink_6#CAP!__</span>  
+> "Drink!"
+
+> **OLD WATERMASTER**  
+> __this#CAP earth#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__this#CAP earth#CAP.__</span>  
+> "This is the Agony."
+
+> **REVEREND MOTHER RAMALLO**  
+> __done_5#CAP that?__  
+> <span class="dinlih" lang="x-chakobsa">__done_5#CAP that?__</span>  
+> "What have we done?"
+
+> **REVEREND MOTHER RAMALLO**  
+> __fetus#CAP pregnant!__  
+> <span class="dinlih" lang="x-chakobsa">__fetus#CAP pregnant!__</span>  
+> "She is pregnant!"
+
+> **OLD WATERMASTER**  
+> __changed_2#CAP. changed#CAP killer#CAP holy#CAP water_ek#ALL!__  
+> <span class="dinlih" lang="x-chakobsa">__changed_2#CAP. changed#CAP killer#CAP holy#CAP water_ek#ALL!__</span>  
+> "She did it. She changed the Holy Poison into water!"
+
+> **STILGAR**  
+> __write#PASS_3SG_IMPF#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__write#PASS_3SG_IMPF#CAP!__</span>  
+> "As written!"
+
+> **OLD WATERMASTER (CONT'D)**  
+> __INTERR#CAP safe now_2. safe_2#CAP safe_3.__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP safe now_2. safe_2#CAP safe_3.__</span>  
+> "It is safe now. You can drink it."
+
+> **STILGAR**  
+> __the_savior_from_across_the_stars#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__the_savior_from_across_the_stars#CAP.__</span>  
+> "Mahdi."
+
+> **CHANI**  
+> __that_2#CAP NEG miracle!__  
+> <span class="dinlih" lang="x-chakobsa">__that_2#CAP NEG miracle!__</span>  
+> "That was no miracle!"
+
+> **STILGAR**  
+> __saw_5#CAP hello saw_9 own! "PROX#CAP talk#CAP give we saw_a#ALL"! CONJ#CAP INTERR true! write#PASS_3SG_IMPF#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__saw_5#CAP hello saw_9 own! "PROX#CAP talk#CAP give we saw_a#ALL"! CONJ#CAP INTERR true! write#PASS_3SG_IMPF#CAP!__</span>  
+> "You saw it with your OWN EYES! “The Mother shall give the water to the Son”! And she did it! As written!"
+
+> **CHANI**  
+> __people_3#CAP people_2 people!__  
+> <span class="dinlih" lang="x-chakobsa">__people_3#CAP people_2 people!__</span>  
+> "Her people wrote that!"
+
+> **STILGAR**  
+> __blasphemy#CAP! fulfill#PASS_3SG_IMPF#CAP prophecy! INTERR#CAP the_chosen_one#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__blasphemy#CAP! fulfill#PASS_3SG_IMPF#CAP prophecy! INTERR#CAP the_chosen_one#CAP.__</span>  
+> "Blasphemy! The prophecy has been accomplished! He is the One."
+
+> **SHISHAKLI**  
+> __and#CAP mahdi#CAP INTERR fremen#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__and#CAP mahdi#CAP INTERR fremen#CAP!__</span>  
+> "The Mahdi must be Fremen!"
+
+> **CHANI**  
+> __and#CAP arrakis#CAP arrakis_3 by arrakis_4 arrakis_2!__  
+> <span class="dinlih" lang="x-chakobsa">__and#CAP arrakis#CAP arrakis_3 by arrakis_4 arrakis_2!__</span>  
+> "Arrakis must be freed by its own people!"
+
+> **PAUL**  
+> __1SG#CAP necessary learn way_g#PL_2PL_POSS.__  
+> <span class="dinlih" lang="x-chakobsa">__1SG#CAP necessary learn way_g#PL_2PL_POSS.__</span>  
+> "I’m here to learn your ways."
+
+> **JESSICA**  
+> __VOC#CAP kwisatz_4#CAP kwisatz#CAP, kwisatz_3 path#ACC!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP kwisatz_4#CAP kwisatz#CAP, kwisatz_3 path#ACC!__</span>  
+> "Kwisatz Haderach, show us the way!"
+
+> **ALTERNATE PRONUNCIATION JESSICA**  
+> __VOC#CAP kwisatz_4#CAP kwisatz_2#CAP, kwisatz_3 path#ACC!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP kwisatz_4#CAP kwisatz_2#CAP, kwisatz_3 path#ACC!__</span>  
+> "Kwisatz Haderach, show us the way!"
+
+> **JESSICA**  
+> __hair_2 see! see_3 CONJ_EMPH see_2!__  
+> <span class="dinlih" lang="x-chakobsa">__hair_2 see! see_3 CONJ_EMPH see_2!__</span>  
+> "YOU WILL SEE! THE BEAUTY AND THE HORROR!"
+
+> **SHISHAKLI**  
+> __muad#CAP arrakis_desert_mouse muad_2! as#CAP, as, as!__  
+> <span class="dinlih" lang="x-chakobsa">__muad#CAP arrakis_desert_mouse muad_2! as#CAP, as, as!__</span>  
+> "Muad’Dib likes his smell! Ha, ha, ha!"
+
+> **STILGAR**  
+> __saw_4#CAP that saw_7. saw_2#CAP come_h#3SG_IMPF__ — __CONJ saw_6. saw_3#CAP! he#CAP foresee.__  
+> <span class="dinlih" lang="x-chakobsa">__saw_4#CAP that saw_7. saw_2#CAP come_h#3SG_IMPF__ — __CONJ saw_6. saw_3#CAP! he#CAP foresee.__</span>  
+> "You saw what he did. He saw it coming — and he saved her life. He saw it! He can foresee."
+
+> **PAUL**  
+> __then_3#CAP then_5 die. 2SG_Q#CAP having_to_do_with_pain, also. DEM_DIST#ABL#CAP then_4 then_6 attack. CONJ#CAP NEG stop#3PL_IMPF until then_2#CAP free.__  
+> <span class="dinlih" lang="x-chakobsa">__then_3#CAP then_5 die. 2SG_Q#CAP having_to_do_with_pain, also. DEM_DIST#ABL#CAP then_4 then_6 attack. CONJ#CAP NEG stop#3PL_IMPF until then_2#CAP free.__</span>  
+> "Then I’ll die. Maybe you will, too. But the others will keep going. And they won’t stop until the Fremen are free."
+
+> **SHISHAKLI**  
+> __deserves#CAP INTERR fedaykin#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__deserves#CAP INTERR fedaykin#CAP!__</span>  
+> "He deserves to be Fedaykin!"
+
+> **A FEDAYKIN**  
+> __INTERR#CAP without needs, VOC stilgar_5#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP without needs, VOC stilgar_5#CAP!__</span>  
+> "He needs names, Stilgar!"
+
+> **STILGAR**  
+> __INTERR#CAP true.__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP true.__</span>  
+> "He does."
+
+> **STILGAR**  
+> __as_2#CAP like_3#CAP, strength beneath like.__  
+> <span class="dinlih" lang="x-chakobsa">__as_2#CAP like_3#CAP, strength beneath like.__</span>  
+> "Like Usul, the strength beneath the base of a pillar."
+
+> **CHANI**  
+> __spring#GEN#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__spring#GEN#CAP.__</span>  
+> "Sihaya."
+
+> **SHISHAKLI**  
+> __VOC#CAP sun be_kind PROX arrakis_desert_mouse#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP sun be_kind PROX arrakis_desert_mouse#CAP!__</span>  
+> "Sun be kind to Muad’Dib!"
+
+> **FEDAYKIN**  
+> __today#CAP day! VOC#CAP arrakis_desert_mouse#CAP! be_strong#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__today#CAP day! VOC#CAP arrakis_desert_mouse#CAP! be_strong#CAP!__</span>  
+> "Today is the day! Muad’Dib! Be strong!"
+
+> **STILGAR**  
+> __VOC#CAP arrakis_desert_mouse#CAP! NEG#CAP muad_3! muad_5#CAP muad_9!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP arrakis_desert_mouse#CAP! NEG#CAP muad_3! muad_5#CAP muad_9!__</span>  
+> "Muad’Dib! Don’t embarrass us! Call a big one!"
+
+> **SHISHAKLI**  
+> __NEG#CAP don. don_2#CAP good_2 stilgar_5#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP don. don_2#CAP good_2 stilgar_5#CAP.__</span>  
+> "Don’t worry. Stilgar taught him well."
+
+> **FREMEN**  
+> __VOC#CAP arrakis_desert_mouse_2! muad_10!!!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP arrakis_desert_mouse_2! muad_10!!!__</span>  
+> "MUAD’DIB! YEAAAAAH!!!"
+
+> **A FEDAYKIN**  
+> __VOC#CAP arrakis_desert_mouse#CAP, kwisatz_3 path#ACC!__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP arrakis_desert_mouse#CAP, kwisatz_3 path#ACC!__</span>  
+> "Muad’Dib show us the way!"
+
+> **STILGAR**  
+> __write#PASS_3SG_IMPF#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__write#PASS_3SG_IMPF#CAP.__</span>  
+> "As written."
+
+> **STILGAR**  
+> __whoa#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__whoa#CAP!__</span>  
+> "Whoa!"
+
+> **STILGAR**  
+> __NEG#CAP big so!__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP big so!__</span>  
+> "Not that big!"
+
+> **YOUNG NUN**  
+> __VOC#CAP reverend_mother#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP reverend_mother#CAP.__</span>  
+> "Reverend Mother."
+
+> **YOUNG NUN**  
+> __in_front_of#CAP muad_8 muad_6 arrakis_desert_mouse#CAP happiness CONJ muad_7#CAP muad_4#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__in_front_of#CAP muad_8 muad_6 arrakis_desert_mouse#CAP happiness CONJ muad_7#CAP muad_4#CAP!__</span>  
+> "Muad’Dib finally made peace with Shai-Hulud!"
+
+> **DEVOTEES**  
+> __without#CAP amen!!!__  
+> <span class="dinlih" lang="x-chakobsa">__without#CAP amen!!!__</span>  
+> "Bi-lal kaifa!!!"
+
+> **YOUNG NUN**  
+> __called_2#CAP called_4 called_3. called_5#CAP called anyone yet.__  
+> <span class="dinlih" lang="x-chakobsa">__called_2#CAP called_4 called_3. called_5#CAP called anyone yet.__</span>  
+> "He called a grandfather worm. The biggest anyone’s ever seen."
+
+> **DEVOTEES**  
+> __write#PASS_3SG_IMPF#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__write#PASS_3SG_IMPF#CAP!__</span>  
+> "As written!"
+
+> **JESSICA**  
+> __know_l#3SG_IMPF#CAP shai_3#CAP muad_4#CAP come shai.__  
+> <span class="dinlih" lang="x-chakobsa">__know_l#3SG_IMPF#CAP shai_3#CAP muad_4#CAP come shai.__</span>  
+> "Shai-Hulud knows the coming of the storm."
+
+> **DEVOTEES**  
+> __bless#CAP bless_3#CAP CONJ bless_2.__  
+> <span class="dinlih" lang="x-chakobsa">__bless#CAP bless_3#CAP CONJ bless_2.__</span>  
+> "Bless the Maker and his works."
+
+> **JESSICA**  
+> __NEG#CAP is PROX shai_2#CAP muad_4#CAP know_2 mahdi#CAP COND come_h#3SG_IMPF?__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP is PROX shai_2#CAP muad_4#CAP know_2 mahdi#CAP COND come_h#3SG_IMPF?__</span>  
+> "Will not Shai-Hulud know the Mahdi when he comes?"
+
+> **JESSICA**  
+> __then_3#CAP then measure!__  
+> <span class="dinlih" lang="x-chakobsa">__then_3#CAP then measure!__</span>  
+> "Then share the words!"
+
+> **NUN**  
+> __is#CAP everything good_2, VOC reverend_mother#CAP?__  
+> <span class="dinlih" lang="x-chakobsa">__is#CAP everything good_2, VOC reverend_mother#CAP?__</span>  
+> "Is everything all right, Reverend Mother?"
+
+> **JESSICA**  
+> __heard_4#CAP heard_2.__  
+> <span class="dinlih" lang="x-chakobsa">__heard_4#CAP heard_2.__</span>  
+> "She heard the news."
+
+> **JESSICA**  
+> __surplus#CAP PROX enough. go#CAP now_2.__  
+> <span class="dinlih" lang="x-chakobsa">__surplus#CAP PROX enough. go#CAP now_2.__</span>  
+> "Enough for today. Go now."
+
+> **JESSICA**  
+> __go#CAP leave_3.__  
+> <span class="dinlih" lang="x-chakobsa">__go#CAP leave_3.__</span>  
+> "Leave us."
+
+> **CHANI**  
+> __is#CAP always_3 always always_2?__  
+> <span class="dinlih" lang="x-chakobsa">__is#CAP always_3 always always_2?__</span>  
+> "Will you always be with me?"
+
+> **FREMEN FIGHTER**  
+> __stop#CAP killed_9!__  
+> <span class="dinlih" lang="x-chakobsa">__stop#CAP killed_9!__</span>  
+> "Stop the fight!"
+
+> **SHISHAKLI**  
+> __one_k#ABL#CAP one_3 think?__  
+> <span class="dinlih" lang="x-chakobsa">__one_k#ABL#CAP one_3 think?__</span>  
+> "What do you think of him?"
+
+> **SHISHAKLI**  
+> __believe#1SG_IMPF#CAP INTERR trouble.__  
+> <span class="dinlih" lang="x-chakobsa">__believe#1SG_IMPF#CAP INTERR trouble.__</span>  
+> "I think he’s trouble."
+
+> **CHANI**  
+> __INTERR#CAP fat too_2!__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP fat too_2!__</span>  
+> "He’s too fat!"
+
+> **PILGRIM**  
+> __FUT#CAP come?__  
+> <span class="dinlih" lang="x-chakobsa">__FUT#CAP come?__</span>  
+> "Will He come?"
+
+> **JESSICA**  
+> __COND#CAP come_h#3SG_IMPF, comes comes_2.__  
+> <span class="dinlih" lang="x-chakobsa">__COND#CAP come_h#3SG_IMPF, comes comes_2.__</span>  
+> "If He comes, you must welcome Him."
+
+> **MAKER KEEPER**  
+> __one_2#CAP at_a_time only. path#LOC#CAP other only_4 only_2 until only_3.__  
+> <span class="dinlih" lang="x-chakobsa">__one_2#CAP at_a_time only. path#LOC#CAP other only_4 only_2 until only_3.__</span>  
+> "Only one at a time. Otherwise they fight each other to death."
+
+> **JESSICA**  
+> __that#CAP old?__  
+> <span class="dinlih" lang="x-chakobsa">__that#CAP old?__</span>  
+> "How old?"
+
+> **MAKER KEEPER**  
+> __very#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__very#CAP.__</span>  
+> "Very young."
+
+> **ALIA**  
+> __baby_sand_worm#CAP!__  
+> <span class="dinlih" lang="x-chakobsa">__baby_sand_worm#CAP!__</span>  
+> "Baby worm!"
+
+> **JESSICA**  
+> __one_k#ABL#CAP one_3 accomplish#PASS_3SG_IMPF?__  
+> <span class="dinlih" lang="x-chakobsa">__one_k#ABL#CAP one_3 accomplish#PASS_3SG_IMPF?__</span>  
+> "How is it done?"
+
+> **ALIA**  
+> __one_k#ABL#CAP one_3 doing_5?__  
+> <span class="dinlih" lang="x-chakobsa">__one_k#ABL#CAP one_3 doing_5?__</span>  
+> "What is she doing?"
+
+> **MAKER KEEPER**  
+> __water_3#CAP live#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__water_3#CAP live#CAP.__</span>  
+> "The Water of Life."
+
+> **JESSICA**  
+> __listen_2#CAP good_2. listen_3#CAP listen, PROX listen_5 visit listen_a#ALL. moment#ACC#CAP listen_6 accomplish listen_4.__  
+> <span class="dinlih" lang="x-chakobsa">__listen_2#CAP good_2. listen_3#CAP listen, PROX listen_5 visit listen_a#ALL. moment#ACC#CAP listen_6 accomplish listen_4.__</span>  
+> "Listen carefully. Soon, a man will visit your Temple. He may want you to perform the rite."
+
+> **JESSICA (OPTION 1)**  
+> __listen_2#CAP good_2. PROX#CAP listen_5 come__ —   
+> <span class="dinlih" lang="x-chakobsa">__listen_2#CAP good_2. PROX#CAP listen_5 come__ — </span>  
+> "Listen carefully. A man is going to arrive — "
+
+> **JESSICA (OPTION 2)**  
+> __listen_2#CAP good_2. moment#LOC_PLAIN#CAP come_h#3SG_IMPF live_5, 2SG_Q__ —   
+> <span class="dinlih" lang="x-chakobsa">__listen_2#CAP good_2. moment#LOC_PLAIN#CAP come_h#3SG_IMPF live_5, 2SG_Q__ — </span>  
+> "Listen carefully. When he arrives, he may — "
+
+> **MAKER KEEPER**  
+> __no#CAP, NEG perform accomplish listen_4.__  
+> <span class="dinlih" lang="x-chakobsa">__no#CAP, NEG perform accomplish listen_4.__</span>  
+> "No, I can’t perform the rite."
+
+> **JESSICA**  
+> __question#CAP question_a#ALL?__  
+> <span class="dinlih" lang="x-chakobsa">__question#CAP question_a#ALL?__</span>  
+> "You question the prophecy?"
+
+> **MAKER KEEPER**  
+> __many_2#CAP many_3 many__ — __many_4 3PL_GEN.__  
+> <span class="dinlih" lang="x-chakobsa">__many_2#CAP many_3 many__ — __many_4 3PL_GEN.__</span>  
+> "Many men tried — all have died."
+
+> **MAKER KEEPER**  
+> __NEG#CAP FUT live_3.__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP FUT live_3.__</span>  
+> "He won’t survive."
+
+> **JESSICA**  
+> __let_2#CAP try.__  
+> <span class="dinlih" lang="x-chakobsa">__let_2#CAP try.__</span>  
+> "Let him try."
+
+> **OLD WOMAN**  
+> __lost#CAP lost_2 lost_l#ABL.__  
+> <span class="dinlih" lang="x-chakobsa">__lost#CAP lost_2 lost_l#ABL.__</span>  
+> "I lost them all in the fire."
+
+> **SHISHAKLI**  
+> __northern_5#CAP northern_3 3PL_GEN outsider_y#LOC. exist#3SG_IMPF#CAP call about northern_2 northern northern_6. VOC#CAP arrakis_desert_mouse#CAP. northern_4#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__northern_5#CAP northern_3 3PL_GEN outsider_y#LOC. exist#3SG_IMPF#CAP call about northern_2 northern northern_6. VOC#CAP arrakis_desert_mouse#CAP. northern_4#CAP.__</span>  
+> "All Northern Sietches have been hit. There is a call for a war council in the south. Muad’Dib. They’re waiting for you."
+
+> **SHISHAKLI**  
+> __NEG#CAP safe_2 remain necessary, VOC arrakis_desert_mouse#CAP! stay#CAP stay_4 no_2 COND NEG stay_2!__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP safe_2 remain necessary, VOC arrakis_desert_mouse#CAP! stay#CAP stay_4 no_2 COND NEG stay_2!__</span>  
+> "You can’t stay here Muad’Dib! None of these people will leave if you don’t leave!"
+
+> **PAUL**  
+> __NEG_EMPH south go_2 SOUTH#ALL!__  
+> <span class="dinlih" lang="x-chakobsa">__NEG_EMPH south go_2 SOUTH#ALL!__</span>  
+> "I CAN’T GO SOUTH!"
+
+> **MAKER KEEPER**  
+> __NEG#CAP comes be necessary, VOC stranger. leave#CAP COND allowed.__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP comes be necessary, VOC stranger. leave#CAP COND allowed.__</span>  
+> "You’re not allowed in here, stranger. Leave or die."
+
+> **PAUL**  
+> __then_5#CAP should.__  
+> <span class="dinlih" lang="x-chakobsa">__then_5#CAP should.__</span>  
+> "I should be welcomed."
+
+> **MAKER KEEPER**  
+> __COND#CAP 2SG the_chosen_one#CAP__ —   
+> <span class="dinlih" lang="x-chakobsa">__COND#CAP 2SG the_chosen_one#CAP__ — </span>  
+> "If you are the One — "
+
+> **MAKER KEEPER**  
+> __god#CAP form.__  
+> <span class="dinlih" lang="x-chakobsa">__god#CAP form.__</span>  
+> "God is waiting for you."
+
+> **MAKER KEEPER**  
+> __COND#CAP drink_z#2SG_IMPF, hair die. COND#CAP drink_z#2SG_IMPF, 2SG_Q drink.__  
+> <span class="dinlih" lang="x-chakobsa">__COND#CAP drink_z#2SG_IMPF, hair die. COND#CAP drink_z#2SG_IMPF, 2SG_Q drink.__</span>  
+> "If you drink, you shall die. If you drink, you may see."
+
+> **JESSICA**  
+> __know_l#3SG_IMPF#CAP that about done_6?__  
+> <span class="dinlih" lang="x-chakobsa">__know_l#3SG_IMPF#CAP that about done_6?__</span>  
+> "Who knows about this?"
+
+> **MAKER KEEPER**  
+> __2SG#CAP only, VOC reverend_mother#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__2SG#CAP only, VOC reverend_mother#CAP.__</span>  
+> "Only you, Reverend Mother."
+
+> **JESSICA**  
+> __good_2#CAP. good_3#CAP that good_4?__  
+> <span class="dinlih" lang="x-chakobsa">__good_2#CAP. good_3#CAP that good_4?__</span>  
+> "Good. What do you make of it?"
+
+> **FEDAYKIN**  
+> __sacred_4#CAP. sacred_2#CAP sacred_3 holy in_front_of sacred_5 sacred.__  
+> <span class="dinlih" lang="x-chakobsa">__sacred_4#CAP. sacred_2#CAP sacred_3 holy in_front_of sacred_5 sacred.__</span>  
+> "He is in a sacred trance, gathering his holy powers before the final battle."
+
+> **JESSICA**  
+> __without#CAP amen#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__without#CAP amen#CAP.__</span>  
+> "Amen."
+
+> **STILGAR**  
+> __PROX#CAP because_2 INTERR the_chosen_one#CAP. PROX#CAP declare#CAP doing find_one_s_way because_2#ALL because NEG man because_1#ALL.__  
+> <span class="dinlih" lang="x-chakobsa">__PROX#CAP because_2 INTERR the_chosen_one#CAP. PROX#CAP declare#CAP doing find_one_s_way because_2#ALL because NEG man because_1#ALL.__</span>  
+> "Because he’s the One. The Lisan al-Gaib should find his way to where no man has ever been."
+
+> **CHANI**  
+> __drink_z#2SG_IMPF#CAP lisan_2.__  
+> <span class="dinlih" lang="x-chakobsa">__drink_z#2SG_IMPF#CAP lisan_2.__</span>  
+> "You’re insane."
+
+> **STILGAR**  
+> __FUT#CAP come_back_from_the_dead hello come_2 spring#GEN#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__FUT#CAP come_back_from_the_dead hello come_2 spring#GEN#CAP.__</span>  
+> "He shall come back from the dead with Desert Spring tears."
+
+> **CHANI**  
+> __bring_5#CAP bring_3 water_2#CAP live#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__bring_5#CAP bring_3 water_2#CAP live#CAP.__</span>  
+> "Bring me a drop of Water of Life."
+
+> **STILGAR**  
+> __write#PASS_3SG_IMPF#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__write#PASS_3SG_IMPF#CAP.__</span>  
+> "As written."
+
+> **PAUL**  
+> __is#CAP smash knife#ACC you attack_2?__  
+> <span class="dinlih" lang="x-chakobsa">__is#CAP smash knife#ACC you attack_2?__</span>  
+> "Do you smash a knife before going to BATTLE?"
+
+> **PAUL**  
+> __for_there_to_be#CAP no_one there_t#LOC here_EMPH there there_2.__  
+> <span class="dinlih" lang="x-chakobsa">__for_there_to_be#CAP no_one there_t#LOC here_EMPH there there_2.__</span>  
+> "There is no one in this room who can stand against me."
+
+> **PAUL**  
+> __mothers_3#CAP mothers_2 3PL_ALL about mothers. fear#CAP moment#ACC.__  
+> <span class="dinlih" lang="x-chakobsa">__mothers_3#CAP mothers_2 3PL_ALL about mothers. fear#CAP moment#ACC.__</span>  
+> "Your mothers warned you about my coming. Fear the moment."
+
+> **PAUL (CONT'D)**  
+> __VOC#CAP 2SG believe#2SG_IMPF safe_2 stand as_2 think_2.__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP 2SG believe#2SG_IMPF safe_2 stand as_2 think_2.__</span>  
+> "You think you could have a chance."
+
+> **PAUL (CONT'D)**  
+> __DEM_DIST#ABL#CAP fear#2SG_IMPF: 2SG_Q#CAP INTERR the_chosen_one#CAP? 2SG_Q#CAP this moment afraid_13 and live_ed#2SG_IMPF 3PL_ACC. afraid_11#CAP now_2__ — __afraid_7__ — __afraid_15 afraid_9 nine ago. afraid_3#CAP afraid_14. afraid_6#CAP rock afraid_18 afraid_10 afraid_17 afraid_5#CAP live_5. afraid_12#CAP afraid ten CONJ two moment#LOC_PLAIN afraid_16 live_5. and#CAP live_4 afraid_2, afraid_4 world here_EMPH hello afraid_8 fremen_2#CAP__ — __INTERR dune#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__DEM_DIST#ABL#CAP fear#2SG_IMPF: 2SG_Q#CAP INTERR the_chosen_one#CAP? 2SG_Q#CAP this moment afraid_13 and live_ed#2SG_IMPF 3PL_ACC. afraid_11#CAP now_2__ — __afraid_7__ — __afraid_15 afraid_9 nine ago. afraid_3#CAP afraid_14. afraid_6#CAP rock afraid_18 afraid_10 afraid_17 afraid_5#CAP live_5. afraid_12#CAP afraid ten CONJ two moment#LOC_PLAIN afraid_16 live_5. and#CAP live_4 afraid_2, afraid_4 world here_EMPH hello afraid_8 fremen_2#CAP__ — __INTERR dune#CAP.__</span>  
+> "But you’re afraid: What if he could be the One? This could be the moment you’ve been waiting for all your life. You’re praying now — to your grandmother — who passed away nine moons ago. She lost an eye. A rock had smashed her face as she was crossing the Belt. She was twelve when it happened. At that time, this world had a Fremen name — Dune."
+
+> **HUGE FIGHTER**  
+> __declare#CAP doing!__  
+> <span class="dinlih" lang="x-chakobsa">__declare#CAP doing!__</span>  
+> "Lisan al-Gaib!"
+
+> **PAUL**  
+> __nightmares_f#LOC#CAP nightmares_r#ABL, give_dh#2SG_IMPF we nightmares_z#ALL. CONJ#CAP nightmares nightmares_2 nightmares_3.__  
+> <span class="dinlih" lang="x-chakobsa">__nightmares_f#LOC#CAP nightmares_r#ABL, give_dh#2SG_IMPF we nightmares_z#ALL. CONJ#CAP nightmares nightmares_2 nightmares_3.__</span>  
+> "In your nightmares, you give water to the dead. And it brings joy to your heart."
+
+> **PAUL**  
+> __paradise#CAP green#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__paradise#CAP green#CAP.__</span>  
+> "Green Paradise."
+
+> **PAUL**  
+> __VOC#CAP hand#CAP dinner#CAP, hand_3: 1SG declare#CAP doing. then_5#CAP impel having_to_do_with_pain hand_2.__  
+> <span class="dinlih" lang="x-chakobsa">__VOC#CAP hand#CAP dinner#CAP, hand_3: 1SG declare#CAP doing. then_5#CAP impel having_to_do_with_pain hand_2.__</span>  
+> "The Hand of God be my witness, I am the Voice from the Outer World. I will lead you to PARADISE."
+
+> **ALL FREMEN**  
+> __whisper_EMPH doing_2!__  
+> <span class="dinlih" lang="x-chakobsa">__whisper_EMPH doing_2!__</span>  
+> "LISAN AL-GAIB!"
+
+> **SHISHAKLI**  
+> __mighty_one#CAP, VOC arrakis_desert_mouse#CAP! storm#CAP great_grandmother.__  
+> <span class="dinlih" lang="x-chakobsa">__mighty_one#CAP, VOC arrakis_desert_mouse#CAP! storm#CAP great_grandmother.__</span>  
+> "A mighty one, Muad’Dib! A great grandmother of a storm."
+
+> **CHANI**  
+> __to#1PL_OBJ#CAP loose#CAUS_INF let#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__to#1PL_OBJ#CAP loose#CAUS_INF let#CAP.__</span>  
+> "Let’s free Dune."
+
+> **PAUL/WHOLE FREMEN ARMY**  
+> __long long_2 LONG#ALL!!!__  
+> <span class="dinlih" lang="x-chakobsa">__long long_2 LONG#ALL!!!__</span>  
+> "LONG LIVE THE FIGHTERS!!!"
+
+> **PAUL**  
+> __bring_2#CAP bring_8 bring_4#CAP. bring_9#CAP bring_6#CAP. give#CAP bring_7 bring#CAP give_a#ALL.__  
+> <span class="dinlih" lang="x-chakobsa">__bring_2#CAP bring_8 bring_4#CAP. bring_9#CAP bring_6#CAP. give#CAP bring_7 bring#CAP give_a#ALL.__</span>  
+> "Bring the prisoners to the Residency. Kill the Sardaukar. Give the Baron’s body to the desert."
+
+> **STILGAR**  
+> __yes#CAP, VOC arrakis_desert_mouse#CAP.__  
+> <span class="dinlih" lang="x-chakobsa">__yes#CAP, VOC arrakis_desert_mouse#CAP.__</span>  
+> "Yes, Muad’Dib."
+
+> **ALL FEDAYKIN**  
+> __whisper_EMPH doing_2!!!!__  
+> <span class="dinlih" lang="x-chakobsa">__whisper_EMPH doing_2!!!!__</span>  
+> "LISAN AL-GAIB!!!!"
+
+> **CHANI**  
+> __NEG#CAP know_l#3SG_NEG cross! funny#CAP stilgar_5#CAP die_u#NEG_OBJ. see_h#3SG_NEG#CAP path#ACC which_2?__  
+> <span class="dinlih" lang="x-chakobsa">__NEG#CAP know_l#3SG_NEG cross! funny#CAP stilgar_5#CAP die_u#NEG_OBJ. see_h#3SG_NEG#CAP path#ACC which_2?__</span>  
+> "He see_h#3SG_NEG’t know how to cross! Stilgar is going to get him killed. What is he trying to prove?"
+
+> **SHISHAKLI**  
+> __believe#2SG_IMPF#CAP that?__  
+> <span class="dinlih" lang="x-chakobsa">__believe#2SG_IMPF#CAP that?__</span>  
+> "What do you think?"
+
+> **SHISHAKLI**  
+> __FUT#CAP know_3 way_g#ACC desert. believe#1SG_IMPF#CAP INTERR know_a#ALL. (know_5 Chani#POSS#CAP know_4) INTERR_what#CAP? know#CAP now_2?__  
+> <span class="dinlih" lang="x-chakobsa">__FUT#CAP know_3 way_g#ACC desert. believe#1SG_IMPF#CAP INTERR know_a#ALL. (know_5 Chani#POSS#CAP know_4) INTERR_what#CAP? know#CAP now_2?__</span>  
+> "He shall know the ways of the desert. I think it’s all for the best. (off Chani’s look) What? You care for him now?"
+
+> **CHANI**  
+> __INTERR#CAP NEG as_2 stranger#GEN_PL like_2. believe#1SG_IMPF#CAP INTERR true.__  
+> <span class="dinlih" lang="x-chakobsa">__INTERR#CAP NEG as_2 stranger#GEN_PL like_2. believe#1SG_IMPF#CAP INTERR true.__</span>  
+> "He’s not like the other strangers. I feel he’s sincere."
