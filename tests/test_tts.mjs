@@ -22,7 +22,12 @@ test('sends grouped IPA to the upstream local transport',async()=>{
   }};}});
   assert.equal(calls,0); await inserted[1].click(); assert.equal(calls,1); assert.equal(inserted[2].textContent,' Playing.');
 });
+test('keeps punctuation outside pronunciation groups',()=>assert.equal(phonemeText('sa! xɣ? g.',phonemes),'\ue000sa\ue001! \ue000xɣ\ue001? \ue000ɡ\ue001.'));
 test('rejects unsupported IPA symbols',()=>assert.throws(()=>phonemeText('aʕ',phonemes),/ʕ/));
+test('formats the reported short words as IPA groups',()=>{
+  const phones={...phonemes,symbols:[...'joʃlazeh']};
+  for(const word of ['joʃla','zehla']) assert.equal(phonemeText(word,phones),`\ue000${word}\ue001`);
+});
 test('loading failures can be retried',async()=>{
   const {installPlayback:install}=await import('../src/assets/tts.mjs?failure');
   const {doc,inserted}=fixture(); let calls=0;

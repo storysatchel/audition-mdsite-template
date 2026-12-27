@@ -22,10 +22,10 @@ export function transliterationText(element) {
 
 export function phonemeText(text, phonemes) {
   // Hyphens are morphology boundaries; spaces separate pronunciation groups.
-  const words = text.replaceAll('g', 'ɡ').replaceAll('-', ' ').trim().split(/\s+/);
-  const unsupported = [...new Set(words.join('').split('').filter(ch => !phonemes.symbols.includes(ch)))];
+  const parts = text.replaceAll('g', 'ɡ').replaceAll('-', ' ').trim().split(/([\s\p{P}]+)/u);
+  const unsupported = [...new Set(parts.filter(part => !/^[\s\p{P}]+$/u.test(part)).flatMap(part => [...part].filter(ch => !phonemes.symbols.includes(ch))))];
   if (unsupported.length) throw new Error(`Unsupported IPA symbols: ${unsupported.join(' ')}`);
-  return words.map(word => phonemes.open_marker + word + phonemes.close_marker).join(' ');
+  return parts.map(part => !part || /^[\s\p{P}]+$/u.test(part) ? part : phonemes.open_marker + part + phonemes.close_marker).join('');
 }
 
 export function installPlayback(document, { load = loadVoice, AudioContext = globalThis.AudioContext || globalThis.webkitAudioContext } = {}) {
