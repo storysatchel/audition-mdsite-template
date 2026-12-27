@@ -2,6 +2,10 @@
 
 A collection of Neo-Chakobsa texts, phrasebooks, and inflectional paradigms rendered with [Audition](https://github.com/benchristel/audition) (`au`) and displayed in both Latin transliteration and the *Dinlih* script (`Chakobsa.ttf`). Hover or tap any rendered Neo-Chakobsa word to inspect its underlying Audition morphological gloss.
 
+## Pronunciation
+
+IPA is an automatic, approximate conversion of the romanization using the [Chakobsa pronunciation appendix](https://wiki.languageinvention.com/Appendix:Chakobsa_pronunciation). It does not mark stress or predictable initial glottal stops, and it cannot resolve ambiguities in spelling or morphology. Check the source dictionary and audio for individual pronunciations; generated IPA is not a phonetic transcription of the actors.
+
 ## Documents
 
 - [War Chant (Source & interlinear)](source.html): the *Dune: Part Three* chant rendered with Audition glosses, *Dinlih* script, and the Petersons' primary plates.
