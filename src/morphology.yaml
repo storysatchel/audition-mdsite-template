@@ -5,6 +5,8 @@
 inflections:
   # --- Nominal Number ---
   PL:
+    # a-gef is attested as a whole plural allative; do not segment it.
+    - ["^a-gef$", "a-gef"]
     - ["bit$", "bet"]
     - ["^rudhi$", "raudhi"]
     - ["^dimib$", "daimib"]
@@ -46,6 +48,7 @@ inflections:
   LOC_PLAIN:
     - ["^(.*)$", "$1"]
   ALL:
+    - ["^a-gef$", "a-gef"]
     - ["^rudhi$", "a-rudh"]
     - ["^raudhi$", "a-rodh"]
     - ["^dimib$", "a-dimbi"]
