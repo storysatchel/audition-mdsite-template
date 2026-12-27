@@ -24,8 +24,24 @@ class DialogueGlossTests(unittest.TestCase):
             self.assertIn('<span class="au-target au-transliteration">A-gef</span>', output)
             self.assertIn('<span class="au-target au-ipa">a-gef</span>', output)
             self.assertIn('<span class="au-target au-dinlih">a-gef</span>', output)
-            self.assertIn('<x-src>path_2#PL#ALL#CAP</x-src>', output)
+            self.assertIn('<x-src>trail#PL#ALL#CAP</x-src>', output)
+            self.assertNotIn('path_2', output)
             self.assertNotIn('<x-src>let_s_go#CAP</x-src>', output)
+
+
+    def test_gifi_dictionary_forms(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            work = Path(tmp)
+            for name in ("lexicon.csv", "morphology.yaml"):
+                shutil.copy(ROOT / "src" / name, work / name)
+            (work / "forms.md.au").write_text(
+                "__trail__ __trail#PL__ __trail#ALL__ __trail#PL#ALL__\n"
+            )
+            subprocess.run([AU, "-s"], cwd=work, check=True, capture_output=True, text=True)
+            output = (work / "forms.md").read_text()
+            for gloss, form in (("trail", "gifi"), ("trail#PL", "gaifi"),
+                                ("trail#ALL", "a-gif"), ("trail#PL#ALL", "a-gef")):
+                self.assertIn(f'<x-out>{form}<x-src>{gloss}</x-src></x-out>', output)
 
 
 if __name__ == "__main__":
