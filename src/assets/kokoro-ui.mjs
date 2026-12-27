@@ -1,13 +1,6 @@
-import { synthesizeIPA } from './kokoro-ipa.mjs';
 import { transliterationText } from './tts.mjs';
 
-const MODEL = 'onnx-community/Kokoro-82M-v1.0-ONNX';
-let loading;
-async function loadVoice(progress) {
-  const {KokoroTTS} = await import('https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/dist/kokoro.web.js');
-  return KokoroTTS.from_pretrained(MODEL, {dtype:'q8', device:'wasm', progress_callback:progress});
-}
-export function installKokoro(document, {load = loadVoice, AudioContext = globalThis.AudioContext || globalThis.webkitAudioContext} = {}) {
+export function installKokoro(document, {Worker = globalThis.Worker, AudioContext = globalThis.AudioContext || globalThis.webkitAudioContext} = {}) {
   const spans = document.querySelectorAll('article .au-ipa');
   if (!spans.length) return;
   const note = document.createElement('p');
@@ -15,7 +8,34 @@ export function installKokoro(document, {load = loadVoice, AudioContext = global
   note.textContent = 'Fast experimental Kokoro audio runs locally on your CPU. First use downloads about 93 MB plus a voice and runtime; browser caching is not guaranteed. Chakobsa pronunciation has not been validated and may be inaccurate.';
   const article = spans[0].closest('article');
   article.insertBefore(note, article.querySelector('.article-header').nextSibling);
-  let context, source, currentStatus, requestId = 0;
+  let context, source, currentStatus, requestId = 0, worker, pending;
+  function stopWorker(message = 'Audio request cancelled.') {
+    worker?.terminate(); worker = undefined;
+    if (pending) { pending.reject(new Error(message)); pending = undefined; }
+  }
+  function generate(id, text, status) {
+    if (!Worker) throw new Error('Web Workers are unavailable in this browser.');
+    if (!worker) {
+      worker = new Worker(new URL('./kokoro-worker.mjs', import.meta.url), {type:'module'});
+      worker.onmessage = ({data}) => {
+        if (!pending || data.id !== pending.id) return;
+        if (data.type === 'progress') {
+          const p = data.progress;
+          if (p.status === 'progress' && p.total) pending.status.textContent = ` Loading ${p.file || 'model'}: ${Math.round(100*p.loaded/p.total)}%`;
+        } else if (data.type === 'generating') pending.status.textContent = ' Generating audio locally…';
+        else if (data.type === 'result' || data.type === 'error') {
+          const request = pending; pending = undefined;
+          if (data.type === 'error') request.reject(new Error(data.message));
+          else request.resolve(data);
+        }
+      };
+      const instance = worker;
+      worker.onerror = event => { if (worker === instance) stopWorker(event.message || 'Audio worker failed.'); };
+      worker.onmessageerror = () => { if (worker === instance) stopWorker('Audio worker returned an invalid message.'); };
+    }
+    return new Promise((resolve,reject) => { pending = {id,status,resolve,reject}; worker.postMessage({id,text}); });
+  }
+  globalThis.addEventListener?.('pagehide', () => { ++requestId; stopWorker(); if (currentStatus) currentStatus.textContent = ''; if (source) { source.stop(); source = undefined; } context?.close(); context = undefined; });
   for (const span of spans) {
     const ipa = transliterationText(span);
     if (!ipa) continue;
@@ -29,19 +49,13 @@ export function installKokoro(document, {load = loadVoice, AudioContext = global
       if (currentStatus) currentStatus.textContent = '';
       currentStatus = status;
       if (source) { source.stop(); source = undefined; }
+      if (pending) stopWorker();
       button.disabled = true;
       status.textContent = ' Loading Kokoro…';
       try {
         if (!AudioContext) throw new Error('Audio playback is unavailable in this browser.');
         context ||= new AudioContext();
-        const resumed = context.resume();
-        loading ||= load(p => {
-          if (p.status === 'progress' && p.total && currentStatus) currentStatus.textContent = ` Loading ${p.file || 'model'}: ${Math.round(100*p.loaded/p.total)}%`;
-        }).catch(e => {loading = undefined; throw e;});
-        const [model] = await Promise.all([loading,resumed]);
-        if (id !== requestId) return;
-        status.textContent = ' Generating audio locally…';
-        const result = await synthesizeIPA(model,ipa);
+        const [result] = await Promise.all([generate(id,ipa,status),context.resume()]);
         if (id !== requestId) return;
         const buffer = context.createBuffer(1,result.audio.length,result.sampling_rate);
         buffer.copyToChannel(result.audio,0);
@@ -50,7 +64,7 @@ export function installKokoro(document, {load = loadVoice, AudioContext = global
         playing.onended = () => { if (source === playing) source = undefined; if (id === requestId) status.textContent = ''; };
         playing.start(); status.textContent = ' Playing.';
       } catch (error) {
-        if (id === requestId) status.textContent = ` Audio unavailable: ${error.message || 'please try again.'}`;
+        if (id === requestId) { if (pending?.id === id) stopWorker(); status.textContent = ` Audio unavailable: ${error.message || 'please try again.'}`; }
       } finally {button.disabled = false;}
     });
   }
