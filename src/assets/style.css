@@ -196,3 +196,7 @@ x-out:hover x-src {
   color: var(--pico-color);
   font-size: 0.85em;
 }
+
+.tts-note { font-size: 0.85em; }
+.tts-play { display: inline-block; width: auto; padding: 0.15em 0.5em; margin: 0 0.3em; font-size: 0.8rem; vertical-align: middle; }
+.tts-status { font-size: 0.8rem; }

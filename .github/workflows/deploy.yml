@@ -34,8 +34,10 @@ jobs:
           git clone --depth 1 https://github.com/gavmor/audition.git /tmp/audition
           cd /tmp/audition && bun install
 
-      - name: Test pronunciation conversion
-        run: AU=/tmp/audition/au python3 -m unittest discover -s tests -v
+      - name: Test pronunciation conversion and audio controls
+        run: |
+          AU=/tmp/audition/au python3 -m unittest discover -s tests -v
+          node --test tests/test_tts.mjs
 
       - name: Build site with Audition and mdsite
         run: |
