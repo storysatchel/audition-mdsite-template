@@ -33,9 +33,9 @@ export function installPlayback(document, { load = loadVoice, AudioContext = glo
   if (!spans.length) return;
   const note = document.createElement('p');
   note.className = 'tts-note';
-  note.textContent = 'Experimental audio uses ZONOS3-Mini to read approximate IPA locally. Pronunciation may be inaccurate. A WebGPU-capable browser and GPU are required; the first use downloads about 1 GB of model files, which the browser may cache and evict.';
+  note.textContent = 'Experimental audio uses ZONOS3-Mini to read approximate IPA locally. Pronunciation may be inaccurate. A WebGPU-capable browser and GPU are required. First use downloads about 0.92 GB of model files plus voice samples, then prepares the GPU; this can take several minutes. The browser may cache the model and later evict it.';
   spans[0].closest('article').insertBefore(note, spans[0].closest('article').querySelector('.article-header').nextSibling);
-  let activeSource, context;
+  let activeSource, context, currentStatus, requestId = 0;
   spans.forEach(span => {
     const text = transliterationText(span);
     if (!text) return;
@@ -46,24 +46,37 @@ export function installPlayback(document, { load = loadVoice, AudioContext = glo
     status.className = 'tts-status'; status.setAttribute('role', 'status');
     span.after(button, status);
     button.addEventListener('click', async () => {
+      const id = ++requestId;
+      if (currentStatus) currentStatus.textContent = '';
+      currentStatus = status;
+      if (activeSource) { activeSource.stop(); activeSource = undefined; }
       button.disabled = true;
-      status.textContent = ' Loading voice and generating audio…';
+      status.textContent = ' Loading voice and preparing model files…';
       try {
         if (!AudioContext) throw new Error('Audio playback is unavailable in this browser.');
         context ||= new AudioContext();
         const resumed = context.resume();
-        modelPromise ||= load(p => { if (p.total) status.textContent = ` Loading model: ${Math.round(100 * p.loaded / p.total)}%`; }).catch(error => { modelPromise = undefined; throw error; });
+        modelPromise ||= load(p => {
+          if (!p.total || !currentStatus) return;
+          const percent = Math.min(100, Math.round(100 * p.loaded / p.total));
+          currentStatus.textContent = p.loaded >= p.total
+            ? ' Model files loaded; preparing GPU (this may take a while)…'
+            : ` Loading model: ${percent}% (${(p.loaded / 1e6).toFixed(0)} / ${(p.total / 1e6).toFixed(0)} MB; ${(p.fetched / 1e6 || 0).toFixed(0)} MB downloaded)`;
+        }).catch(error => { modelPromise = undefined; throw error; });
         const [{ localFetch, phonemes, speaker }] = await Promise.all([modelPromise, resumed]);
+        if (id !== requestId) return;
         const request = { text: phonemeText(text, phonemes), speaker_embedding_id: speaker, stream: false, format: 'wav' };
         status.textContent = ' Generating audio locally…';
         const response = await localFetch('/v2/generate', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(request) });
         if (!response.ok) throw new Error(`Generation failed: ${await response.text()}`);
         const buffer = await context.decodeAudioData(await response.arrayBuffer());
+        if (id !== requestId) return;
         if (activeSource) activeSource.stop();
         const source = context.createBufferSource(); source.buffer = buffer; source.connect(context.destination); activeSource = source;
-        source.onended = () => { if (activeSource === source) activeSource = undefined; status.textContent = ''; };
+        source.onended = () => { if (activeSource === source) activeSource = undefined; if (id === requestId) status.textContent = ''; };
         source.start(); status.textContent = ' Playing.';
       } catch (error) {
+        if (id !== requestId) return;
         status.textContent = ` Audio unavailable: ${error.message || 'please try again.'}`;
         console.error('Chakobsa audio failed:', error);
       } finally { button.disabled = false; }
