@@ -19,7 +19,7 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Keep an eye out."
 
 > **GROUP**  
-> __quick#CAP! quick_quick#CAP!__  
+> __quick#ADJ#CAP! quick_quick#CAP!__  
 > "Quickly! Quick-quick!"
 
 > **GROUP**  
@@ -119,7 +119,7 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "The Lisan al-Gaib has not shown his face yet! Ha, ha, ha! Not yet!"
 
 > **STILGAR**  
-> __killed_8#CAP killed_4#CAP and killed_9 true. killed_5#CAP hello killed_6. killed_3#CAP quick killed_2. killed_7#CAP killed live_ed#1SG#IMPF.__  
+> __killed_8#CAP killed_4#CAP and killed_9 true. killed_5#CAP hello killed_6. killed_3#CAP quick#ADJ killed_2. killed_7#CAP killed live_ed#1SG#IMPF.__  
 > "He killed Jamis in a fair fight. He speaks our language. He will quickly learn our ways. I’m ready to pledge my life for him."
 
 > **OLDEST ELDER**  

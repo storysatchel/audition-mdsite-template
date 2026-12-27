@@ -22,6 +22,10 @@ The wiki identifies `ru` as a preposition with several senses including “to/fo
 
 the endings of `dimaalash` and `yuchaash` might mark a second-person subject, and the ending of `belaaha` might differ by person or tense. Similar surface endings are not proof; no exact split or conjugation is published in the checked sources. The root of `yuchaash` is unknown.
 
+## Adjectives in commands
+
+The Petersons' dictionary identifies [fashii](https://wiki.languageinvention.com/Fashii) “quiet, silent” and [nichii](https://wiki.languageinvention.com/Nichii) “quick, fast” as adjectives, from roots *fash* and *nich*. We model their stems as `fash` and `nich`, with `#ADJ` producing the attested forms. In the [Part One dialogue](https://wiki.languageinvention.com/Dune:_Part_One_dialogue), *Fashii!* is translated “Silence!” and *Nichii!* “Quick!”; the [Part Two dialogue](https://wiki.languageinvention.com/Dune:_Part_Two_dialogue) also uses *Nichii!* for “Quickly!” These are command-like uses of adjective forms, not evidence that the words bear imperative inflection. The same *nichii* also modifies verbs in the dialogue.
+
 ## Conflicts and uncertainties
 
 - The draft treated `e` as uncertain; the wiki independently identifies it as vocative.
