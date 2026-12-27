@@ -2,6 +2,10 @@
 
 Chant forms alongside documented wiki lemmas. Sources are in [Canon check](canon.html); occurrence numbers are in [Source](source.html).
 
+### Why did the dialogue data have six “drink” labels?
+
+The numbered labels appear to have been associated with an English *line*, not checked word-by-word translations. In “She’ll drink worm piss,” the source gives *zaihaalaha uqnu noqaj*: the first is a dialogue form of the drink verb; the individual noun alignments of *uqnu* and *noqaj* remain tentative, not two more verbs for drink. The source also gives *zaiha* in another line and *zehla* as the command “Drink!”; the latter is retained as a dialogue form, not asserted to be a dictionary lemma. The duplicate *zaiha* label was merged. Finally, *heshyaash* means “you see,” not “drink”: the [creators’ dictionary](https://wiki.languageinvention.com/Heshya) identifies it as the second-singular imperfect of *heshya*. The [dictionary entry for *zaiha*](https://wiki.languageinvention.com/Zaiha) identifies it as “drink, sip.” The [film dialogue source](https://wiki.languageinvention.com/Dune:_Part_Two_dialogue) supplies the full lines but not a word-by-word analysis; its *zaihaalaha* and *zehla* spellings are preserved without normalizing them to the dictionary paradigm.
+
 ## Forms in the chant
 
 | Form | Evidence and status | Lines |

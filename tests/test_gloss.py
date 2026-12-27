@@ -29,6 +29,22 @@ class DialogueGlossTests(unittest.TestCase):
             self.assertNotIn('<x-src>let_s_go#CAP</x-src>', output)
 
 
+    def test_drink_dialogue_uses_correct_glosses(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            work = Path(tmp)
+            for name in ("lexicon.csv", "morphology.yaml", "part-two.md.au"):
+                shutil.copy(ROOT / "src" / name, work / name)
+            subprocess.run([AU, "-s"], cwd=work, check=True, capture_output=True, text=True)
+            output = (work / "part-two.md").read_text()
+            self.assertIn('<x-out>heshyaash<x-src>see_you</x-src>', output)
+            self.assertIn('<x-out>zaiha<x-src>drink_z</x-src>', output)
+            self.assertIn('<x-out>zaihaash<x-src>drink_z#2SG#IMPF</x-src>', output)
+            self.assertIn('<x-out>Zaihaalaha<x-src>drink_5#CAP</x-src>', output)
+            self.assertIn('<x-out>Zehla<x-src>drink_6#CAP</x-src>', output)
+            self.assertIn('<x-out>uqnu<x-src>worm_piss_word_1</x-src>', output)
+            self.assertIn('<x-out>noqaj<x-src>worm_piss_word_2</x-src>', output)
+            self.assertNotIn('<x-out>heshyaash<x-src>drink', output)
+
     def test_gifi_dictionary_forms(self):
         with tempfile.TemporaryDirectory() as tmp:
             work = Path(tmp)

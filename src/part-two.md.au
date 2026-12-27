@@ -159,7 +159,7 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Amen!"
 
 > **SHISHAKLI**  
-> __drink_5#CAP drink_3 drink_2!__  
+> __drink_5#CAP worm_piss_word_1 worm_piss_word_2!__  
 > "She’ll drink worm piss!"
 
 > **CHANI**  
@@ -167,7 +167,7 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Not funny. He’s about to lose her."
 
 > **SHISHAKLI**  
-> __COND#CAP INTERR stupid drink_4 path that_3 stupid_3 NEG stupid_2.__  
+> __COND#CAP INTERR stupid drink_z path that_3 stupid_3 NEG stupid_2.__  
 > "If she’s stupid enough to drink that poison that’s not our problem."
 
 > **STILGAR**  
@@ -183,7 +183,7 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "Here is the Water of Life, which frees the soul."
 
 > **OLD WATERMASTER**  
-> __COND#CAP drink_z#2SG#IMPF, hair die. COND#CAP drink_z#2SG#IMPF, 2SG_Q drink.__  
+> __COND#CAP drink_z#2SG#IMPF, hair die. COND#CAP drink_z#2SG#IMPF, 2SG_Q see_you.__  
 > "If you drink, you shall die. If you drink, you may see."
 
 > **NUN**  
@@ -502,7 +502,7 @@ All documented Neo-Chakobsa spoken dialogue from *Dune: Part Two* (2024), compil
 > "God is waiting for you."
 
 > **MAKER KEEPER**  
-> __COND#CAP drink_z#2SG#IMPF, hair die. COND#CAP drink_z#2SG#IMPF, 2SG_Q drink.__  
+> __COND#CAP drink_z#2SG#IMPF, hair die. COND#CAP drink_z#2SG#IMPF, 2SG_Q see_you.__  
 > "If you drink, you shall die. If you drink, you may see."
 
 > **JESSICA**  
